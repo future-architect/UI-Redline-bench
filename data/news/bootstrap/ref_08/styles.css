@@ -1,0 +1,7 @@
+/* Minimal custom CSS. Bootstrap utility classes are used throughout. */
+
+main.container section[aria-labelledby="featured"] .card.shadow-sm.h-100 .card-body h3.h6 {
+  font-size: 1.1rem !important;
+  font-weight: 600 !important;
+}
+

@@ -1,0 +1,12 @@
+/* Additional custom styles (kept minimal as Tailwind handles layout and design) */
+
+header .max-w-7xl nav .nav-label {
+  display: inline-block;
+  font-size: 11px;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: #6b7280 !important;
+  font-weight: 600;
+  margin-right: 2px;
+}
+

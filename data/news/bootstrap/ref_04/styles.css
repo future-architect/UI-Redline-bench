@@ -1,0 +1,9 @@
+/* Minimal custom CSS. Bootstrap utility classes are used throughout. */
+
+/* Make the navbar Search button solid light with dark text for better contrast */
+nav.navbar.navbar-dark.bg-dark .container form.d-flex .btn.btn-outline-light {
+  background-color: #f8f9fa !important;
+  color: #212529 !important;
+  border-color: #f8f9fa !important;
+}
+

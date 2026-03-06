@@ -1,0 +1,7 @@
+/* Minimal custom CSS: hide scrollbars for the breaking news ticker (not available in core Tailwind) */
+.no-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
+.no-scrollbar::-webkit-scrollbar { display: none; }
+
+/* Add clear vertical separator and spacing for the Top Stories sidebar in the feature section */
+section[aria-labelledby="feature-heading"] > aside { border-left: 1px solid #e5e7eb !important; padding-left: 24px !important; margin-left: 8px !important; }
+

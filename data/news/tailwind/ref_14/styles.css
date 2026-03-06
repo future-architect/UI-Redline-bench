@@ -1,0 +1,7 @@
+/* Minimal custom CSS: hide scrollbars for the breaking news ticker (not available in core Tailwind) */
+.no-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
+.no-scrollbar::-webkit-scrollbar { display: none; }
+
+/* Active nav link styling */
+header nav a[aria-current="page"] { color: #1d4ed8 !important; font-weight: 700 !important; border-bottom: 2px solid #1d4ed8 !important; padding-bottom: 2px !important; }
+

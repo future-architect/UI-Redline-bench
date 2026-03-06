@@ -1,0 +1,12 @@
+/* Minimal custom styles; most layout uses Bootstrap classes */
+.fit-cover { object-fit: cover; }
+
+nav.navbar .container a.btn.btn-primary.ms-3 .cart-count {
+  background-color: #ffffff !important;
+  color: #0d6efd !important;
+  border: 1px solid #0d6efd !important;
+  margin-left: 0.5rem !important;
+  font-weight: 700 !important;
+  padding: 0.125rem 0.5rem !important;
+}
+

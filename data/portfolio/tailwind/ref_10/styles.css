@@ -1,0 +1,4 @@
+/* Additional custom styles (kept minimal as Tailwind handles layout and design) */
+
+body #about .max-w-7xl > .grid > div:nth-child(1) { background-color: #f9fafb !important; border: 1px solid #e5e7eb !important; padding: 24px !important; border-radius: 12px !important; }
+

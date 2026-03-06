@@ -1,0 +1,6 @@
+/* Minimal custom styles; most layout uses Bootstrap classes */
+.fit-cover { object-fit: cover; }
+
+/* Improve contrast for informational icons in About section */
+#about .d-flex.align-items-center > i.bi { color: #084298 !important; }
+

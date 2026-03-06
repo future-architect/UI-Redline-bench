@@ -1,0 +1,8 @@
+/* Minimal custom CSS: hide scrollbars for the breaking news ticker (not available in core Tailwind) */
+.no-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
+.no-scrollbar::-webkit-scrollbar { display: none; }
+
+/* Constrain and center the newsletter content and form */
+section[aria-labelledby="newsletter-heading"].mt-12.bg-blue-50.rounded-xl.border.border-blue-100 > div.grid.grid-cols-1.lg\:grid-cols-3 > div.p-6.lg\:p-8.lg\:col-span-2 { max-width: 720px !important; margin: 0 auto !important; }
+section[aria-labelledby="newsletter-heading"] form.mt-4.flex.flex-col.sm\:flex-row.gap-3 { max-width: 540px !important; margin: 16px auto 0 !important; width: 100% !important; }
+

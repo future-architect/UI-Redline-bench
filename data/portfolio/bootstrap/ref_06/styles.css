@@ -1,0 +1,10 @@
+/* Minimal custom CSS; Bootstrap handles most styling */
+:root { scroll-behavior: smooth; }
+section { scroll-margin-top: 80px; }
+
+/* About section visual separation */
+@media (min-width: 768px) {
+  section#about > .container > .row > .col-md-7 { border-left: 1px solid #e9ecef !important; padding-left: 2rem !important; }
+  section#about > .container > .row > .col-md-5 { padding-right: 1.5rem !important; }
+}
+

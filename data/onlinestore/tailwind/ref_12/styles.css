@@ -1,0 +1,4 @@
+/* Minimal custom CSS: Tailwind handles layout and styling */
+
+#hero .mt-6.flex a.inline-flex.items-center { font-size: 1rem !important; font-weight: 600 !important; }
+

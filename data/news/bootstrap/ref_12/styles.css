@@ -1,0 +1,8 @@
+/* Minimal custom CSS. Bootstrap utility classes are used throughout. */
+
+/* Reinforce prominence of the Breaking News badge in the yellow bar */
+body .bg-warning.bg-gradient .container .badge.text-bg-dark {
+  text-transform: uppercase !important;
+  font-weight: 700 !important;
+}
+

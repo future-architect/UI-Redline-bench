@@ -1,0 +1,4 @@
+/* Additional custom styles (kept minimal as Tailwind handles layout and design) */
+
+section#about .section-overline { font-size: 12px; text-transform: uppercase; letter-spacing: 0.12em; color: #4338ca !important; font-weight: 600; margin-bottom: 6px; }
+

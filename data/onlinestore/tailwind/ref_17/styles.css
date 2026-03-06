@@ -1,0 +1,4 @@
+/* Minimal custom CSS: Tailwind handles layout and styling */
+
+section#categories a.group.relative.block.overflow-hidden.rounded-xl > div.absolute.bottom-4.left-4 p { color: #FFFFFF !important; }
+

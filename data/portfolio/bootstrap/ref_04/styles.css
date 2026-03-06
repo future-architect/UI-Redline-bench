@@ -1,0 +1,7 @@
+/* Minimal custom CSS; Bootstrap handles most styling */
+:root { scroll-behavior: smooth; }
+section { scroll-margin-top: 80px; }
+
+/* Improve legibility of outline secondary buttons in project card footers on white */
+section#projects .container .card .card-footer .btn.btn-outline-secondary { color: #343a40 !important; border-color: #343a40 !important; }
+

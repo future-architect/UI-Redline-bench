@@ -1,0 +1,5 @@
+/* Minimal custom CSS: Tailwind handles layout and styling */
+
+/* Improve clarity of category titles over images */
+#categories .grid a.group .absolute.bottom-4.left-4 h3 { font-size: 1.375rem !important; font-weight: 700 !important; }
+

@@ -1,0 +1,6 @@
+/* Minimal custom CSS; Bootstrap handles most styling */
+:root { scroll-behavior: smooth; }
+section { scroll-margin-top: 80px; }
+
+section#projects .container .view-all-projects-btn { background-color: #343a40 !important; color: #ffffff !important; padding: 12px 24px !important; border-radius: 10px !important; font-weight: 700 !important; display: inline-block !important; }
+

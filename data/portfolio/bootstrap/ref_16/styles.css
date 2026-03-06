@@ -1,0 +1,9 @@
+/* Minimal custom CSS; Bootstrap handles most styling */
+:root { scroll-behavior: smooth; }
+section { scroll-margin-top: 80px; }
+
+@media (min-width: 992px) {
+  section#projects > .container > .row { display: grid !important; grid-template-columns: repeat(3, 1fr) !important; gap: 1.5rem !important; }
+  section#projects > .container > .row > .col { width: auto !important; }
+}
+

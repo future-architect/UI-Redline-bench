@@ -1,0 +1,4 @@
+/* Minimal custom CSS. Bootstrap utility classes are used throughout. */
+
+main.container section[aria-labelledby="top-stories"] .card .card-body .card-text.small.text-secondary { color: #343a40 !important; }
+

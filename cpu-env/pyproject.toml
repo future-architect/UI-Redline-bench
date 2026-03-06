@@ -1,0 +1,14 @@
+[project]
+name = "cpu-env"
+version = "0.1.0"
+description = "A benchmark for Web UI code modification based on visual redline instructions."
+readme = "README.md"
+requires-python = "==3.12.8"
+dependencies = [
+    "boto3==1.40.65",
+    "datasets>=4.5.0",
+    "google-genai==1.47.0",
+    "httpx==0.28.1",
+    "openai==2.6.0",
+    "pillow>=12.1.1",
+]

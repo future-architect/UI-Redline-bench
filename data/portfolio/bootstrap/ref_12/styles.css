@@ -1,0 +1,7 @@
+/* Minimal custom CSS; Bootstrap handles most styling */
+:root { scroll-behavior: smooth; }
+section { scroll-margin-top: 80px; }
+
+/* Increase impact and legibility of the hero headline */
+main#home .container .row .col-lg-6 h1.display-5.fw-bold { font-size: 3.25rem !important; font-weight: 800 !important; }
+

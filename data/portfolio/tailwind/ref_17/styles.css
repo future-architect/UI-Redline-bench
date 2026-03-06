@@ -1,0 +1,12 @@
+/* Additional custom styles (kept minimal as Tailwind handles layout and design) */
+
+section#home .hero-contact-btn {
+  background-color: #374151 !important; /* gray-700 */
+  color: #ffffff !important;
+  border-color: #374151 !important;
+  padding: 14px 24px !important;
+  border-radius: 9999px !important;
+  font-size: 16px !important;
+  font-weight: 700 !important;
+}
+

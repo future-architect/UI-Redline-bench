@@ -1,0 +1,3 @@
+/* Minimal custom CSS: Tailwind handles layout and styling */
+
+section#shop .group .p-4 .flex.items-center.justify-between button { background-color: #ff5722 !important; color: #ffffff !important; padding: 10px 16px !important; font-size: 14px !important; font-weight: 600 !important; border-radius: 10px !important; border: 2px solid #cc3d0d !important; box-shadow: 0 2px 0 #cc3d0d !important; }

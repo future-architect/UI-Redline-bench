@@ -1,0 +1,6 @@
+/* Minimal custom CSS: hide scrollbars for the breaking news ticker (not available in core Tailwind) */
+.no-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
+.no-scrollbar::-webkit-scrollbar { display: none; }
+
+header .bg-red-600 .max-w-7xl .flex .breaking-label { display: inline-block !important; background: #ffffff !important; color: #b91c1c !important; font-weight: 700 !important; font-size: 12px !important; text-transform: uppercase !important; padding: 2px 8px !important; border-radius: 9999px !important; border: 1px solid rgba(185,28,28,0.25) !important; }
+

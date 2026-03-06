@@ -1,0 +1,4 @@
+/* Minimal custom CSS: Tailwind handles layout and styling */
+
+section#shop .group .product-rating-label { margin-left:6px; font-size:0.875rem; color:#374151 !important; font-weight:500; }
+

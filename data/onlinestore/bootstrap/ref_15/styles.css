@@ -1,0 +1,10 @@
+/* Minimal custom styles; most layout uses Bootstrap classes */
+.fit-cover { object-fit: cover; }
+
+/* Align product cards in Featured Products grid */
+section#shop .card .card-body { display: flex; flex-direction: column; }
+section#shop .card .card-body h3.h6 { margin-bottom: 8px; min-height: 40px; }
+section#shop .card .card-body .text-warning { margin-bottom: 8px; }
+section#shop .card .card-body .d-flex.justify-content-between { margin-top: auto; }
+section#shop .card .ratio { border-bottom: 1px solid #f1f3f5; }
+

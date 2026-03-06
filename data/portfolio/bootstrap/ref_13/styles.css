@@ -1,0 +1,7 @@
+/* Minimal custom CSS; Bootstrap handles most styling */
+:root { scroll-behavior: smooth; }
+section { scroll-margin-top: 80px; }
+
+/* Emphasize primary action buttons in project cards */
+section#projects .card .card-footer .d-flex a.btn.btn-sm.btn-outline-primary { background-color: #0d6efd !important; color: #ffffff !important; border-color: #0d6efd !important; padding: 10px 16px !important; font-weight: 600 !important; border-radius: 8px !important; font-size: 0.95rem !important; }
+

@@ -1,0 +1,7 @@
+/* Minimal custom CSS: Tailwind handles layout and styling */
+
+/* Increase placeholder contrast for header search input */
+input[placeholder="Search products"]::placeholder {
+  color: #4B5563 !important; /* Tailwind gray-700 */
+}
+

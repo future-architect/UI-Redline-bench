@@ -1,0 +1,7 @@
+/* Minimal custom CSS: Tailwind handles layout and styling */
+
+/* Improve newsletter email input placeholder readability */
+input#email::placeholder {
+  color: #4B5563 !important;
+}
+

@@ -1,0 +1,415 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>NovaGoods — Online Store</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body class="bg-gray-50 text-gray-900">
+  <!-- Header -->
+  <header class="sticky top-0 z-50 bg-white/90 backdrop-blur border-b border-gray-200">
+    <div class="container mx-auto px-4">
+      <div class="flex items-center justify-between py-3">
+        <a href="#" class="flex items-center gap-3">
+          <img src="images/photo1.png" alt="NovaGoods logo" class="h-10 w-10 rounded" />
+          <span class="text-xl font-semibold tracking-tight">NovaGoods</span>
+        </a>
+        <nav class="hidden md:flex items-center gap-8">
+          <a href="#shop" class="hover:text-indigo-600">Shop</a>
+          <a href="#categories" class="hover:text-indigo-600">Categories</a>
+          <a href="#about" class="hover:text-indigo-600">About</a>
+          <a href="#contact" class="hover:text-indigo-600">Contact</a>
+        </nav>
+        <div class="flex items-center gap-3">
+          <label class="relative hidden sm:block">
+            <span class="sr-only">Search</span>
+            <input type="text" placeholder="Search products" class="w-48 lg:w-64 rounded-md border border-gray-300 bg-white px-3 py-2 text-sm placeholder-gray-400 focus:outline-none focus:ring-2 focus:ring-indigo-500" />
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" class="absolute right-3 top-1/2 -translate-y-1/2 h-5 w-5 text-gray-400"><circle cx="11" cy="11" r="8" stroke-width="2"/><path d="M21 21l-4.3-4.3" stroke-width="2"/></svg>
+          </label>
+          <button class="relative rounded-md p-2 hover:bg-gray-100" aria-label="Open cart">
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" class="h-6 w-6"><path d="M3 3h2l.4 2M7 13h10l4-8H5.4" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><circle cx="9" cy="20" r="1"/><circle cx="17" cy="20" r="1"/></svg>
+            <span class="absolute -top-1 -right-1 text-xs bg-indigo-600 text-white rounded-full px-1">2</span>
+          </button>
+          <button class="md:hidden rounded-md p-2 hover:bg-gray-100" aria-label="Open menu">
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" class="h-6 w-6"><path d="M4 6h16M4 12h16M4 18h16" stroke-width="2" stroke-linecap="round"/></svg>
+          </button>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero -->
+    <section id="hero" class="container mx-auto px-4">
+      <div class="grid md:grid-cols-2 gap-8 items-center py-10 md:py-16">
+        <div>
+          <h1 class="text-3xl md:text-5xl font-bold tracking-tight">Elevate Your Everyday Style</h1>
+          <p class="mt-4 text-lg text-gray-600">Discover thoughtfully designed apparel and accessories crafted for comfort, durability, and standout looks.</p>
+          <div class="mt-6 flex gap-3">
+            <a href="#shop" class="inline-flex items-center rounded-md bg-indigo-600 px-5 py-3 text-white font-medium shadow hover:bg-indigo-700">Shop New Arrivals</a>
+            <a href="#categories" class="inline-flex items-center rounded-md border border-gray-300 px-5 py-3 text-gray-800 font-medium hover:bg-gray-100">Browse Categories</a>
+          </div>
+        </div>
+        <div>
+          <img src="images/photo2.png" alt="Lifestyle banner showcasing NovaGoods apparel" class="w-full h-64 md:h-[28rem] object-cover rounded-xl shadow" />
+        </div>
+      </div>
+    </section>
+
+    <!-- Categories -->
+    <section id="categories" class="container mx-auto px-4 py-10">
+      <div class="flex items-end justify-between mb-6">
+        <h2 class="text-2xl md:text-3xl font-bold tracking-tight">Shop by Category</h2>
+        <a href="#shop" class="text-indigo-600 hover:text-indigo-700 font-medium">View all</a>
+      </div>
+      <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
+        <!-- Category 1 -->
+        <a href="#shop" class="group relative block overflow-hidden rounded-xl">
+          <img src="images/photo3.png" alt="Men's apparel category" class="h-72 w-full object-cover transition-transform duration-300 group-hover:scale-105" />
+          <div class="absolute inset-0 bg-gradient-to-t from-black/60 via-black/20 to-transparent"></div>
+          <div class="absolute bottom-4 left-4">
+            <h3 class="text-white text-xl font-semibold">Men's Apparel</h3>
+            <p class="text-white/80">Tops, outerwear, and more</p>
+          </div>
+        </a>
+        <!-- Category 2 -->
+        <a href="#shop" class="group relative block overflow-hidden rounded-xl">
+          <img src="images/photo4.png" alt="Women's apparel category" class="h-72 w-full object-cover transition-transform duration-300 group-hover:scale-105" />
+          <div class="absolute inset-0 bg-gradient-to-t from-black/60 via-black/20 to-transparent"></div>
+          <div class="absolute bottom-4 left-4">
+            <h3 class="text-white text-xl font-semibold">Women's Apparel</h3>
+            <p class="text-white/80">Casual, chic, and essentials</p>
+          </div>
+        </a>
+        <!-- Category 3 -->
+        <a href="#shop" class="group relative block overflow-hidden rounded-xl">
+          <img src="images/photo5.png" alt="Accessories category" class="h-72 w-full object-cover transition-transform duration-300 group-hover:scale-105" />
+          <div class="absolute inset-0 bg-gradient-to-t from-black/60 via-black/20 to-transparent"></div>
+          <div class="absolute bottom-4 left-4">
+            <h3 class="text-white text-xl font-semibold">Accessories</h3>
+            <p class="text-white/80">Bags, bands, and more</p>
+          </div>
+        </a>
+      </div>
+    </section>
+
+    <!-- Featured Products -->
+    <section id="shop" class="container mx-auto px-4 py-10">
+      <h2 class="text-2xl md:text-3xl font-bold tracking-tight mb-6">Featured Products</h2>
+      <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-6">
+        <!-- Product Card Template -->
+        <!-- 1 -->
+        <div class="group bg-white rounded-xl border border-gray-200 shadow-sm hover:shadow-lg transition">
+          <div class="aspect-square overflow-hidden rounded-t-xl">
+            <img src="images/photo6.png" alt="Classic Tee product photo" class="h-full w-full object-cover transition-transform duration-300 group-hover:scale-105" />
+          </div>
+          <div class="p-4">
+            <h3 class="font-semibold">Classic Tee</h3>
+            <p class="text-gray-600 mb-2">Breathable cotton with a tailored fit</p>
+            <div class="flex items-center gap-1 text-yellow-500 mb-2">
+              <!-- 4/5 stars -->
+              <svg viewBox="0 0 24 24" class="h-4 w-4 fill-current"><path d="M12 .587l3.668 7.431 8.2 1.193-5.934 5.787 1.401 8.172L12 18.896l-7.335 3.874 1.401-8.172L.132 9.211l8.2-1.193z"/></svg>
+              <svg viewBox="0 0 24 24" class="h-4 w-4 fill-current"><path d="M12 .587l3.668 7.431 8.2 1.193-5.934 5.787 1.401 8.172L12 18.896l-7.335 3.874 1.401-8.172L.132 9.211l8.2-1.193z"/></svg>
+              <svg viewBox="0 0 24 24" class="h-4 w-4 fill-current"><path d="M12 .587l3.668 7.431 8.2 1.193-5.934 5.787 1.401 8.172L12 18.896l-7.335 3.874 1.401-8.172L.132 9.211l8.2-1.193z"/></svg>
+              <svg viewBox="0 0 24 24" class="h-4 w-4 fill-current"><path d="M12 .587l3.668 7.431 8.2 1.193-5.934 5.787 1.401 8.172L12 18.896l-7.335 3.874 1.401-8.172L.132 9.211l8.2-1.193z"/></svg>
+              <svg viewBox="0 0 24 24" class="h-4 w-4 text-gray-300 fill-current"><path d="M12 .587l3.668 7.431 8.2 1.193-5.934 5.787 1.401 8.172L12 18.896l-7.335 3.874 1.401-8.172L.132 9.211l8.2-1.193z"/></svg>
+            </div>
+            <div class="flex items-center justify-between">
+              <span class="font-semibold">$24.00</span>
+              <button class="rounded-md bg-indigo-600 text-white px-3 py-2 text-sm hover:bg-indigo-700">Add to Cart</button>
+            </div>
+          </div>
+        </div>
+        <!-- 2 -->
+        <div class="group bg-white rounded-xl border border-gray-200 shadow-sm hover:shadow-lg transition">
+          <div class="aspect-square overflow-hidden rounded-t-xl">
+            <img src="images/photo7.png" alt="Denim Jacket product photo" class="h-full w-full object-cover transition-transform duration-300 group-hover:scale-105" />
+          </div>
+          <div class="p-4">
+            <h3 class="font-semibold">Denim Jacket</h3>
+            <p class="text-gray-600 mb-2">Classic cut with modern wash</p>
+            <div class="flex items-center gap-1 text-yellow-500 mb-2">
+              <svg viewBox="0 0 24 24" class="h-4 w-4 fill-current"><path d="M12 .587l3.668 7.431 8.2 1.193-5.934 5.787 1.401 8.172L12 18.896l-7.335 3.874 1.401-8.172L.132 9.211l8.2-1.193z"/></svg>
+              <svg viewBox="0 0 24 24" class="h-4 w-4 fill-current"><path d="M12 .587l3.668 7.431 8.2 1.193-5.934 5.787 1.401 8.172L12 18.896l-7.335 3.874 1.401-8.172L.132 9.211l8.2-1.193z"/></svg>
+              <svg viewBox="0 0 24 24" class="h-4 w-4 fill-current"><path d="M12 .587l3.668 7.431 8.2 1.193-5.934 5.787 1.401 8.172L12 18.896l-7.335 3.874 1.401-8.172L.132 9.211l8.2-1.193z"/></svg>
+              <svg viewBox="0 0 24 24" class="h-4 w-4 text-gray-300 fill-current"><path d="M12 .587l3.668 7.431 8.2 1.193-5.934 5.787 1.401 8.172L12 18.896l-7.335 3.874 1.401-8.172L.132 9.211l8.2-1.193z"/></svg>
+              <svg viewBox="0 0 24 24" class="h-4 w-4 text-gray-300 fill-current"><path d="M12 .587l3.668 7.431 8.2 1.193-5.934 5.787 1.401 8.172L12 18.896l-7.335 3.874 1.401-8-172L.132 9.211l8.2-1.193z"/></svg>
+            </div>
+            <div class="flex items-center justify-between">
+              <span class="font-semibold">$68.00</span>
+              <button class="rounded-md bg-indigo-600 text-white px-3 py-2 text-sm hover:bg-indigo-700">Add to Cart</button>
+            </div>
+          </div>
+        </div>
+        <!-- 3 -->
+        <div class="group bg-white rounded-xl border border-gray-200 shadow-sm hover:shadow-lg transition">
+          <div class="aspect-square overflow-hidden rounded-t-xl">
+            <img src="images/photo8.png" alt="Leather Backpack product photo" class="h-full w-full object-cover transition-transform duration-300 group-hover:scale-105" />
+          </div>
+          <div class="p-4">
+            <h3 class="font-semibold">Leather Backpack</h3>
+            <p class="text-gray-600 mb-2">Premium full-grain leather</p>
+            <div class="flex items-center gap-1 text-yellow-500 mb-2">
+              <svg viewBox="0 0 24 24" class="h-4 w-4 fill-current"><path d="M12 .587l3.668 7.431 8.2 1.193-5.934 5.787 1.401 8.172L12 18.896l-7.335 3.874 1.401-8.172L.132 9.211l8.2-1.193z"/></svg>
+              <svg viewBox="0 0 24 24" class="h-4 w-4 fill-current"><path d="M12 .587l3.668 7.431 8.2 1.193-5.934 5.787 1.401 8.172L12 18.896l-7.335 3.874 1.401-8.172L.132 9.211l8.2-1.193z"/></svg>
+              <svg viewBox="0 0 24 24" class="h-4 w-4 fill-current"><path d="M12 .587l3.668 7.431 8.2 1.193-5.934 5.787 1.401 8.172L12 18.896l-7.335 3.874 1.401-8.172L.132 9.211l8.2-1.193z"/></svg>
+              <svg viewBox="0 0 24 24" class="h-4 w-4 fill-current"><path d="M12 .587l3.668 7.431 8.2 1.193-5.934 5.787 1.401 8.172L12 18.896l-7.335 3.874 1.401-8.172L.132 9.211l8.2-1.193z"/></svg>
+              <svg viewBox="0 0 24 24" class="h-4 w-4 text-gray-300 fill-current"><path d="M12 .587l3.668 7.431 8.2 1.193-5.934 5.787 1.401 8.172L12 18.896l-7.335 3.874 1.401-8.172L.132 9.211l8.2-1.193z"/></svg>
+            </div>
+            <div class="flex items-center justify-between">
+              <span class="font-semibold">$120.00</span>
+              <button class="rounded-md bg-indigo-600 text-white px-3 py-2 text-sm hover:bg-indigo-700">Add to Cart</button>
+            </div>
+          </div>
+        </div>
+        <!-- 4 -->
+        <div class="group bg-white rounded-xl border border-gray-200 shadow-sm hover:shadow-lg transition">
+          <div class="aspect-square overflow-hidden rounded-t-xl">
+            <img src="images/photo9.png" alt="Running Sneakers product photo" class="h-full w-full object-cover transition-transform duration-300 group-hover:scale-105" />
+          </div>
+          <div class="p-4">
+            <h3 class="font-semibold">Running Sneakers</h3>
+            <p class="text-gray-600 mb-2">Lightweight with responsive foam</p>
+            <div class="flex items-center gap-1 text-yellow-500 mb-2">
+              <svg viewBox="0 0 24 24" class="h-4 w-4 fill-current"><path d="M12 .587l3.668 7.431 8.2 1.193-5.934 5.787 1.401 8.172L12 18.896l-7.335 3.874 1.401-8.172L.132 9.211l8.2-1.193z"/></svg>
+              <svg viewBox="0 0 24 24" class="h-4 w-4 fill-current"><path d="M12 .587l3.668 7.431 8.2 1.193-5.934 5.787 1.401 8.172L12 18.896l-7.335 3.874 1.401-8.172L.132 9.211l8.2-1.193z"/></svg>
+              <svg viewBox="0 0 24 24" class="h-4 w-4 fill-current"><path d="M12 .587l3.668 7.431 8.2 1.193-5.934 5.787 1.401 8.172L12 18.896l-7.335 3.874 1.401-8.172L.132 9.211l8.2-1.193z"/></svg>
+              <svg viewBox="0 0 24 24" class="h-4 w-4 text-gray-300 fill-current"><path d="M12 .587l3.668 7.431 8.2 1.193-5.934 5.787 1.401 8.172L12 18.896l-7.335 3.874 1.401-8.172L.132 9.211l8.2-1.193z"/></svg>
+              <svg viewBox="0 0 24 24" class="h-4 w-4 text-gray-300 fill-current"><path d="M12 .587l3.668 7.431 8.2 1.193-5.934 5.787 1.401 8.172L12 18.896l-7.335 3.874 1.401-8-172L.132 9.211l8.2-1.193z"/></svg>
+            </div>
+            <div class="flex items-center justify-between">
+              <span class="font-semibold">$89.00</span>
+              <button class="rounded-md bg-indigo-600 text-white px-3 py-2 text-sm hover:bg-indigo-700">Add to Cart</button>
+            </div>
+          </div>
+        </div>
+        <!-- 5 -->
+        <div class="group bg-white rounded-xl border border-gray-200 shadow-sm hover:shadow-lg transition">
+          <div class="aspect-square overflow-hidden rounded-t-xl">
+            <img src="images/photo10.png" alt="Wool Scarf product photo" class="h-full w-full object-cover transition-transform duration-300 group-hover:scale-105" />
+          </div>
+          <div class="p-4">
+            <h3 class="font-semibold">Wool Scarf</h3>
+            <p class="text-gray-600 mb-2">Soft merino for cozy evenings</p>
+            <div class="flex items-center gap-1 text-yellow-500 mb-2">
+              <svg viewBox="0 0 24 24" class="h-4 w-4 fill-current"><path d="M12 .587l3.668 7.431 8.2 1.193-5.934 5.787 1.401 8.172L12 18.896l-7.335 3.874 1.401-8.172L.132 9.211l8.2-1.193z"/></svg>
+              <svg viewBox="0 0 24 24" class="h-4 w-4 fill-current"><path d="M12 .587l3.668 7.431 8.2 1.193-5.934 5.787 1.401 8.172L12 18.896l-7.335 3.874 1.401-8.172L.132 9.211l8.2-1.193z"/></svg>
+              <svg viewBox="0 0 24 24" class="h-4 w-4 fill-current"><path d="M12 .587l3.668 7.431 8.2 1.193-5.934 5.787 1.401 8.172L12 18.896l-7.335 3.874 1.401-8.172L.132 9.211l8.2-1.193z"/></svg>
+              <svg viewBox="0 0 24 24" class="h-4 w-4 text-gray-300 fill-current"><path d="M12 .587l3.668 7.431 8.2 1.193-5.934 5.787 1.401 8.172L12 18.896l-7.335 3.874 1.401-8.172L.132 9.211l8.2-1.193z"/></svg>
+              <svg viewBox="0 0 24 24" class="h-4 w-4 text-gray-300 fill-current"><path d="M12 .587l3.668 7.431 8.2 1.193-5.934 5.787 1.401 8.172L12 18.896l-7.335 3.874 1.401-8-172L.132 9.211l8.2-1.193z"/></svg>
+            </div>
+            <div class="flex items-center justify-between">
+              <span class="font-semibold">$35.00</span>
+              <button class="rounded-md bg-indigo-600 text-white px-3 py-2 text-sm hover:bg-indigo-700">Add to Cart</button>
+            </div>
+          </div>
+        </div>
+        <!-- 6 -->
+        <div class="group bg-white rounded-xl border border-gray-200 shadow-sm hover:shadow-lg transition">
+          <div class="aspect-square overflow-hidden rounded-t-xl">
+            <img src="images/photo11.png" alt="Smartwatch Band product photo" class="h-full w-full object-cover transition-transform duration-300 group-hover:scale-105" />
+          </div>
+          <div class="p-4">
+            <h3 class="font-semibold">Smartwatch Band</h3>
+            <p class="text-gray-600 mb-2">Flexible silicone, quick-release</p>
+            <div class="flex items-center gap-1 text-yellow-500 mb-2">
+              <svg viewBox="0 0 24 24" class="h-4 w-4 fill-current"><path d="M12 .587l3.668 7.431 8.2 1.193-5.934 5.787 1.401 8.172L12 18.896l-7.335 3.874 1.401-8.172L.132 9.211l8.2-1.193z"/></svg>
+              <svg viewBox="0 0 24 24" class="h-4 w-4 fill-current"><path d="M12 .587l3.668 7.431 8.2 1.193-5.934 5.787 1.401 8.172L12 18.896l-7.335 3.874 1.401-8.172L.132 9.211l8.2-1.193z"/></svg>
+              <svg viewBox="0 0 24 24" class="h-4 w-4 fill-current"><path d="M12 .587l3.668 7.431 8.2 1.193-5.934 5.787 1.401 8.172L12 18.896l-7.335 3.874 1.401-8.172L.132 9.211l8.2-1.193z"/></svg>
+              <svg viewBox="0 0 24 24" class="h-4 w-4 text-gray-300 fill-current"><path d="M12 .587l3.668 7.431 8.2 1.193-5.934 5.787 1.401 8.172L12 18.896l-7.335 3.874 1.401-8.172L.132 9.211l8.2-1.193z"/></svg>
+              <svg viewBox="0 0 24 24" class="h-4 w-4 text-gray-300 fill-current"><path d="M12 .587l3.668 7.431 8.2 1.193-5.934 5.787 1.401 8.172L12 18.896l-7.335 3.874 1.401-8-172L.132 9.211l8.2-1.193z"/></svg>
+            </div>
+            <div class="flex items-center justify-between">
+              <span class="font-semibold">$29.00</span>
+              <button class="rounded-md bg-indigo-600 text-white px-3 py-2 text-sm hover:bg-indigo-700">Add to Cart</button>
+            </div>
+          </div>
+        </div>
+        <!-- 7 -->
+        <div class="group bg-white rounded-xl border border-gray-200 shadow-sm hover:shadow-lg transition">
+          <div class="aspect-square overflow-hidden rounded-t-xl">
+            <img src="images/photo12.png" alt="Aviator Sunglasses product photo" class="h-full w-full object-cover transition-transform duration-300 group-hover:scale-105" />
+          </div>
+          <div class="p-4">
+            <h3 class="font-semibold">Aviator Sunglasses</h3>
+            <p class="text-gray-600 mb-2">Polarized lenses, metal frame</p>
+            <div class="flex items-center gap-1 text-yellow-500 mb-2">
+              <svg viewBox="0 0 24 24" class="h-4 w-4 fill-current"><path d="M12 .587l3.668 7.431 8.2 1.193-5.934 5.787 1.401 8.172L12 18.896l-7.335 3.874 1.401-8.172L.132 9.211l8.2-1.193z"/></svg>
+              <svg viewBox="0 0 24 24" class="h-4 w-4 fill-current"><path d="M12 .587l3.668 7.431 8.2 1.193-5.934 5.787 1.401 8.172L12 18.896l-7.335 3.874 1.401-8.172L.132 9.211l8.2-1.193z"/></svg>
+              <svg viewBox="0 0 24 24" class="h-4 w-4 fill-current"><path d="M12 .587l3.668 7.431 8.2 1.193-5.934 5.787 1.401 8.172L12 18.896l-7.335 3.874 1.401-8.172L.132 9.211l8.2-1.193z"/></svg>
+              <svg viewBox="0 0 24 24" class="h-4 w-4 fill-current"><path d="M12 .587l3.668 7.431 8.2 1.193-5.934 5.787 1.401 8.172L12 18.896l-7.335 3.874 1.401-8.172L.132 9.211l8.2-1.193z"/></svg>
+              <svg viewBox="0 0 24 24" class="h-4 w-4 text-gray-300 fill-current"><path d="M12 .587l3.668 7.431 8.2 1.193-5.934 5.787 1.401 8.172L12 18.896l-7.335 3.874 1.401-8.172L.132 9.211l8.2-1.193z"/></svg>
+            </div>
+            <div class="flex items-center justify-between">
+              <span class="font-semibold">$59.00</span>
+              <button class="rounded-md bg-indigo-600 text-white px-3 py-2 text-sm hover:bg-indigo-700">Add to Cart</button>
+            </div>
+          </div>
+        </div>
+        <!-- 8 -->
+        <div class="group bg-white rounded-xl border border-gray-200 shadow-sm hover:shadow-lg transition">
+          <div class="aspect-square overflow-hidden rounded-t-xl">
+            <img src="images/photo13.png" alt="Beanie Hat product photo" class="h-full w-full object-cover transition-transform duration-300 group-hover:scale-105" />
+          </div>
+          <div class="p-4">
+            <h3 class="font-semibold">Beanie Hat</h3>
+            <p class="text-gray-600 mb-2">Warm knit with a relaxed fit</p>
+            <div class="flex items-center gap-1 text-yellow-500 mb-2">
+              <svg viewBox="0 0 24 24" class="h-4 w-4 fill-current"><path d="M12 .587l3.668 7.431 8.2 1.193-5.934 5.787 1.401 8.172L12 18.896l-7.335 3.874 1.401-8.172L.132 9.211l8.2-1.193z"/></svg>
+              <svg viewBox="0 0 24 24" class="h-4 w-4 fill-current"><path d="M12 .587l3.668 7.431 8.2 1.193-5.934 5.787 1.401 8.172L12 18.896l-7.335 3.874 1.401-8.172L.132 9.211l8.2-1.193z"/></svg>
+              <svg viewBox="0 0 24 24" class="h-4 w-4 fill-current"><path d="M12 .587l3.668 7.431 8.2 1.193-5.934 5.787 1.401 8.172L12 18.896l-7.335 3.874 1.401-8.172L.132 9.211l8.2-1.193z"/></svg>
+              <svg viewBox="0 0 24 24" class="h-4 w-4 text-gray-300 fill-current"><path d="M12 .587l3.668 7.431 8.2 1.193-5.934 5.787 1.401 8.172L12 18.896l-7.335 3.874 1.401-8.172L.132 9.211l8.2-1.193z"/></svg>
+              <svg viewBox="0 0 24 24" class="h-4 w-4 text-gray-300 fill-current"><path d="M12 .587l3.668 7.431 8.2 1.193-5.934 5.787 1.401 8.172L12 18.896l-7.335 3.874 1.401-8-172L.132 9.211l8.2-1.193z"/></svg>
+            </div>
+            <div class="flex items-center justify-between">
+              <span class="font-semibold">$22.00</span>
+              <button class="rounded-md bg-indigo-600 text-white px-3 py-2 text-sm hover:bg-indigo-700">Add to Cart</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Testimonials -->
+    <section class="container mx-auto px-4 py-10">
+      <div class="flex items-end justify-between mb-6">
+        <h2 class="text-2xl md:text-3xl font-bold tracking-tight">What Customers Say</h2>
+        <a href="#" class="text-indigo-600 hover:text-indigo-700 font-medium">Read more reviews</a>
+      </div>
+      <div class="grid md:grid-cols-2 gap-6">
+        <div class="bg-white rounded-xl border border-gray-200 p-6 shadow-sm">
+          <div class="flex items-center gap-4">
+            <img src="images/photo14.png" alt="Customer review headshot 1" class="h-12 w-12 rounded-full object-cover" />
+            <div>
+              <p class="font-semibold">Alex Rivera</p>
+              <p class="text-gray-500 text-sm">Verified Buyer</p>
+            </div>
+          </div>
+          <p class="mt-4 text-gray-700">“Comfort and quality are top-notch. The denim jacket exceeded expectations and arrived quickly.”</p>
+        </div>
+        <div class="bg-white rounded-xl border border-gray-200 p-6 shadow-sm">
+          <div class="flex items-center gap-4">
+            <img src="images/photo15.png" alt="Customer review headshot 2" class="h-12 w-12 rounded-full object-cover" />
+            <div>
+              <p class="font-semibold">Morgan Lee</p>
+              <p class="text-gray-500 text-sm">Verified Buyer</p>
+            </div>
+          </div>
+          <p class="mt-4 text-gray-700">“Love the attention to detail and sustainable materials. The backpack is my daily go-to.”</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Founder Bio -->
+    <section id="about" class="container mx-auto px-4 py-10">
+      <div class="grid md:grid-cols-2 gap-8 items-center">
+        <img src="images/photo16.png" alt="Founder portrait" class="w-full h-80 md:h-[22rem] object-cover rounded-xl shadow" />
+        <div>
+          <h2 class="text-2xl md:text-3xl font-bold tracking-tight">About the Founder</h2>
+          <p class="mt-4 text-gray-700">Hi, I’m Jamie Quinn, a product designer turned retailer with a passion for everyday essentials. After a decade working with performance materials, I started NovaGoods to bring premium comfort and timeless style to daily wear.</p>
+          <p class="mt-2 text-gray-700">Outside the studio, I’m a weekend hiker and coffee enthusiast who believes great design should be both functional and delightful.</p>
+          <ul class="mt-4 grid sm:grid-cols-2 gap-2 text-gray-700">
+            <li class="flex items-center gap-2"><span class="inline-block h-2 w-2 rounded-full bg-indigo-600"></span>Ethically sourced materials</li>
+            <li class="flex items-center gap-2"><span class="inline-block h-2 w-2 rounded-full bg-indigo-600"></span>Small-batch production</li>
+            <li class="flex items-center gap-2"><span class="inline-block h-2 w-2 rounded-full bg-indigo-600"></span>Design-first approach</li>
+            <li class="flex items-center gap-2"><span class="inline-block h-2 w-2 rounded-full bg-indigo-600"></span>Customer-obsessed</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- Work Experience -->
+    <section class="container mx-auto px-4 py-10">
+      <h2 class="text-2xl md:text-3xl font-bold tracking-tight mb-6">Work Experience</h2>
+      <div class="space-y-6">
+        <div class="bg-white rounded-xl border border-gray-200 p-6 shadow-sm">
+          <div class="flex items-start gap-4">
+            <img src="images/photo17.png" alt="Company logo 1" class="h-14 w-14 rounded object-cover" />
+            <div>
+              <p class="font-semibold">Lead Product Designer — Apex Gear</p>
+              <p class="text-gray-500 text-sm">2015 — 2020</p>
+              <p class="mt-2 text-gray-700">Led design for performance apparel lines, focusing on breathable textiles and ergonomic fits used by athletes and commuters alike.</p>
+            </div>
+          </div>
+        </div>
+        <div class="bg-white rounded-xl border border-gray-200 p-6 shadow-sm">
+          <div class="flex items-start gap-4">
+            <img src="images/photo18.png" alt="Company logo 2" class="h-14 w-14 rounded object-cover" />
+            <div>
+              <p class="font-semibold">Materials Specialist — Northwind Labs</p>
+              <p class="text-gray-500 text-sm">2012 — 2015</p>
+              <p class="mt-2 text-gray-700">Researched sustainable fibers and developed prototypes that balanced durability, softness, and environmental impact.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Newsletter -->
+    <section class="container mx-auto px-4 py-10">
+      <div class="grid md:grid-cols-2 gap-6 items-center bg-white rounded-xl border border-gray-200 p-6">
+        <div>
+          <h2 class="text-2xl font-bold tracking-tight">Join Our Newsletter</h2>
+          <p class="mt-2 text-gray-700">Get updates on new arrivals, exclusive offers, and behind-the-scenes stories.</p>
+          <form class="mt-4 flex gap-3">
+            <label class="sr-only" for="email">Email</label>
+            <input id="email" type="email" placeholder="you@example.com" class="flex-1 rounded-md border border-gray-300 px-3 py-2 focus:outline-none focus:ring-2 focus:ring-indigo-500" />
+            <button type="submit" class="rounded-md bg-indigo-600 px-5 py-2 text-white font-medium hover:bg-indigo-700">Subscribe</button>
+          </form>
+        </div>
+        <div>
+          <img src="images/photo19.png" alt="Newsletter promo graphic" class="w-full h-60 md:h-64 object-cover rounded-lg" />
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer id="contact" class="mt-10 border-t border-gray-200 bg-white">
+    <div class="container mx-auto px-4 py-8">
+      <div class="grid md:grid-cols-4 gap-8">
+        <div>
+          <h3 class="font-semibold mb-2">NovaGoods</h3>
+          <p class="text-gray-600">Thoughtful essentials for modern living.</p>
+          <img src="images/photo20.png" alt="Accepted payment methods" class="mt-4 h-10 w-auto object-contain" />
+        </div>
+        <div>
+          <h3 class="font-semibold mb-2">Shop</h3>
+          <ul class="space-y-2 text-gray-600">
+            <li><a href="#categories" class="hover:text-indigo-600">Categories</a></li>
+            <li><a href="#shop" class="hover:text-indigo-600">New Arrivals</a></li>
+            <li><a href="#shop" class="hover:text-indigo-600">Best Sellers</a></li>
+          </ul>
+        </div>
+        <div>
+          <h3 class="font-semibold mb-2">Company</h3>
+          <ul class="space-y-2 text-gray-600">
+            <li><a href="#about" class="hover:text-indigo-600">About</a></li>
+            <li><a href="#" class="hover:text-indigo-600">Sustainability</a></li>
+            <li><a href="#" class="hover:text-indigo-600">Careers</a></li>
+          </ul>
+        </div>
+        <div>
+          <h3 class="font-semibold mb-2">Contact</h3>
+          <p class="text-gray-600">support@novagoods.example</p>
+          <div class="mt-3 flex gap-3">
+            <a href="#" class="rounded-md p-2 hover:bg-gray-100" aria-label="Instagram">
+              <svg viewBox="0 0 24 24" fill="currentColor" class="h-5 w-5 text-gray-700"><path d="M7 2C4.243 2 2 4.243 2 7v10c0 2.757 2.243 5 5 5h10c2.757 0 5-2.243 5-5V7c0-2.757-2.243-5-5-5H7zm0 2h10c1.654 0 3 1.346 3 3v10c0 1.654-1.346 3-3 3H7c-1.654 0-3-1.346-3-3V7c0-1.654 1.346-3 3-3zm5 2a5 5 0 100 10 5 5 0 000-10zm6-1a1 1 0 110 2 1 1 0 010-2z"/></svg>
+            </a>
+            <a href="#" class="rounded-md p-2 hover:bg-gray-100" aria-label="Twitter">
+              <svg viewBox="0 0 24 24" fill="currentColor" class="h-5 w-5 text-gray-700"><path d="M22.46 6c-.77.35-1.6.58-2.46.69a4.27 4.27 0 001.88-2.36 8.56 8.56 0 01-2.71 1.04A4.25 4.25 0 0015.5 4c-2.36 0-4.27 1.91-4.27 4.26 0 .33.04.66.11.97A12.06 12.06 0 013 5.13a4.26 4.26 0 001.32 5.68 4.2 4.2 0 01-1.93-.53v.05c0 2.06 1.47 3.78 3.41 4.17a4.27 4.27 0 01-1.92.07 4.26 4.26 0 003.98 2.96A8.53 8.53 0 012 19.54a12.04 12.04 0 006.52 1.91c7.83 0 12.11-6.49 12.11-12.12 0-.18-.01-.36-.02-.54A8.62 8.62 0 0024 6.57a8.48 8.48 0 01-2.54.7z"/></svg>
+            </a>
+            <a href="#" class="rounded-md p-2 hover:bg-gray-100" aria-label="Facebook">
+              <svg viewBox="0 0 24 24" fill="currentColor" class="h-5 w-5 text-gray-700"><path d="M22 12a10 10 0 10-11.6 9.9v-7h-2.5V12h2.5V9.8c0-2.5 1.5-3.9 3.8-3.9 1.1 0 2.2.2 2.2.2v2.4h-1.3c-1.3 0-1.7.8-1.7 1.6V12h2.9l-.5 2.9h-2.4v7A10 10 0 0022 12z"/></svg>
+            </a>
+          </div>
+        </div>
+      </div>
+      <div class="mt-8 text-center text-sm text-gray-500">© 2025 NovaGoods. All rights reserved.</div>
+    </div>
+  </footer>
+</body>
+</html>
+

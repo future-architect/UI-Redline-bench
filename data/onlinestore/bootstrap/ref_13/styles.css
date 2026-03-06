@@ -1,0 +1,6 @@
+/* Minimal custom styles; most layout uses Bootstrap classes */
+.fit-cover { object-fit: cover; }
+
+/* Reinforce legibility of category labels */
+#categories .card .card-body h3.h6.mb-0 { font-weight: 600 !important; }
+

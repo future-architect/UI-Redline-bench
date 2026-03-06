@@ -1,0 +1,9 @@
+/* Minimal custom CSS. Bootstrap utility classes are used throughout. */
+
+main.container section[aria-labelledby="analysis"] .vstack{display:grid !important;grid-template-columns:1fr;gap:16px !important;}
+@media (min-width: 992px){
+  main.container section[aria-labelledby="analysis"] .vstack{grid-template-columns:1fr 1fr;gap:20px !important;}
+  main.container section[aria-labelledby="analysis"] .vstack > .card{height:100% !important;}
+  main.container section[aria-labelledby="analysis"] .vstack > .card > .row{height:100% !important;}
+}
+

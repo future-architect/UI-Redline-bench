@@ -1,0 +1,13 @@
+/* Minimal custom CSS. Bootstrap utility classes are used throughout. */
+
+/* Make the primary hero call-to-action more obvious and easier to tap by increasing its size, weight, and contrast against the dark overlay */
+section.container.my-4 .card.border-0.shadow-sm.position-relative .position-absolute .w-100.bg-dark.bg-opacity-50.text-white .d-flex a.btn.btn-light.btn-sm {
+  background-color: #0d6efd !important;
+  color: #ffffff !important;
+  padding: 12px 24px !important;
+  font-weight: 700 !important;
+  border-radius: 8px !important;
+  font-size: 1rem !important;
+  border: 0 !important;
+}
+

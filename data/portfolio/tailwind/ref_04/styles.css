@@ -1,0 +1,7 @@
+/* Additional custom styles (kept minimal as Tailwind handles layout and design) */
+
+/* Improve contrast of the small date text in the Experience header */
+section#experience .flex.items-center.justify-between > span.text-sm.text-gray-500 {
+  color: #374151 !important; /* Tailwind gray-700 */
+}
+

@@ -1,0 +1,4 @@
+/* Minimal custom CSS: Tailwind handles layout and styling */
+
+#hero p.text-lg.text-gray-600 { font-size: 1.2rem !important; font-weight: 500 !important; }
+

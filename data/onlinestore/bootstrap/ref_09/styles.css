@@ -1,0 +1,6 @@
+/* Minimal custom styles; most layout uses Bootstrap classes */
+.fit-cover { object-fit: cover; }
+
+/* Darker amber stars for better contrast on white */
+section#shop .card .text-warning { color: #a66e00 !important; }
+

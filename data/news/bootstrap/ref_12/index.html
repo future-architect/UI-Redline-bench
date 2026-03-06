@@ -1,0 +1,462 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>NewsPulse — Fictional News Website</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet" />
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css" rel="stylesheet" />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body class="bg-light">
+    <!-- Navbar -->
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+      <div class="container">
+        <a class="navbar-brand fw-bold" href="#">NewsPulse</a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarNav">
+          <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+            <li class="nav-item"><a class="nav-link active" aria-current="page" href="#">Home</a></li>
+            <li class="nav-item"><a class="nav-link" href="#world">World</a></li>
+            <li class="nav-item"><a class="nav-link" href="#business">Business</a></li>
+            <li class="nav-item"><a class="nav-link" href="#tech">Tech</a></li>
+            <li class="nav-item"><a class="nav-link" href="#sports">Sports</a></li>
+            <li class="nav-item"><a class="nav-link" href="#culture">Culture</a></li>
+            <li class="nav-item"><a class="nav-link" href="#about">About</a></li>
+            <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+          </ul>
+          <form class="d-flex" role="search">
+            <input class="form-control me-2" type="search" placeholder="Search" aria-label="Search" />
+            <button class="btn btn-outline-light" type="submit">Search</button>
+          </form>
+        </div>
+      </div>
+    </nav>
+
+    <!-- Breaking News Bar -->
+    <div class="bg-warning bg-gradient py-2">
+      <div class="container d-flex align-items-center justify-content-between">
+        <div class="d-flex align-items-center">
+          <span class="badge text-bg-dark me-2">Breaking News</span>
+          <span class="fw-semibold">Global summit reaches tentative accord on climate financing.</span>
+        </div>
+        <a href="#" class="link-dark">Read more</a>
+      </div>
+    </div>
+
+    <!-- Hero Lead Story -->
+    <section class="container my-4">
+      <div class="card border-0 shadow-sm position-relative">
+        <img src="images/photo1.png" class="card-img-top" alt="Lead story banner showing city skyline at dusk" />
+        <div class="position-absolute top-0 start-0 w-100 h-100 d-flex align-items-end">
+          <div class="w-100 bg-dark bg-opacity-50 text-white p-4">
+            <span class="badge text-bg-danger mb-2">Exclusive</span>
+            <h1 class="h3 h-lg-1">Inside the Talks: How Negotiators Crafted a Last-Minute Climate Deal</h1>
+            <p class="mb-3">NewsPulse correspondents share on-the-ground insights from the negotiation rooms and the ripple effects for global markets.</p>
+            <div class="d-flex justify-content-between align-items-center">
+              <div class="small">By Alex Rivera • 8 min read • Updated 1h ago</div>
+              <a href="#" class="btn btn-light btn-sm">Read Full Story</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <main class="container">
+      <div class="row g-4">
+        <!-- Main Content -->
+        <div class="col-lg-8">
+          <!-- Top Stories -->
+          <section aria-labelledby="top-stories">
+            <div class="d-flex align-items-center mb-3">
+              <h2 id="top-stories" class="h4 mb-0">Top Stories</h2>
+              <span class="ms-2 badge text-bg-primary">Latest</span>
+            </div>
+            <div class="row row-cols-1 row-cols-md-2 row-cols-lg-3 g-4">
+              <div class="col">
+                <div class="card h-100 shadow-sm">
+                  <img src="images/photo2.png" class="card-img-top" alt="Crowd at international summit venue" />
+                  <div class="card-body">
+                    <h3 class="h6">Global Leaders Chart New Course for Climate Finance</h3>
+                    <p class="card-text small text-secondary">Delegates unveil a framework to accelerate investment in clean infrastructure across developing economies.</p>
+                  </div>
+                  <div class="card-footer bg-transparent d-flex justify-content-between">
+                    <span class="small">World</span>
+                    <a href="#" class="small">Read</a>
+                  </div>
+                </div>
+              </div>
+              <div class="col">
+                <div class="card h-100 shadow-sm">
+                  <img src="images/photo3.png" class="card-img-top" alt="Close-up of a cutting-edge circuit board" />
+                  <div class="card-body">
+                    <h3 class="h6">Chipmakers Race to Reinvent AI Acceleration</h3>
+                    <p class="card-text small text-secondary">Next-gen architectures promise massive efficiency gains for data centers and edge devices.</p>
+                  </div>
+                  <div class="card-footer bg-transparent d-flex justify-content-between">
+                    <span class="small">Tech</span>
+                    <a href="#" class="small">Read</a>
+                  </div>
+                </div>
+              </div>
+              <div class="col">
+                <div class="card h-100 shadow-sm">
+                  <img src="images/photo4.png" class="card-img-top" alt="Financial chart on a digital screen" />
+                  <div class="card-body">
+                    <h3 class="h6">Markets Rally on Hopes of Policy Stability</h3>
+                    <p class="card-text small text-secondary">Analysts weigh the impact of fiscal guidance on sectors leading the rebound.</p>
+                  </div>
+                  <div class="card-footer bg-transparent d-flex justify-content-between">
+                    <span class="small">Business</span>
+                    <a href="#" class="small">Read</a>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </section>
+
+          <!-- Featured Articles -->
+          <section class="mt-4" aria-labelledby="featured">
+            <div class="d-flex align-items-center mb-3">
+              <h2 id="featured" class="h4 mb-0">Featured</h2>
+              <span class="ms-2 badge text-bg-success">In-Depth</span>
+            </div>
+
+            <div class="row g-4">
+              <div class="col-md-6">
+                <div class="card shadow-sm h-100">
+                  <div class="row g-0 h-100">
+                    <div class="col-4">
+                      <img src="images/photo5.png" class="img-fluid rounded-start h-100 w-100" alt="Investigative documents and magnifying glass" />
+                    </div>
+                    <div class="col-8">
+                      <div class="card-body">
+                        <h3 class="h6">Inside the Audit: Tracking Public Funds Across Borders</h3>
+                        <p class="card-text small text-secondary">A multi-month investigation follows how funds are allocated and monitored across agencies.</p>
+                        <a href="#" class="stretched-link"></a>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <div class="col-md-6">
+                <div class="card shadow-sm h-100">
+                  <div class="row g-0 h-100">
+                    <div class="col-4">
+                      <img src="images/photo6.png" class="img-fluid rounded-start h-100 w-100" alt="Healthcare professionals reviewing charts" />
+                    </div>
+                    <div class="col-8">
+                      <div class="card-body">
+                        <h3 class="h6">Telehealth’s New Frontier: Care Without Borders</h3>
+                        <p class="card-text small text-secondary">How virtual care is expanding access and reshaping patient outcomes worldwide.</p>
+                        <a href="#" class="stretched-link"></a>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <div class="col-md-6">
+                <div class="card shadow-sm h-100">
+                  <div class="row g-0 h-100">
+                    <div class="col-4">
+                      <img src="images/photo7.png" class="img-fluid rounded-start h-100 w-100" alt="Stadium lights and action scene from a match" />
+                    </div>
+                    <div class="col-8">
+                      <div class="card-body">
+                        <h3 class="h6">Championship Blueprint: The Science Behind Winning</h3>
+                        <p class="card-text small text-secondary">Coaches blend data and instinct to build resilient teams for the big stage.</p>
+                        <a href="#" class="stretched-link"></a>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <div class="col-md-6">
+                <div class="card shadow-sm h-100">
+                  <div class="row g-0 h-100">
+                    <div class="col-4">
+                      <img src="images/photo8.png" class="img-fluid rounded-start h-100 w-100" alt="Gallery visitors viewing modern art" />
+                    </div>
+                    <div class="col-8">
+                      <div class="card-body">
+                        <h3 class="h6">Culture Reset: How Cities Reimagine Public Art</h3>
+                        <p class="card-text small text-secondary">New initiatives bring immersive installations to everyday spaces.</p>
+                        <a href="#" class="stretched-link"></a>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </section>
+
+          <!-- In-Depth Analysis -->
+          <section class="mt-4" aria-labelledby="analysis">
+            <div class="d-flex align-items-center mb-3">
+              <h2 id="analysis" class="h4 mb-0">In-Depth Analysis</h2>
+              <span class="ms-2 badge text-bg-info">Explainers</span>
+            </div>
+            <div class="vstack gap-3">
+              <div class="card shadow-sm">
+                <div class="row g-0">
+                  <div class="col-md-4">
+                    <img src="images/photo9.png" class="img-fluid h-100 w-100" alt="Policy documents and conference microphones" />
+                  </div>
+                  <div class="col-md-8">
+                    <div class="card-body">
+                      <h3 class="h6">Policy Pathways: What the New Framework Means for You</h3>
+                      <p class="small text-secondary">From tax credits to consumer protections, we break down the changes in simple terms.</p>
+                      <div class="d-flex align-items-center gap-3 small">
+                        <span><i class="bi bi-clock"></i> 6 min read</span>
+                        <span><i class="bi bi-chat"></i> 24 comments</span>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+              <div class="card shadow-sm">
+                <div class="row g-0">
+                  <div class="col-md-4">
+                    <img src="images/photo10.png" class="img-fluid h-100 w-100" alt="Analyst reviewing economic charts and data" />
+                  </div>
+                  <div class="col-md-8">
+                    <div class="card-body">
+                      <h3 class="h6">Signals in the Noise: Decoding Market Sentiment</h3>
+                      <p class="small text-secondary">We examine indicators that investors are watching and how they shape portfolio strategy.</p>
+                      <div class="d-flex align-items-center gap-3 small">
+                        <span><i class="bi bi-clock"></i> 5 min read</span>
+                        <span><i class="bi bi-chat"></i> 12 comments</span>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+              <div class="card shadow-sm">
+                <div class="row g-0">
+                  <div class="col-md-4">
+                    <img src="images/photo11.png" class="img-fluid h-100 w-100" alt="Satellite image with climate data overlays" />
+                  </div>
+                  <div class="col-md-8">
+                    <div class="card-body">
+                      <h3 class="h6">Heat Maps: Tracking Climate Risk Across Regions</h3>
+                      <p class="small text-secondary">A data-driven look at how communities are adapting to rising temperatures.</p>
+                      <div class="d-flex align-items-center gap-3 small">
+                        <span><i class="bi bi-clock"></i> 7 min read</span>
+                        <span><i class="bi bi-chat"></i> 33 comments</span>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </section>
+
+          <!-- Bio Section -->
+          <section id="about" class="mt-4" aria-labelledby="bio">
+            <div class="d-flex align-items-center mb-3">
+              <h2 id="bio" class="h4 mb-0">Editor-in-Chief</h2>
+              <span class="ms-2 badge text-bg-secondary">Bio</span>
+            </div>
+            <div class="card shadow-sm">
+              <div class="row g-0 align-items-center">
+                <div class="col-md-3 text-center p-3">
+                  <img src="images/photo12.png" class="rounded-circle img-fluid" alt="Professional headshot of the Editor-in-Chief" />
+                </div>
+                <div class="col-md-9">
+                  <div class="card-body">
+                    <h3 class="h5 mb-1">Jordan Avery</h3>
+                    <p class="small text-secondary mb-2">Editor-in-Chief, NewsPulse</p>
+                    <p class="mb-2">Jordan Avery leads the newsroom with a focus on clarity, accountability, and impact. With over a decade of experience, Jordan has coordinated award-winning investigations and mentored reporters across beats.</p>
+                    <ul class="small text-secondary mb-0">
+                      <li>Areas of focus: public policy, finance, and technology.</li>
+                      <li>Notable projects: “Funds in Transit” (investigative series), “Signals” (weekly markets newsletter).</li>
+                      <li>Education: M.A. in Journalism, Wellington School of Media.</li>
+                    </ul>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </section>
+
+          <!-- Work Experience -->
+          <section class="mt-4" aria-labelledby="experience">
+            <div class="d-flex align-items-center mb-3">
+              <h2 id="experience" class="h4 mb-0">Work Experience</h2>
+              <span class="ms-2 badge text-bg-secondary">Career</span>
+            </div>
+            <div class="card shadow-sm">
+              <img src="images/photo13.png" class="card-img-top" alt="Collage of newsroom moments and editorial meetings" />
+              <div class="card-body">
+                <ul class="list-group list-group-flush">
+                  <li class="list-group-item">
+                    <div class="d-flex justify-content-between">
+                      <div>
+                        <strong>Editor-in-Chief</strong> — NewsPulse
+                        <div class="small text-secondary">2021–Present</div>
+                      </div>
+                      <span class="badge text-bg-primary">Leadership</span>
+                    </div>
+                    <p class="small mb-0 mt-2">Directed editorial strategy and investigative projects, implemented audience engagement initiatives, and maintained rigorous standards for reporting.</p>
+                  </li>
+                  <li class="list-group-item">
+                    <div class="d-flex justify-content-between">
+                      <div>
+                        <strong>Senior Investigative Reporter</strong> — Metro Chronicle
+                        <div class="small text-secondary">2017–2021</div>
+                      </div>
+                      <span class="badge text-bg-info">Investigations</span>
+                    </div>
+                    <p class="small mb-0 mt-2">Led cross-border reporting efforts, collaborated with data teams, and published long-form analyses on public procurement.</p>
+                  </li>
+                  <li class="list-group-item">
+                    <div class="d-flex justify-content-between">
+                      <div>
+                        <strong>Business Correspondent</strong> — City Ledger
+                        <div class="small text-secondary">2013–2017</div>
+                      </div>
+                      <span class="badge text-bg-success">Markets</span>
+                    </div>
+                    <p class="small mb-0 mt-2">Covered market trends, interviewed sector leaders, and produced weekly newsletters on investor sentiment.</p>
+                  </li>
+                </ul>
+              </div>
+            </div>
+          </section>
+
+          <!-- Newsletter Signup -->
+          <section class="mt-4" aria-labelledby="newsletter">
+            <div class="d-flex align-items-center mb-3">
+              <h2 id="newsletter" class="h4 mb-0">Get the Newsletter</h2>
+              <span class="ms-2 badge text-bg-warning">Free</span>
+            </div>
+            <div class="card shadow-sm">
+              <div class="card-body">
+                <p class="mb-2">Join “Signals,” our weekly digest on policy, business, and tech — straight to your inbox.</p>
+                <form class="row g-2" novalidate>
+                  <div class="col-md-8">
+                    <label for="email" class="visually-hidden">Email</label>
+                    <input type="email" class="form-control" id="email" placeholder="you@example.com" />
+                  </div>
+                  <div class="col-md-4 d-grid">
+                    <button type="submit" class="btn btn-primary">Subscribe</button>
+                  </div>
+                </form>
+                <div class="form-text">By subscribing, you agree to our Terms and Privacy Policy.</div>
+              </div>
+            </div>
+          </section>
+        </div>
+
+        <!-- Sidebar -->
+        <aside class="col-lg-4">
+          <!-- Latest Headlines -->
+          <section class="card shadow-sm mb-4" aria-labelledby="latest">
+            <div class="card-body">
+              <div class="d-flex align-items-center mb-2">
+                <h2 id="latest" class="h6 mb-0">Latest Headlines</h2>
+                <span class="ms-2 badge text-bg-light border">Updated</span>
+              </div>
+              <ul class="list-group list-group-flush">
+                <li class="list-group-item small">City outlines new transit plan to ease commuter congestion</li>
+                <li class="list-group-item small">Scientists unveil breakthrough in battery longevity</li>
+                <li class="list-group-item small">Regional trade talks resume amid tariff disputes</li>
+                <li class="list-group-item small">Community arts program expands to three districts</li>
+              </ul>
+            </div>
+          </section>
+
+          <!-- Trending Topics -->
+          <section class="card shadow-sm mb-4" aria-labelledby="trending">
+            <div class="card-body">
+              <div class="d-flex align-items-center mb-2">
+                <h2 id="trending" class="h6 mb-0">Trending</h2>
+                <span class="ms-2 badge text-bg-light border">Now</span>
+              </div>
+              <div class="d-flex flex-wrap gap-2">
+                <span class="badge text-bg-secondary">#Climate</span>
+                <span class="badge text-bg-secondary">#AI</span>
+                <span class="badge text-bg-secondary">#Markets</span>
+                <span class="badge text-bg-secondary">#Health</span>
+                <span class="badge text-bg-secondary">#Culture</span>
+              </div>
+            </div>
+          </section>
+
+          <!-- Sponsored / Ads -->
+          <section class="card shadow-sm mb-4" aria-labelledby="ads">
+            <div class="card-body">
+              <div class="d-flex align-items-center mb-2">
+                <h2 id="ads" class="h6 mb-0">Sponsored</h2>
+                <span class="ms-2 badge text-bg-light border">Partner</span>
+              </div>
+              <img src="images/photo14.png" class="img-fluid rounded mb-3" alt="Horizontal banner ad placeholder" />
+              <img src="images/photo15.png" class="img-fluid rounded" alt="Tall skyscraper ad placeholder" />
+            </div>
+          </section>
+
+          <!-- Follow Us -->
+          <section class="card shadow-sm" aria-labelledby="follow">
+            <div class="card-body">
+              <div class="d-flex align-items-center mb-2">
+                <h2 id="follow" class="h6 mb-0">Follow Us</h2>
+                <span class="ms-2 badge text-bg-light border">Social</span>
+              </div>
+              <div class="d-flex gap-2">
+                <a href="#" class="btn btn-outline-primary btn-sm"><i class="bi bi-twitter"></i> Twitter</a>
+                <a href="#" class="btn btn-outline-primary btn-sm"><i class="bi bi-facebook"></i> Facebook</a>
+                <a href="#" class="btn btn-outline-primary btn-sm"><i class="bi bi-instagram"></i> Instagram</a>
+              </div>
+            </div>
+          </section>
+        </aside>
+      </div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-dark text-white mt-5 pt-4">
+      <div class="container">
+        <div class="row g-4">
+          <div class="col-md-4">
+            <div class="d-flex align-items-center mb-2">
+              <img src="images/photo16.png" alt="NewsPulse logo" class="me-2" style="width:40px;height:40px;" />
+              <span class="fw-bold">NewsPulse</span>
+            </div>
+            <p class="small text-secondary">Independent reporting and analysis on policy, business, and technology. Fictional content for demonstration purposes.</p>
+          </div>
+          <div class="col-md-4">
+            <h6>Sections</h6>
+            <ul class="list-unstyled small">
+              <li><a href="#world" class="link-light">World</a></li>
+              <li><a href="#business" class="link-light">Business</a></li>
+              <li><a href="#tech" class="link-light">Tech</a></li>
+              <li><a href="#sports" class="link-light">Sports</a></li>
+              <li><a href="#culture" class="link-light">Culture</a></li>
+            </ul>
+          </div>
+          <div class="col-md-4">
+            <h6>Contact</h6>
+            <ul class="list-unstyled small">
+              <li>Email: hello@newspulse.example</li>
+              <li>Newsroom: 123 Fiction Ave, Demo City</li>
+              <li><a href="#contact" class="link-light">Contact Form</a></li>
+            </ul>
+          </div>
+        </div>
+        <div class="border-top border-secondary mt-3 pt-3 d-flex justify-content-between">
+          <div class="small">© 2025 NewsPulse. All rights reserved.</div>
+          <div class="small">
+            <a href="#" class="link-light me-3">Terms</a>
+            <a href="#" class="link-light">Privacy</a>
+          </div>
+        </div>
+      </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+  </body>
+</html>
+

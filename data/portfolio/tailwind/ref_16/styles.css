@@ -1,0 +1,4 @@
+/* Additional custom styles (kept minimal as Tailwind handles layout and design) */
+
+section#about div.order-2 p.text-gray-600 { font-size: 1.0625rem !important; }
+

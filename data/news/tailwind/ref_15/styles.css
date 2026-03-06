@@ -1,0 +1,7 @@
+/* Minimal custom CSS: hide scrollbars for the breaking news ticker (not available in core Tailwind) */
+.no-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
+.no-scrollbar::-webkit-scrollbar { display: none; }
+
+/* Increase contrast for the hero article byline on white card background */
+main section[aria-labelledby="feature-heading"] article > div.p-6 > div.flex.items-center.text-sm.text-gray-500 { color: #374151 !important; }
+

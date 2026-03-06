@@ -1,0 +1,7 @@
+/* Minimal custom CSS; Bootstrap handles most styling */
+:root { scroll-behavior: smooth; }
+section { scroll-margin-top: 80px; }
+
+/* Increase contrast for company names and dates in Work Experience cards */
+section#experience .container .card .card-body .text-secondary { color: #495057 !important; }
+

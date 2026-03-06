@@ -1,0 +1,9 @@
+/* Minimal custom styles; most layout uses Bootstrap classes */
+.fit-cover { object-fit: cover; }
+
+/* Emphasize navbar brand for quick recognition */
+nav.navbar.navbar-light.bg-white.border-bottom.sticky-top .container .navbar-brand {
+  font-size: 1.5rem !important;
+  font-weight: 700 !important;
+}
+

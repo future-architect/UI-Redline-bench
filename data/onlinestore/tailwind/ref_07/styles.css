@@ -1,0 +1,4 @@
+/* Minimal custom CSS: Tailwind handles layout and styling */
+
+header.sticky.top-0.z-50 label.relative input + svg { color: #4B5563 !important; stroke: #4B5563 !important; }
+

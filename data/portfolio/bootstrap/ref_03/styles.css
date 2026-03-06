@@ -1,0 +1,6 @@
+/* Minimal custom CSS; Bootstrap handles most styling */
+:root { scroll-behavior: smooth; }
+section { scroll-margin-top: 80px; }
+
+nav.navbar.navbar-light.bg-white.fixed-top .container .navbar-collapse .nav-cta-btn { background-color: #0d6efd !important; color: #ffffff !important; padding: 10px 18px !important; border-radius: 8px !important; font-weight: 700 !important; border: 0 !important; box-shadow: 0 2px 6px rgba(13,110,253,0.3) !important; }
+

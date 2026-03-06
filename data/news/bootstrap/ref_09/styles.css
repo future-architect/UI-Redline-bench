@@ -1,0 +1,8 @@
+/* Minimal custom CSS. Bootstrap utility classes are used throughout. */
+
+section.container.my-4 > .card.border-0.shadow-sm.position-relative > .position-absolute > .w-100.bg-dark.bg-opacity-50.text-white.p-4{padding-left:0 !important;padding-right:0 !important;}
+section.container.my-4 > .card.border-0.shadow-sm.position-relative > .position-absolute > .w-100.bg-dark.bg-opacity-50.text-white.p-4 > .hero-overlay-content{max-width:720px;margin:0 24px;}
+@media (min-width: 992px){
+  section.container.my-4 > .card.border-0.shadow-sm.position-relative > .position-absolute > .w-100.bg-dark.bg-opacity-50.text-white.p-4 > .hero-overlay-content{margin-left:40px;margin-right:40px;}
+}
+

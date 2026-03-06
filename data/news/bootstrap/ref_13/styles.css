@@ -1,0 +1,7 @@
+/* Minimal custom CSS. Bootstrap utility classes are used throughout. */
+
+/* Increase contrast for date lines in Work Experience */
+main.container section[aria-labelledby="experience"] .list-group-item .small.text-secondary {
+  color: #343a40 !important; /* Dark gray for improved readability on white */
+}
+

@@ -1,0 +1,6 @@
+/* Minimal custom CSS; Bootstrap handles most styling */
+:root { scroll-behavior: smooth; }
+section { scroll-margin-top: 80px; }
+
+nav.navbar.fixed-top .navbar-brand.fw-bold { font-size: 1.35rem !important; font-weight: 800 !important; }
+

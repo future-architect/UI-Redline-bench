@@ -1,0 +1,20 @@
+/* Minimal custom CSS: Tailwind handles layout and styling */
+
+/* Ensure equal card heights and pin the price + Add to Cart row to the bottom */
+section#shop .grid > div.group {
+  display: flex !important;
+  flex-direction: column !important;
+  height: 100% !important;
+}
+section#shop .grid > div.group .p-4 {
+  display: flex !important;
+  flex-direction: column !important;
+  flex-grow: 1 !important;
+}
+section#shop .grid > div.group .p-4 > .flex.justify-between {
+  margin-top: auto !important;
+}
+section#shop .grid {
+  align-items: stretch !important;
+}
+

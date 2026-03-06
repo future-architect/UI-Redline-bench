@@ -1,0 +1,13 @@
+/* Minimal custom styles; most layout uses Bootstrap classes */
+.fit-cover { object-fit: cover; }
+
+section.py-5.bg-white:first-of-type .hero-primary-cta {
+  background-color: #0a58ca !important;
+  border-color: #0a58ca !important;
+  color: #ffffff !important;
+  padding: 14px 28px !important;
+  font-weight: 700 !important;
+  font-size: 1.125rem !important;
+  border-radius: 0.6rem !important;
+}
+

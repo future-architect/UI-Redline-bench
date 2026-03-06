@@ -1,0 +1,4 @@
+/* Minimal custom CSS: Tailwind handles layout and styling */
+
+#categories .grid a.group .absolute.bottom-4.left-4 p { font-size: 1.0625rem !important; font-weight: 500 !important; }
+

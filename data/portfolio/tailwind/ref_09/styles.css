@@ -1,0 +1,4 @@
+/* Additional custom styles (kept minimal as Tailwind handles layout and design) */
+
+section#projects article .p-5 p.text-sm.text-gray-600 { font-size: 1rem !important; font-weight: 500 !important; }
+

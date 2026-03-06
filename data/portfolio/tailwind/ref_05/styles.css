@@ -1,0 +1,12 @@
+/* Additional custom styles (kept minimal as Tailwind handles layout and design) */
+
+header .header-resume-btn {
+  background-color: #111827 !important; /* gray-900 */
+  color: #ffffff !important;
+  border-color: #111827 !important;
+  padding: 12px 20px !important;
+  border-radius: 8px !important;
+  font-weight: 700 !important;
+  font-size: 16px !important;
+}
+

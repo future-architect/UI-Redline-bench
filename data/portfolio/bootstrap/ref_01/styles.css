@@ -1,0 +1,9 @@
+/* Minimal custom CSS; Bootstrap handles most styling */
+:root { scroll-behavior: smooth; }
+section { scroll-margin-top: 80px; }
+
+/* Header hierarchy and scannability improvements */
+nav.navbar.fixed-top.bg-white.shadow-sm { border-bottom: 1px solid #e9ecef !important; }
+nav.navbar.fixed-top .container { min-height: 64px !important; }
+nav.navbar.fixed-top .navbar-nav .nav-link { padding-left: 1rem !important; padding-right: 1rem !important; }
+

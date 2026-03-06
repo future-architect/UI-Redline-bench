@@ -1,0 +1,7 @@
+/* Minimal custom CSS: hide scrollbars for the breaking news ticker (not available in core Tailwind) */
+.no-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
+.no-scrollbar::-webkit-scrollbar { display: none; }
+
+/* Override sr-only to show the header search label visibly */
+header label[for="search"] { position: static !important; width: auto !important; height: auto !important; clip: auto !important; clip-path: none !important; padding: 0 !important; margin-right: 8px !important; display: inline-block !important; font-weight: 600 !important; color: #374151 !important; background: transparent !important; }
+

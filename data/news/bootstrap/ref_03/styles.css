@@ -1,0 +1,9 @@
+/* Minimal custom CSS. Bootstrap utility classes are used throughout. */
+
+/* Ensure the search label is legible on the dark navbar */
+nav.navbar.navbar-dark.bg-dark .container #navbarNav .d-flex label.form-label {
+  color: #ffffff !important;
+  font-weight: 600 !important;
+  margin-bottom: 0.25rem !important;
+}
+

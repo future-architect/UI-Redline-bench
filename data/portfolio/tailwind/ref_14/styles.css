@@ -1,0 +1,4 @@
+/* Additional custom styles (kept minimal as Tailwind handles layout and design) */
+
+section#home .max-w-7xl .hero-photo .hero-caption { text-align: center; margin-top: 8px; font-size: 12px; color: #6b7280 !important; }
+

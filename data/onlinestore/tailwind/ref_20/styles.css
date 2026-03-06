@@ -1,0 +1,13 @@
+/* Minimal custom CSS: Tailwind handles layout and styling */
+
+header.sticky.top-0 label.relative .search-visible-label {
+  position: absolute;
+  top: -1.25rem;
+  left: 0;
+  display: block !important;
+  font-size: 0.75rem;
+  color: #6B7280; /* Tailwind gray-500 */
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+}
+

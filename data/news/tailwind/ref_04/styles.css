@@ -1,0 +1,7 @@
+/* Minimal custom CSS: hide scrollbars for the breaking news ticker (not available in core Tailwind) */
+.no-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
+.no-scrollbar::-webkit-scrollbar { display: none; }
+
+/* Improve readability of Top Stories descriptions */
+aside.lg\:col-span-1 .space-y-4 article div.p-3 p.text-xs.text-gray-600 { color: #1F2937 !important; }
+

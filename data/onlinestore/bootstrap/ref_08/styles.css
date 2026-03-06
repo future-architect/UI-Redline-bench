@@ -1,0 +1,9 @@
+/* Minimal custom styles; most layout uses Bootstrap classes */
+.fit-cover { object-fit: cover; }
+
+/* Align search label with input in navbar */
+nav.navbar .container form[role="search"] .search-label {
+  align-self: center !important;
+  letter-spacing: 0.2px !important;
+}
+

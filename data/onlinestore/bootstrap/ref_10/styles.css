@@ -1,0 +1,9 @@
+/* Minimal custom styles; most layout uses Bootstrap classes */
+.fit-cover { object-fit: cover; }
+
+/* Categories: simplify tiles and overlay labels */
+section#categories a.card { position: relative; border: none !important; box-shadow: none !important; overflow: hidden; }
+section#categories a.card .ratio { border-radius: .5rem; }
+section#categories a.card .card-body { position: absolute; left: 0; right: 0; bottom: 0; padding: 12px 14px; background: linear-gradient(180deg, rgba(0,0,0,0) 0%, rgba(0,0,0,0.55) 100%); }
+section#categories a.card .card-body .h6 { color: #ffffff !important; margin: 0; text-align: center; }
+

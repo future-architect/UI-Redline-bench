@@ -1,0 +1,6 @@
+/* Minimal custom styles; most layout uses Bootstrap classes */
+.fit-cover { object-fit: cover; }
+
+/* Improve navbar link contrast on white background */
+.navbar.navbar-light.bg-white .navbar-nav .nav-link { color: #333333 !important; }
+

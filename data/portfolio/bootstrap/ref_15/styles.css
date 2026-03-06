@@ -1,0 +1,6 @@
+/* Minimal custom CSS; Bootstrap handles most styling */
+:root { scroll-behavior: smooth; }
+section { scroll-margin-top: 80px; }
+
+section#testimonials > .container .carousel-inner .carousel-item .col-md-10 { border-left: 4px solid #e9ecef !important; padding-left: 1rem !important; }
+

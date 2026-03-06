@@ -1,0 +1,7 @@
+/* Minimal custom CSS: hide scrollbars for the breaking news ticker (not available in core Tailwind) */
+.no-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
+.no-scrollbar::-webkit-scrollbar { display: none; }
+
+/* Increase scannability of the main feature headline */
+main .lg\:col-span-2 article .p-6 h3 { font-size: 2rem !important; font-weight: 800 !important; }
+

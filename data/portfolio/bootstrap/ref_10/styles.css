@@ -1,0 +1,14 @@
+/* Minimal custom CSS; Bootstrap handles most styling */
+:root { scroll-behavior: smooth; }
+section { scroll-margin-top: 80px; }
+
+/* Emphasize Contact form Send Message button */
+section#contact .container form .btn.btn-primary { 
+  display: block !important; 
+  width: 100% !important; 
+  padding: 14px 20px !important; 
+  border-radius: 12px !important; 
+  font-weight: 700 !important; 
+  font-size: 1.125rem !important; 
+}
+

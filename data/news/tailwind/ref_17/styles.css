@@ -1,0 +1,7 @@
+/* Minimal custom CSS: hide scrollbars for the breaking news ticker (not available in core Tailwind) */
+.no-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
+.no-scrollbar::-webkit-scrollbar { display: none; }
+
+/* Podcast primary action button */
+section[aria-labelledby="media-heading"] .podcast-listen-btn { display:inline-block !important; background-color:#0A66CC !important; color:#fff !important; padding:10px 18px !important; font-weight:700 !important; border-radius:8px !important; font-size:15px !important; }
+

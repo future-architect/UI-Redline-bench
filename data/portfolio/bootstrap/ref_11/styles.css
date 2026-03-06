@@ -1,0 +1,7 @@
+/* Minimal custom CSS; Bootstrap handles most styling */
+:root { scroll-behavior: smooth; }
+section { scroll-margin-top: 80px; }
+
+/* Improve readability of small uppercase labels in About section */
+section#about .col-md-7 .p-3.bg-light .small.text-uppercase.text-secondary { color: #495057 !important; }
+

@@ -1,0 +1,9 @@
+/* Minimal custom styles; most layout uses Bootstrap classes */
+.fit-cover { object-fit: cover; }
+
+/* Improve clarity of the small benefit line under the hero buttons */
+body > section.py-5.bg-white:first-of-type .mt-4.small.text-muted {
+  font-size: 0.95rem !important;
+  font-weight: 500 !important;
+}
+

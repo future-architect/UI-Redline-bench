@@ -1,0 +1,7 @@
+/* Minimal custom CSS. Bootstrap utility classes are used throughout. */
+
+@media (min-width: 992px){
+  body.bg-light main.container > .row.g-4 > .col-lg-8{border-right:1px solid #e6e6e6 !important;padding-right:24px !important;}
+  body.bg-light main.container > .row.g-4 > aside.col-lg-4{padding-left:24px !important;}
+}
+

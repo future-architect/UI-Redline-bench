@@ -1,0 +1,5 @@
+/* Minimal custom styles; most layout uses Bootstrap classes */
+.fit-cover { object-fit: cover; }
+
+#shop .card .rating-text { color: #6c757d !important; font-size: 0.875rem !important; }
+

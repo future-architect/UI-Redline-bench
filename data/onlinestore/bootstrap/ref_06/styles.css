@@ -1,0 +1,9 @@
+/* Minimal custom styles; most layout uses Bootstrap classes */
+.fit-cover { object-fit: cover; }
+
+/* Improve legibility of main navigation links */
+nav.navbar.navbar-light.bg-white.border-bottom.sticky-top .navbar-nav .nav-link {
+  font-size: 1.1rem !important;
+  font-weight: 500 !important;
+}
+

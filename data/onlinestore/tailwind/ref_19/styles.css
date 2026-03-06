@@ -1,0 +1,4 @@
+/* Minimal custom CSS: Tailwind handles layout and styling */
+
+section#shop .group .p-4 > a.product-details-btn { display: block !important; margin: 8px 0 12px !important; background-color: #374151 !important; color: #ffffff !important; padding: 10px 14px !important; font-size: 14px !important; font-weight: 600 !important; border-radius: 10px !important; text-align: center !important; }
+

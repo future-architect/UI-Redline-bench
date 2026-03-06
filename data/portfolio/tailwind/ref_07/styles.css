@@ -1,0 +1,5 @@
+/* Additional custom styles (kept minimal as Tailwind handles layout and design) */
+
+body #skills .max-w-7xl .lg\:col-span-2 > .mt-6.flex.flex-wrap.gap-2 { display: grid !important; grid-template-columns: repeat(3, minmax(0, 1fr)) !important; column-gap: 16px !important; row-gap: 12px !important; }
+body #skills .max-w-7xl .lg\:col-span-2 > .mt-6.flex.flex-wrap.gap-2 > span { width: 100% !important; justify-self: stretch !important; text-align: center !important; }
+

@@ -1,0 +1,4 @@
+/* Additional custom styles (kept minimal as Tailwind handles layout and design) */
+
+section#home p.text-sm.uppercase { font-size: 1rem !important; font-weight: 700 !important; }
+

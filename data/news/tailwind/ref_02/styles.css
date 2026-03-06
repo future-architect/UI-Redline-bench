@@ -1,0 +1,7 @@
+/* Minimal custom CSS: hide scrollbars for the breaking news ticker (not available in core Tailwind) */
+.no-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
+.no-scrollbar::-webkit-scrollbar { display: none; }
+
+/* Newsletter primary CTA styling */
+section[aria-labelledby="newsletter-heading"] form button[type="button"] { background-color:#005AE0 !important; color:#fff !important; border:0 !important; padding:14px 22px !important; font-size:16px !important; line-height:1 !important; border-radius:9999px !important; min-height:44px !important; box-shadow:0 1px 2px rgba(0,0,0,0.06) !important; }
+

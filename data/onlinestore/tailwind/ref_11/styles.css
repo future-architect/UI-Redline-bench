@@ -1,0 +1,11 @@
+/* Minimal custom CSS: Tailwind handles layout and styling */
+
+/* Override Tailwind grid for Featured Products: use 3 columns on large screens */
+@media (min-width: 1024px) {
+  section#shop .grid {
+    display: grid !important;
+    grid-template-columns: repeat(3, 1fr) !important;
+    gap: 24px !important;
+  }
+}
+

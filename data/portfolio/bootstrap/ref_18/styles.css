@@ -1,0 +1,6 @@
+/* Minimal custom CSS; Bootstrap handles most styling */
+:root { scroll-behavior: smooth; }
+section { scroll-margin-top: 80px; }
+
+main#home .container .row .col-lg-6 p.lead.text-secondary { font-size: 1.30rem !important; font-weight: 400 !important; }
+

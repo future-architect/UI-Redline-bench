@@ -1,0 +1,4 @@
+/* Additional custom styles (kept minimal as Tailwind handles layout and design) */
+
+/* Enhance legibility of project descriptions by darkening the small paragraph text inside each project card */
+section#projects article p.text-sm.text-gray-600 { color: #374151 !important; }

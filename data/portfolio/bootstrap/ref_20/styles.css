@@ -1,0 +1,6 @@
+/* Minimal custom CSS; Bootstrap handles most styling */
+:root { scroll-behavior: smooth; }
+section { scroll-margin-top: 80px; }
+
+#experience .container .card .card-body .text-secondary .company-label { font-weight: 600; color: #495057 !important; }
+

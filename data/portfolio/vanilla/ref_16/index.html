@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Alex Rivera — Portfolio</title>
+  <meta name="description" content="Portfolio of Alex Rivera, a product-focused frontend engineer.">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="logo" href="#">AR</a>
+      <nav class="nav">
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#work">Work</a>
+        <a href="#experience">Experience</a>
+        <a href="#testimonials">Testimonials</a>
+        <a class="btn btn--small" href="#contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero section">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <p class="eyebrow">Portfolio</p>
+          <h1>Hi, I'm Alex Rivera</h1>
+          <p class="lead">Product-focused Frontend Engineer crafting fast, accessible web experiences.</p>
+          <div class="actions">
+            <a class="btn btn--primary" href="#">Download Resume</a>
+            <a class="btn" href="#work">View Projects</a>
+          </div>
+        </div>
+        <div class="hero-media">
+          <img src="images/photo1.png" alt="Professional headshot of Alex Rivera">
+        </div>
+      </div>
+    </section>
+
+    <section id="about" class="section">
+      <div class="container about-grid">
+        <div class="about-copy">
+          <h2>About Me</h2>
+          <p>I'm Alex Rivera, a frontend engineer with a knack for turning complex ideas into simple, delightful interfaces. I specialize in design systems, performance, and accessibility.</p>
+          <p>Over the past few years, I've helped startups and established brands ship polished, user-centered products. I love collaborating across disciplines and mentoring teams.</p>
+          <ul class="stats">
+            <li><strong>6+</strong> Years Experience</li>
+            <li><strong>24</strong> Projects Delivered</li>
+            <li><strong>12</strong> Happy Clients</li>
+          </ul>
+        </div>
+        <div class="about-media">
+          <img src="images/photo2.png" alt="Alex working at a desk with a laptop">
+        </div>
+      </div>
+    </section>
+
+    <section id="skills" class="section section--alt">
+      <div class="container">
+        <h2>Skills & Tools</h2>
+        <ul class="chips">
+          <li>JavaScript (ES202x)</li>
+          <li>TypeScript</li>
+          <li>React</li>
+          <li>Node.js</li>
+          <li>CSS/Sass</li>
+          <li>Design Systems</li>
+          <li>Accessibility (a11y)</li>
+          <li>Performance</li>
+          <li>Testing (Jest / Playwright)</li>
+          <li>REST / GraphQL</li>
+          <li>Webpack / Vite</li>
+          <li>Figma</li>
+        </ul>
+      </div>
+    </section>
+
+    <section id="work" class="section">
+      <div class="container">
+        <h2>Selected Work</h2>
+        <div class="grid projects-grid">
+          <article class="project-card">
+            <img src="images/photo3.png" alt="Dashboard analytics interface">
+            <div class="project-card__body">
+              <h3>Nova Analytics</h3>
+              <p>Responsive analytics dashboard with live data visualizations and themeable components.</p>
+              <ul class="tags">
+                <li>React</li><li>D3</li><li>Design System</li>
+              </ul>
+            </div>
+          </article>
+          <article class="project-card">
+            <img src="images/photo4.png" alt="E-commerce storefront homepage">
+            <div class="project-card__body">
+              <h3>Bloom Shop</h3>
+              <p>Headless e-commerce storefront optimized for performance and conversion.</p>
+              <ul class="tags">
+                <li>Next.js</li><li>GraphQL</li><li>SSR</li>
+              </ul>
+            </div>
+          </article>
+          <article class="project-card">
+            <img src="images/photo5.png" alt="Mobile banking app screens">
+            <div class="project-card__body">
+              <h3>FinEdge Mobile</h3>
+              <p>Accessible mobile banking UI kit with reusable components and motion guidelines.</p>
+              <ul class="tags">
+                <li>React Native</li><li>Accessibility</li><li>UX</li>
+              </ul>
+            </div>
+          </article>
+          <article class="project-card">
+            <img src="images/photo6.png" alt="Marketing landing page with hero illustration">
+            <div class="project-card__body">
+              <h3>Orbit Launch</h3>
+              <p>Marketing site with A/B-tested hero sections and modular content blocks.</p>
+              <ul class="tags">
+                <li>Vue</li><li>Netlify</li><li>SEO</li>
+              </ul>
+            </div>
+          </article>
+          <article class="project-card">
+            <img src="images/photo7.png" alt="SaaS onboarding flow">
+            <div class="project-card__body">
+              <h3>FlowBoard</h3>
+              <p>Onboarding flow with progressive disclosure and contextual guidance.</p>
+              <ul class="tags">
+                <li>React</li><li>State Machines</li><li>UX Writing</li>
+              </ul>
+            </div>
+          </article>
+          <article class="project-card">
+            <img src="images/photo8.png" alt="Data-heavy table interface with filters">
+            <div class="project-card__body">
+              <h3>DataGrid Pro</h3>
+              <p>High-performance data grid with virtualized rendering and complex filtering.</p>
+              <ul class="tags">
+                <li>TypeScript</li><li>RxJS</li><li>Web Workers</li>
+              </ul>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="experience" class="section section--alt">
+      <div class="container">
+        <h2>Experience</h2>
+        <ol class="timeline">
+          <li class="exp-item">
+            <img class="exp-logo" src="images/photo9.png" alt="Company logo for PixelPeak">
+            <div>
+              <h3>Senior Frontend Engineer • PixelPeak</h3>
+              <p class="muted">2023 — Present • Remote</p>
+              <p>Led the creation of a cross-platform design system adopted by 5 product teams; reduced UI defects by 32%.</p>
+            </div>
+          </li>
+          <li class="exp-item">
+            <img class="exp-logo" src="images/photo10.png" alt="Company logo for ClearCart">
+            <div>
+              <h3>Frontend Engineer • ClearCart</h3>
+              <p class="muted">2020 — 2023 • San Francisco, CA</p>
+              <p>Shipped a new storefront architecture that improved Lighthouse scores from 68 to 98.</p>
+            </div>
+          </li>
+          <li class="exp-item">
+            <img class="exp-logo" src="images/photo11.png" alt="Company logo for AtlasBank">
+            <div>
+              <h3>UI Engineer • AtlasBank</h3>
+              <p class="muted">2018 — 2020 • New York, NY</p>
+              <p>Built accessible components and audit tooling that reduced critical a11y issues by 70%.</p>
+            </div>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <section id="testimonials" class="section">
+      <div class="container">
+        <h2>Testimonials</h2>
+        <div class="grid testimonials-grid">
+          <article class="testimonial">
+            <img class="avatar" src="images/photo12.png" alt="Headshot of Jordan Lee">
+            <div>
+              <p>"Alex brings the rare combination of strong engineering rigor and excellent product sense."</p>
+              <p class="muted">Jordan Lee, Product Manager at PixelPeak</p>
+            </div>
+          </article>
+          <article class="testimonial">
+            <img class="avatar" src="images/photo13.png" alt="Headshot of Priya Patel">
+            <div>
+              <p>"Consistently delivers clean, maintainable code and mentors others with patience."</p>
+              <p class="muted">Priya Patel, Engineering Manager at ClearCart</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" class="section section--alt">
+      <div class="container contact-grid">
+        <div>
+          <h2>Get In Touch</h2>
+          <p>If you'd like to collaborate or just say hello, my inbox is open.</p>
+          <ul class="contact-list">
+            <li>Email: <a href="mailto:hello@alexrivera.dev">hello@alexrivera.dev</a></li>
+            <li>Location: Remote (EST)</li>
+          </ul>
+          <img class="map" src="images/photo14.png" alt="Abstract map background">
+        </div>
+        <form class="contact-form" action="#" method="post" onsubmit="return false;">
+          <label>
+            Name
+            <input type="text" name="name" placeholder="Your name">
+          </label>
+          <label>
+            Email
+            <input type="email" name="email" placeholder="you@example.com">
+          </label>
+          <label>
+            Message
+            <textarea name="message" rows="5" placeholder="How can I help?"></textarea>
+          </label>
+          <button class="btn btn--primary" type="submit">Send Message</button>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p class="muted">© 2025 Alex Rivera. All rights reserved.</p>
+      <a href="#" class="muted">Back to top ↑</a>
+    </div>
+  </footer>
+</body>
+</html>
+

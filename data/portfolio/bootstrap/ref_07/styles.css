@@ -1,0 +1,7 @@
+/* Minimal custom CSS; Bootstrap handles most styling */
+:root { scroll-behavior: smooth; }
+section { scroll-margin-top: 80px; }
+
+/* Improve readability of navigation links */
+nav.navbar.fixed-top .navbar-nav .nav-link { font-size: 1.05rem !important; font-weight: 600 !important; }
+

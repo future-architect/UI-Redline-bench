@@ -1,0 +1,8 @@
+/* Minimal custom CSS. Bootstrap utility classes are used throughout. */
+
+/* Hero metadata legibility */
+section.container.my-4 .card.border-0.shadow-sm.position-relative .w-100.bg-dark.bg-opacity-50.text-white.p-4 .d-flex.justify-content-between.align-items-center .small {
+  font-size: 0.95rem !important;
+  font-weight: 500 !important;
+}
+

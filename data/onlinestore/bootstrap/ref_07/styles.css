@@ -1,0 +1,13 @@
+/* Minimal custom styles; most layout uses Bootstrap classes */
+.fit-cover { object-fit: cover; }
+
+nav.navbar.navbar-light.bg-white.border-bottom.sticky-top .container form[role="search"] .search-btn {
+  background-color: #0d6efd !important;
+  border-color: #0d6efd !important;
+  color: #ffffff !important;
+  padding: 10px 16px !important;
+  min-height: 44px !important;
+  font-weight: 600 !important;
+  border-radius: 0.5rem !important;
+}
+

@@ -1,0 +1,6 @@
+/* Minimal custom CSS: hide scrollbars for the breaking news ticker (not available in core Tailwind) */
+.no-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
+.no-scrollbar::-webkit-scrollbar { display: none; }
+
+/* Opinion section button styles */
+section[aria-labelledby="opinion-heading"] article a.opinion-read-btn { display:inline-block !important; background-color:#111827 !important; color:#fff !important; padding:12px 20px !important; font-weight:700 !important; border-radius:8px !important; font-size:16px !important; }

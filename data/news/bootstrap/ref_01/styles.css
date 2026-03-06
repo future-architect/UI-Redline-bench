@@ -1,0 +1,7 @@
+/* Minimal custom CSS. Bootstrap utility classes are used throughout. */
+
+nav.navbar.navbar-dark.bg-dark .container #navbarNav.navbar-collapse .navbar-nav .nav-item .nav-link {
+  font-size: 1.1rem !important;
+  font-weight: 600 !important;
+}
+

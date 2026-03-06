@@ -1,0 +1,6 @@
+/* Minimal custom styles; most layout uses Bootstrap classes */
+.fit-cover { object-fit: cover; }
+
+section#hero .hero-benefits { display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; background-color: #f8f9fa; border: 1px solid #e5e7eb; padding: 12px 16px; border-radius: 8px; margin-top: 16px; }
+section#hero .hero-benefits span { text-align: center; font-size: 0.875rem; color: #6c757d; }
+

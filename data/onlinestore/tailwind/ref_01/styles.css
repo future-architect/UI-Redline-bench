@@ -1,0 +1,5 @@
+/* Minimal custom CSS: Tailwind handles layout and styling */
+
+section#shop > .shop-layout {display: grid !important; grid-template-columns: 260px 1fr !important; gap: 24px !important;}
+section#shop > .shop-layout > aside.filters {background: #ffffff !important; border: 1px solid #e5e7eb !important; border-radius: 12px !important; padding: 16px !important;}
+section#shop > .shop-layout > .product-grid {display: block !important;}

@@ -1,0 +1,6 @@
+/* Minimal custom CSS. Bootstrap utility classes are used throughout. */
+
+section.container .card.position-relative .position-absolute .bg-dark.bg-opacity-50 .badge.text-bg-primary {
+  margin-right: 0.5rem !important;
+}
+

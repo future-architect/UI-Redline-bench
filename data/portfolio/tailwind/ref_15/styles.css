@@ -1,0 +1,4 @@
+/* Additional custom styles (kept minimal as Tailwind handles layout and design) */
+
+section#about p.text-gray-600 { color: #374151 !important; }
+

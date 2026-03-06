@@ -1,0 +1,17 @@
+/* Minimal custom CSS: hide scrollbars for the breaking news ticker (not available in core Tailwind) */
+.no-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
+.no-scrollbar::-webkit-scrollbar { display: none; }
+
+/* Ensure Spotlight cards have equal height and aligned text areas */
+section[aria-labelledby="spotlight-heading"] > div.grid.grid-cols-1.md\:grid-cols-2.lg\:grid-cols-4 > article.bg-white.rounded-lg.shadow-sm.overflow-hidden {
+  display: flex !important;
+  flex-direction: column !important;
+  height: 100% !important;
+}
+section[aria-labelledby="spotlight-heading"] > div.grid.grid-cols-1.md\:grid-cols-2.lg\:grid-cols-4 > article > div.p-4 {
+  flex: 1 1 auto !important;
+  display: flex !important;
+  flex-direction: column !important;
+  justify-content: space-between !important;
+}
+

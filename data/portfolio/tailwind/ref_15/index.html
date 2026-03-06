@@ -1,0 +1,282 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Alex Rivera — Portfolio</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="styles.css" rel="stylesheet" />
+</head>
+<body class="bg-gray-50 text-gray-800">
+  <!-- Header -->
+  <header class="sticky top-0 z-50 bg-white/80 backdrop-blur border-b border-gray-200">
+    <div class="max-w-7xl mx-auto px-6">
+      <div class="flex items-center justify-between h-16">
+        <a href="#home" class="font-bold text-xl tracking-tight">Alex Rivera</a>
+        <nav class="hidden md:flex items-center gap-6">
+          <a href="#about" class="text-sm hover:text-indigo-600">About</a>
+          <a href="#experience" class="text-sm hover:text-indigo-600">Experience</a>
+          <a href="#projects" class="text-sm hover:text-indigo-600">Projects</a>
+          <a href="#skills" class="text-sm hover:text-indigo-600">Skills</a>
+          <a href="#testimonials" class="text-sm hover:text-indigo-600">Testimonials</a>
+          <a href="#contact" class="text-sm hover:text-indigo-600">Contact</a>
+        </nav>
+        <div class="flex items-center gap-3">
+          <a href="#projects" class="hidden sm:inline-flex items-center px-4 py-2 rounded-md bg-indigo-600 text-white text-sm font-medium hover:bg-indigo-700">View Projects</a>
+          <a href="#" class="inline-flex items-center px-4 py-2 rounded-md border border-gray-300 text-gray-700 text-sm font-medium hover:bg-gray-100">Download Resume</a>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- Hero -->
+  <section id="home" class="relative overflow-hidden">
+    <div class="max-w-7xl mx-auto px-6">
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-12 md:gap-16 items-center py-16 md:py-24">
+        <div>
+          <p class="text-sm uppercase tracking-widest text-indigo-600 font-semibold">Product Designer & Frontend Developer</p>
+          <h1 class="mt-3 text-3xl sm:text-4xl md:text-5xl font-extrabold leading-tight">Designing delightful experiences and building performant interfaces</h1>
+          <p class="mt-5 text-gray-600 max-w-xl">I'm a multidisciplinary creator focused on accessible design systems, polished micro-interactions, and scalable component architectures. I turn fuzzy ideas into shipped products.</p>
+          <div class="mt-8 flex flex-wrap gap-3">
+            <a href="#projects" class="inline-flex items-center px-5 py-3 rounded-md bg-indigo-600 text-white text-sm font-semibold hover:bg-indigo-700">Explore Work</a>
+            <a href="#contact" class="inline-flex items-center px-5 py-3 rounded-md border border-gray-300 text-gray-700 text-sm font-semibold hover:bg-gray-100">Get in Touch</a>
+          </div>
+        </div>
+        <div class="flex justify-center md:justify-end">
+          <img src="images/photo1.png" alt="Professional headshot for the hero section" class="w-64 h-64 md:w-80 md:h-80 object-cover rounded-full ring-4 ring-indigo-100 shadow-lg" />
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- About -->
+  <section id="about" class="py-16 md:py-24">
+    <div class="max-w-7xl mx-auto px-6">
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-10 items-center">
+        <div class="order-2 md:order-1">
+          <h2 class="text-2xl md:text-3xl font-bold">Hi, I'm Alex Rivera</h2>
+          <p class="mt-4 text-gray-600">I thrive at the intersection of UX and engineering. Over the past five years, I've led design sprints, shipped component libraries, and mentored cross-functional teams through accessible UI audits. My approach blends research, prototyping, and pragmatic frontend implementation.</p>
+          <p class="mt-4 text-gray-600">Outside of work, I sketch interfaces, experiment with generative art, and co-organize a local meetup for designers and developers. I'm currently exploring motion design systems and emerging accessibility guidelines.</p>
+          <div class="mt-6 flex gap-3">
+            <a href="#experience" class="inline-flex items-center px-4 py-2 rounded-md bg-indigo-600 text-white text-sm font-medium hover:bg-indigo-700">View Experience</a>
+            <a href="#contact" class="inline-flex items-center px-4 py-2 rounded-md border border-gray-300 text-gray-700 text-sm font-medium hover:bg-gray-100">Let's Collaborate</a>
+          </div>
+        </div>
+        <div class="order-1 md:order-2">
+          <img src="images/photo2.png" alt="Portrait of Alex working at a desk for the about section" class="w-full max-w-sm mx-auto object-cover rounded-lg shadow-md" />
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Experience -->
+  <section id="experience" class="py-16 md:py-24 bg-white border-t border-b border-gray-200">
+    <div class="max-w-7xl mx-auto px-6">
+      <div class="flex items-center justify-between">
+        <h2 class="text-2xl md:text-3xl font-bold">Work Experience</h2>
+        <span class="text-sm text-gray-500">2019 — Present</span>
+      </div>
+      <div class="mt-10 grid grid-cols-1 md:grid-cols-2 gap-8">
+        <!-- Role 1 -->
+        <article class="relative overflow-hidden rounded-xl border border-gray-200 bg-white p-6 shadow-sm">
+          <div class="flex items-center gap-4">
+            <img src="images/photo3.png" alt="Company logo for Blueberry Labs" class="w-12 h-12 object-cover rounded-md" />
+            <div>
+              <h3 class="font-semibold">Senior Product Designer</h3>
+              <p class="text-sm text-gray-600">Blueberry Labs • 2022 — Present</p>
+            </div>
+          </div>
+          <ul class="mt-4 space-y-2 text-gray-700 text-sm">
+            <li>• Led a design system overhaul improving component reuse by 35%.</li>
+            <li>• Ran weekly usability tests and delivered actionable insights.</li>
+            <li>• Partnered with frontend to build accessible, responsive UI patterns.</li>
+          </ul>
+          <div class="mt-5 flex flex-wrap gap-2">
+            <span class="px-2 py-1 rounded bg-indigo-50 text-indigo-700 text-xs">Design Systems</span>
+            <span class="px-2 py-1 rounded bg-indigo-50 text-indigo-700 text-xs">Accessibility</span>
+            <span class="px-2 py-1 rounded bg-indigo-50 text-indigo-700 text-xs">Prototyping</span>
+          </div>
+        </article>
+        <!-- Role 2 -->
+        <article class="relative overflow-hidden rounded-xl border border-gray-200 bg-white p-6 shadow-sm">
+          <div class="flex items-center gap-4">
+            <img src="images/photo4.png" alt="Company logo for Neon Pixel Studio" class="w-12 h-12 object-cover rounded-md" />
+            <div>
+              <h3 class="font-semibold">Frontend Developer</h3>
+              <p class="text-sm text-gray-600">Neon Pixel Studio • 2019 — 2022</p>
+            </div>
+          </div>
+          <ul class="mt-4 space-y-2 text-gray-700 text-sm">
+            <li>• Implemented performance budgets, cutting LCP by 40%.</li>
+            <li>• Built reusable Tailwind components and Storybook docs.</li>
+            <li>• Collaborated with designers to ship pixel-perfect UIs.</li>
+          </ul>
+          <div class="mt-5 flex flex-wrap gap-2">
+            <span class="px-2 py-1 rounded bg-green-50 text-green-700 text-xs">Tailwind CSS</span>
+            <span class="px-2 py-1 rounded bg-green-50 text-green-700 text-xs">React</span>
+            <span class="px-2 py-1 rounded bg-green-50 text-green-700 text-xs">Performance</span>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Projects -->
+  <section id="projects" class="py-16 md:py-24">
+    <div class="max-w-7xl mx-auto px-6">
+      <div class="md:flex md:items-end md:justify-between">
+        <div>
+          <h2 class="text-2xl md:text-3xl font-bold">Selected Projects</h2>
+          <p class="mt-2 text-gray-600">A curated set of case studies and experiments.</p>
+        </div>
+        <a href="#" class="hidden md:inline-flex items-center px-4 py-2 roundedmd border border-gray-300 text-gray-700 text-sm font-medium hover:bg-gray-100">All Projects</a>
+      </div>
+      <div class="mt-10 grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+        <!-- Project 1 -->
+        <article class="overflow-hidden rounded-xl border border-gray-200 bg-white shadow-sm">
+          <img src="images/photo5.png" alt="Responsive dashboard web app thumbnail for Project Aurora" class="w-full h-44 object-cover" />
+          <div class="p-5">
+            <h3 class="font-semibold">Project Aurora</h3>
+            <p class="mt-2 text-sm text-gray-600">A responsive analytics dashboard with theming, role-based access, and real-time charts.</p>
+            <div class="mt-3 flex flex-wrap gap-2">
+              <span class="px-2 py-1 rounded bg-indigo-50 text-indigo-700 text-xs">Dashboard</span>
+              <span class="px-2 py-1 rounded bg-indigo-50 text-indigo-700 text-xs">Accessibility</span>
+            </div>
+          </div>
+        </article>
+        <!-- Project 2 -->
+        <article class="overflow-hidden rounded-xl border border-gray-200 bg-white shadow-sm">
+          <img src="images/photo6.png" alt="Mobile-first ecommerce product page thumbnail for Project Solstice" class="w-full h-44 object-cover" />
+          <div class="p-5">
+            <h3 class="font-semibold">Project Solstice</h3>
+            <p class="mt-2 text-sm text-gray-600">A mobile-first ecommerce experience with snappy transitions and offline support.</p>
+            <div class="mt-3 flex flex-wrap gap-2">
+              <span class="px-2 py-1 rounded bg-green-50 text-green-700 text-xs">Ecommerce</span>
+              <span class="px-2 py-1 rounded bg-green-50 text-green-700 text-xs">PWA</span>
+            </div>
+          </div>
+        </article>
+        <!-- Project 3 -->
+        <article class="overflow-hidden rounded-xl border border-gray-200 bg-white shadow-sm">
+          <img src="images/photo7.png" alt="Landing page with hero illustration thumbnail for Project Meridian" class="w-full h-44 object-cover" />
+          <div class="p-5">
+            <h3 class="font-semibold">Project Meridian</h3>
+            <p class="mt-2 text-sm text-gray-600">A conversion-focused marketing site with A/B tested copy and a modular component kit.</p>
+            <div class="mt-3 flex flex-wrap gap-2">
+              <span class="px-2 py-1 rounded bg-yellow-50 text-yellow-700 text-xs">Marketing</span>
+              <span class="px-2 py-1 rounded bg-yellow-50 text-yellow-700 text-xs">A/B Testing</span>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Skills -->
+  <section id="skills" class="py-16 md:py-24 bg-white border-t border-b border-gray-200">
+    <div class="max-w-7xl mx-auto px-6">
+      <div class="grid grid-cols-1 lg:grid-cols-3 gap-10 items-start">
+        <div class="lg:col-span-2">
+          <h2 class="text-2xl md:text-3xl font-bold">Skills & Tooling</h2>
+          <p class="mt-2 text-gray-600">I mix research-driven design with pragmatic engineering to deliver maintainable interfaces.</p>
+          <div class="mt-6 flex flex-wrap gap-2">
+            <span class="px-3 py-1 rounded-full bg-indigo-50 text-indigo-700 text-sm">Design Systems</span>
+            <span class="px-3 py-1 rounded-full bg-indigo-50 text-indigo-700 text-sm">Accessibility (WCAG)</span>
+            <span class="px-3 py-1 rounded-full bg-indigo-50 text-indigo-700 text-sm">Prototyping</span>
+            <span class="px-3 py-1 rounded-full bg-green-50 text-green-700 text-sm">Tailwind CSS</span>
+            <span class="px-3 py-1 rounded-full bg-green-50 text-green-700 text-sm">React</span>
+            <span class="px-3 py-1 rounded-full bg-green-50 text-green-700 text-sm">TypeScript</span>
+            <span class="px-3 py-1 rounded-full bg-yellow-50 text-yellow-700 text-sm">User Research</span>
+            <span class="px-3 py-1 rounded-full bg-yellow-50 text-yellow-700 text-sm">Motion Design</span>
+          </div>
+        </div>
+        <div class="lg:col-span-1">
+          <img src="images/photo8.png" alt="Collage of skill icons and tools for the skills section" class="w-full h-56 object-cover rounded-lg shadow" />
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Testimonials -->
+  <section id="testimonials" class="py-16 md:py-24">
+    <div class="max-w-7xl mx-auto px-6">
+      <h2 class="text-2xl md:text-3xl font-bold">Testimonials</h2>
+      <div class="mt-10 grid grid-cols-1 md:grid-cols-2 gap-8">
+        <article class="rounded-xl border border-gray-200 bg-white p-6 shadow-sm">
+          <div class="flex items-center gap-4">
+            <img src="images/photo9.png" alt="Headshot avatar of client Dana for testimonial" class="w-12 h-12 rounded-full object-cover" />
+            <div>
+              <p class="font-semibold">Dana Powell</p>
+              <p class="text-sm text-gray-600">Product Manager, Blueberry Labs</p>
+            </div>
+          </div>
+          <p class="mt-4 text-gray-700">Alex brings clarity to complex problems. Their design system work accelerated our feature delivery and improved accessibility across the board.</p>
+        </article>
+        <article class="rounded-xl border border-gray-200 bg-white p-6 shadow-sm">
+          <div class="flex items-center gap-4">
+            <img src="images/photo10.png" alt="Headshot avatar of client Marcos for testimonial" class="w-12 h-12 rounded-full object-cover" />
+            <div>
+              <p class="font-semibold">Marcos Lee</p>
+              <p class="text-sm text-gray-600">Engineering Lead, Neon Pixel Studio</p>
+            </div>
+          </div>
+          <p class="mt-4 text-gray-700">Dependable, detail-oriented, and collaborative. Alex translated designs into performant components with impeccable attention to detail.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact -->
+  <section id="contact" class="py-16 md:py-24 bg-white border-t border-gray-200">
+    <div class="max-w-7xl mx-auto px-6">
+      <div class="grid grid-cols-1 lg:grid-cols-2 gap-10 items-start">
+        <div>
+          <h2 class="text-2xl md:text-3xl font-bold">Let's build something great</h2>
+          <p class="mt-2 text-gray-600">Interested in collaborating or have a project in mind? Send a message—I'd love to hear from you.</p>
+          <form class="mt-6 space-y-4">
+            <div>
+              <label class="block text-sm font-medium text-gray-700" for="name">Name</label>
+              <input id="name" name="name" type="text" class="mt-1 block w-full rounded-md border-gray-300 shadow-sm focus:border-indigo-500 focus:ring-indigo-500" placeholder="Your name" />
+            </div>
+            <div>
+              <label class="block text-sm font-medium text-gray-700" for="email">Email</label>
+              <input id="email" name="email" type="email" class="mt-1 block w-full rounded-md border-gray-300 shadow-sm focus:border-indigo-500 focus:ring-indigo-500" placeholder="you@example.com" />
+            </div>
+            <div>
+              <label class="block text-sm font-medium text-gray-700" for="message">Message</label>
+              <textarea id="message" name="message" rows="4" class="mt-1 block w-full rounded-md border-gray-300 shadow-sm focus:border-indigo-500 focus:ring-indigo-500" placeholder="Tell me about your project..."></textarea>
+            </div>
+            <button type="submit" class="inline-flex items-center px-5 py-3 rounded-md bg-indigo-600 text-white text-sm font-semibold hover:bg-indigo-700">Send Message</button>
+          </form>
+        </div>
+        <div>
+          <img src="images/photo11.png" alt="Map or city skyline illustration for the contact section" class="w-full h-64 object-cover rounded-lg shadow" />
+          <div class="mt-4 text-sm text-gray-600">
+            <p>Based in Austin, TX • Available for remote and on-site engagements.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="py-10">
+    <div class="max-w-7xl mx-auto px-6">
+      <div class="flex flex-col sm:flex-row items-center justify-between gap-4">
+        <p class="text-sm text-gray-600">© <span id="year"></span> Alex Rivera. All rights reserved.</p>
+        <div class="flex items-center gap-4">
+          <a href="#" class="text-gray-600 hover:text-indigo-600 text-sm">Twitter</a>
+          <a href="#" class="text-gray-600 hover:text-indigo-600 text-sm">LinkedIn</a>
+          <a href="#" class="text-gray-600 hover:text-indigo-600 text-sm">Dribbble</a>
+          <a href="#" class="text-gray-600 hover:text-indigo-600 text-sm">GitHub</a>
+        </div>
+      </div>
+    </div>
+    <script>
+      document.getElementById('year').textContent = new Date().getFullYear();
+    </script>
+  </footer>
+</body>
+</html>
+

@@ -1,0 +1,5 @@
+/* Minimal custom styles; most layout uses Bootstrap classes */
+.fit-cover { object-fit: cover; }
+
+body > section.py-5.bg-white:first-of-type .lead.text-muted { font-size: 1.3rem !important; font-weight: 400 !important; }
+

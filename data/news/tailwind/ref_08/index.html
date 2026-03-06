@@ -1,0 +1,345 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Pulse Daily — Independent News & Insights</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body class="bg-gray-50 text-gray-900">
+    <!-- Header -->
+    <header class="border-b border-gray-200 bg-white">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="flex items-center justify-between py-4">
+          <a href="#" class="flex items-center space-x-3" aria-label="Pulse Daily Home">
+            <img src="images/photo1.png" alt="Pulse Daily logo" class="h-10 w-10 rounded-lg" />
+            <span class="text-2xl font-bold tracking-tight">Pulse Daily</span>
+          </a>
+          <nav class="hidden lg:flex items-center space-x-6 text-sm font-medium">
+            <a href="#" class="hover:text-blue-600">Home</a>
+            <a href="#" class="hover:text-blue-600">World</a>
+            <a href="#" class="hover:text-blue-600">Politics</a>
+            <a href="#" class="hover:text-blue-600">Business</a>
+            <a href="#" class="hover:text-blue-600">Technology</a>
+            <a href="#" class="hover:text-blue-600">Sports</a>
+            <a href="#" class="hover:text-blue-600">Culture</a>
+            <a href="#" class="hover:text-blue-600">Science</a>
+            <a href="#" class="hover:text-blue-600">Health</a>
+            <a href="#" class="hover:text-blue-600">Opinion</a>
+          </nav>
+          <div class="flex items-center space-x-3 w-64">
+            <label for="search" class="sr-only">Search</label>
+            <input id="search" type="text" placeholder="Search articles" class="w-full rounded-md border border-gray-300 px-3 py-2 text-sm focus:border-blue-600 focus:ring-1 focus:ring-blue-600" />
+          </div>
+        </div>
+      </div>
+      <!-- Breaking news ticker -->
+      <div class="bg-red-600 text-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+          <div class="flex items-center space-x-3 py-2 overflow-x-auto whitespace-nowrap no-scrollbar">
+            <img src="images/photo22.png" alt="Breaking news icon" class="h-6 w-6" />
+            <span class="breaking-label">Breaking News</span>
+            <span class="font-semibold">Breaking:</span>
+            <div class="flex space-x-6 text-sm">
+              <a href="#" class="hover:underline">Global markets rally as tech stocks surge on new AI breakthroughs</a>
+              <a href="#" class="hover:underline">Election watch: Early polls hint at tight races nationwide</a>
+              <a href="#" class="hover:underline">Severe weather warnings issued across the coast</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <main class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 mt-8">
+      <!-- Hero Feature -->
+      <section aria-labelledby="feature-heading" class="grid grid-cols-1 lg:grid-cols-3 gap-8">
+        <div class="lg:col-span-2">
+          <h2 id="feature-heading" class="sr-only">Feature</h2>
+          <article class="bg-white rounded-xl shadow-sm overflow-hidden">
+            <img src="images/photo2.png" alt="Feature story banner" class="w-full h-64 sm:h-80 object-cover" />
+            <div class="p-6">
+              <a href="#" class="inline-block text-xs font-semibold uppercase tracking-wide text-blue-700">Explainer</a>
+              <h3 class="mt-2 text-2xl sm:text-3xl font-bold leading-tight">Inside the Quiet Revolution Reshaping Urban Transit</h3>
+              <p class="mt-3 text-gray-700">Cities worldwide are embracing micro-transit and smart infrastructure. We break down how sensors, software, and community planning are changing commutes—and what it means for you.</p>
+              <div class="mt-4 flex items-center text-sm text-gray-500">
+                <img src="images/photo9.png" alt="Author headshot" class="h-8 w-8 rounded-full" />
+                <span class="ml-2">By Alex Rivera • 8 min read</span>
+              </div>
+            </div>
+          </article>
+        </div>
+        <!-- Top Stories -->
+        <aside class="lg:col-span-1">
+          <h2 class="text-xl font-bold mb-4">Top Stories</h2>
+          <div class="space-y-4">
+            <article class="bg-white rounded-lg shadow-sm overflow-hidden flex">
+              <img src="images/photo3.png" alt="Top story one" class="w-32 h-24 object-cover" />
+              <div class="p-3">
+                <a href="#" class="text-sm font-semibold">Tech Giants Bet Big on Privacy-Preserving AI</a>
+                <p class="text-xs text-gray-600 mt-1">Major platforms unveil tools designed to keep data on-device.</p>
+              </div>
+            </article>
+            <article class="bg-white rounded-lg shadow-sm overflow-hidden flex">
+              <img src="images/photo4.png" alt="Top story two" class="w-32 h-24 object-cover" />
+              <div class="p-3">
+                <a href="#" class="text-sm font-semibold">Local Elections See Record Youth Turnout</a>
+                <p class="text-xs text-gray-600 mt-1">Grassroots campaigns resonate across campuses.</p>
+              </div>
+            </article>
+            <article class="bg-white rounded-lg shadow-sm overflow-hidden flex">
+              <img src="images/photo5.png" alt="Top story three" class="w-32 h-24 object-cover" />
+              <div class="p-3">
+                <a href="#" class="text-sm font-semibold">New Stadium Design Sets Sustainability Benchmark</a>
+                <p class="text-xs text-gray-600 mt-1">Architects reveal a blueprint for greener sports.</p>
+              </div>
+            </article>
+          </div>
+        </aside>
+      </section>
+
+      <!-- Latest News -->
+      <section aria-labelledby="latest-heading" class="mt-12">
+        <h2 id="latest-heading" class="text-xl font-bold">Latest News</h2>
+        <div class="mt-4 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
+          <article class="bg-white rounded-lg shadow-sm overflow-hidden">
+            <img src="images/photo6.png" alt="Latest news item one" class="w-full h-40 object-cover" />
+            <div class="p-4">
+              <a href="#" class="text-lg font-semibold">Researchers Chart Coral Rebound After Community Efforts</a>
+              <p class="mt-1 text-sm text-gray-700">Citizen science teams help restore fragile reefs.</p>
+            </div>
+          </article>
+          <article class="bg-white rounded-lg shadow-sm overflow-hidden">
+            <img src="images/photo7.png" alt="Latest news item two" class="w-full h-40 object-cover" />
+            <div class="p-4">
+              <a href="#" class="text-lg font-semibold">Remote Work Spurs Boom in Small-Town Innovation Hubs</a>
+              <p class="mt-1 text-sm text-gray-700">New incubators pair talent with local needs.</p>
+            </div>
+          </article>
+          <article class="bg-white rounded-lg shadow-sm overflow-hidden">
+            <img src="images/photo8.png" alt="Latest news item three" class="w-full h-40 object-cover" />
+            <div class="p-4">
+              <a href="#" class="text-lg font-semibold">Breakthrough Battery Cuts Charge Time by 70%</a>
+              <p class="mt-1 text-sm text-gray-700">Engineers tout safer chemistry for commuters.</p>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <!-- Opinion -->
+      <section aria-labelledby="opinion-heading" class="mt-12">
+        <h2 id="opinion-heading" class="text-xl font-bold">Opinion</h2>
+        <article class="mt-4 bg-white rounded-xl shadow-sm overflow-hidden grid grid-cols-1 md:grid-cols-3">
+          <img src="images/photo10.png" alt="Opinion article banner" class="w-full h-56 md:h-auto object-cover md:col-span-1" />
+          <div class="p-6 md:col-span-2">
+            <div class="flex items-center">
+              <img src="images/photo9.png" alt="Opinion author headshot" class="h-10 w-10 rounded-full" />
+              <div class="ml-3">
+                <p class="text-sm font-semibold">Guest Column by Taylor Nguyen</p>
+                <p class="text-xs text-gray-600">Urban Policy Analyst</p>
+              </div>
+            </div>
+            <h3 class="mt-3 text-2xl font-bold">What We Lose When We Forget the Sidewalk</h3>
+            <p class="mt-2 text-gray-700">Sidewalks knit together neighborhoods—far more than transit lines and highways. Here’s why walkability should be the centerpiece of city planning.</p>
+            <a href="#" class="inline-block mt-4 text-blue-700 font-semibold">Read full column →</a>
+          </div>
+        </article>
+      </section>
+
+      <!-- Category Spotlight -->
+      <section aria-labelledby="spotlight-heading" class="mt-12">
+        <h2 id="spotlight-heading" class="text-xl font-bold">Spotlight</h2>
+        <div class="mt-4 grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
+          <article class="bg-white rounded-lg shadow-sm overflow-hidden">
+            <img src="images/photo11.png" alt="Technology spotlight image" class="w-full h-36 object-cover" />
+            <div class="p-4">
+              <p class="text-xs font-semibold uppercase tracking-wide text-purple-700">Technology</p>
+              <h3 class="font-semibold">Edge Computing Moves to the Factory Floor</h3>
+              <p class="mt-1 text-sm text-gray-700">Industrial IoT reshapes maintenance and quality control.</p>
+            </div>
+          </article>
+          <article class="bg-white rounded-lg shadow-sm overflow-hidden">
+            <img src="images/photo12.png" alt="Politics spotlight image" class="w-full h-36 object-cover" />
+            <div class="p-4">
+              <p class="text-xs font-semibold uppercase tracking-wide text-red-700">Politics</p>
+              <h3 class="font-semibold">Debate Night Sparks Conversations on Civic Education</h3>
+              <p class="mt-1 text-sm text-gray-700">Schools revisit how to teach media literacy.</p>
+            </div>
+          </article>
+          <article class="bg-white rounded-lg shadow-sm overflow-hidden">
+            <img src="images/photo13.png" alt="Sports spotlight image" class="w-full h-36 object-cover" />
+            <div class="p-4">
+              <p class="text-xs font-semibold uppercase tracking-wide text-green-700">Sports</p>
+              <h3 class="font-semibold">Rising Stars Redefine Community Leagues</h3>
+              <p class="mt-1 text-sm text-gray-700">Local talent powers national attention.</p>
+            </div>
+          </article>
+          <article class="bg-white rounded-lg shadow-sm overflow-hidden">
+            <img src="images/photo14.png" alt="Culture spotlight image" class="w-full h-36 object-cover" />
+            <div class="p-4">
+              <p class="text-xs font-semibold uppercase tracking-wide text-pink-700">Culture</p>
+              <h3 class="font-semibold">Independent Cinemas Bounce Back</h3>
+              <p class="mt-1 text-sm text-gray-700">Community screenings revive classics and new voices.</p>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <!-- In Photos Gallery -->
+      <section aria-labelledby="photos-heading" class="mt-12">
+        <h2 id="photos-heading" class="text-xl font-bold">In Photos</h2>
+        <div class="mt-4 grid grid-cols-1 sm:grid-cols-3 gap-6">
+          <figure class="bg-white rounded-lg shadow-sm overflow-hidden">
+            <img src="images/photo19.png" alt="Community garden volunteers at work" class="w-full h-48 object-cover" />
+            <figcaption class="p-3 text-sm text-gray-700">Neighborhood volunteers transform a vacant lot into a thriving garden.</figcaption>
+          </figure>
+          <figure class="bg-white rounded-lg shadow-sm overflow-hidden">
+            <img src="images/photo20.png" alt="City skyline at sunset" class="w-full h-48 object-cover" />
+            <figcaption class="p-3 text-sm text-gray-700">A golden hour snapshot of a city balancing heritage and growth.</figcaption>
+          </figure>
+          <figure class="bg-white rounded-lg shadow-sm overflow-hidden">
+            <img src="images/photo21.png" alt="Runners at a community 5K" class="w-full h-48 object-cover" />
+            <figcaption class="p-3 text-sm text-gray-700">Athletes and families hit the streets for the annual community run.</figcaption>
+          </figure>
+        </div>
+      </section>
+
+      <!-- Podcast & Video -->
+      <section aria-labelledby="media-heading" class="mt-12 grid grid-cols-1 lg:grid-cols-2 gap-8">
+        <div class="bg-white rounded-xl shadow-sm overflow-hidden">
+          <div class="p-6 flex items-center">
+            <img src="images/photo23.png" alt="Podcast cover art" class="h-20 w-20 rounded-lg" />
+            <div class="ml-4">
+              <h3 id="media-heading" class="text-xl font-bold">Pulse Daily: Weekly Briefing</h3>
+              <p class="mt-1 text-gray-700">Your guided tour through the biggest stories and smartest commentary.</p>
+              <a href="#" class="mt-3 inline-block text-blue-700 font-semibold">Listen now →</a>
+            </div>
+          </div>
+        </div>
+        <div class="bg-white rounded-xl shadow-sm overflow-hidden">
+          <img src="images/photo24.png" alt="Video thumbnail for investigative report" class="w-full h-56 object-cover" />
+          <div class="p-6">
+            <h3 class="text-xl font-bold">Investigative: When Transit Stops Short</h3>
+            <p class="mt-1 text-gray-700">We follow commuters across three neighborhoods to find gaps and opportunities in service.</p>
+            <a href="#" class="mt-3 inline-block text-blue-700 font-semibold">Watch the report →</a>
+          </div>
+        </div>
+      </section>
+
+      <!-- Bio & Work Experience -->
+      <section aria-labelledby="bio-heading" class="mt-12 bg-white rounded-xl shadow-sm overflow-hidden">
+        <div class="grid grid-cols-1 lg:grid-cols-3">
+          <div class="p-6 lg:p-8 lg:col-span-2">
+            <h2 id="bio-heading" class="text-2xl font-bold">About the Editor-in-Chief</h2>
+            <div class="mt-4 flex items-start">
+              <img src="images/photo15.png" alt="Editor-in-Chief headshot" class="h-24 w-24 rounded-lg object-cover" />
+              <div class="ml-4">
+                <p class="text-lg font-semibold">Jordan Ellis</p>
+                <p class="text-sm text-gray-600">Editor-in-Chief, Pulse Daily</p>
+                <p class="mt-2 text-gray-700">Jordan Ellis oversees editorial direction with a focus on rigor, clarity, and community impact. With a background in investigative reporting and data journalism, Jordan champions accessible storytelling that informs and empowers readers.</p>
+              </div>
+            </div>
+
+            <div class="mt-6">
+              <h3 class="text-xl font-bold">Work Experience</h3>
+              <ul class="mt-3 space-y-3 text-gray-700">
+                <li>
+                  <p class="font-semibold">Pulse Daily — Editor-in-Chief (2021–Present)</p>
+                  <p class="text-sm">Leads a newsroom of 35 editors and reporters, expanding coverage into solutions-focused reporting and launching a weekly podcast.</p>
+                </li>
+                <li>
+                  <p class="font-semibold">Metro Ledger — Investigative Reporter (2016–2021)</p>
+                  <p class="text-sm">Produced award-winning series on municipal spending transparency, combining FOIA requests with interactive data visualizations.</p>
+                </li>
+                <li>
+                  <p class="font-semibold">Open City Lab — Data Journalist (2013–2016)</p>
+                  <p class="text-sm">Built public datasets on transit reliability and pothole repairs; collaborated with community groups to turn insights into action.</p>
+                </li>
+                <li>
+                  <p class="font-semibold">Community Beacon — Staff Writer (2010–2013)</p>
+                  <p class="text-sm">Covered neighborhood development, local entrepreneurship, and education, emphasizing voices often left out of the conversation.</p>
+                </li>
+              </ul>
+            </div>
+          </div>
+          <aside class="bg-gray-50 p-6 lg:p-8">
+            <img src="images/photo16.png" alt="Work experience timeline graphic" class="w-full h-64 object-cover rounded-lg" />
+            <div class="mt-4 text-sm text-gray-700">
+              <p class="font-semibold">Focus Areas</p>
+              <ul class="list-disc ml-5 mt-2 space-y-1">
+                <li>Urban policy & public infrastructure</li>
+                <li>Data-driven investigations</li>
+                <li>Audience engagement & accessibility</li>
+              </ul>
+            </div>
+          </aside>
+        </div>
+      </section>
+
+      <!-- Newsletter -->
+      <section aria-labelledby="newsletter-heading" class="mt-12 bg-blue-50 rounded-xl border border-blue-100">
+        <div class="grid grid-cols-1 lg:grid-cols-3">
+          <div class="p-6 lg:p-8 lg:col-span-2">
+            <h2 id="newsletter-heading" class="text-2xl font-bold">Get the Morning Brief</h2>
+            <p class="mt-2 text-gray-700">Start your day with the top stories, context, and smart takes—delivered to your inbox.</p>
+            <form class="mt-4 flex flex-col sm:flex-row gap-3">
+              <label for="email" class="sr-only">Email address</label>
+              <input id="email" type="email" placeholder="you@example.com" class="w-full sm:w-auto flex-1 rounded-md border border-gray-300 px-4 py-2 text-sm focus:border-blue-600 focus:ring-1 focus:ring-blue-600" />
+              <button type="button" class="inline-flex items-center justify-center rounded-md bg-blue-600 px-4 py-2 text-white font-semibold hover:bg-blue-700">Subscribe</button>
+            </form>
+          </div>
+          <div class="p-6 lg:p-8 flex items-center justify-center">
+            <img src="images/photo17.png" alt="Newsletter illustration" class="h-28 w-28 rounded-lg" />
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="mt-16 border-t border-gray-200 bg-white">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-10 grid grid-cols-1 md:grid-cols-4 gap-8">
+        <div class="md:col-span-2">
+          <div class="flex items-center space-x-3">
+            <img src="images/photo1.png" alt="Pulse Daily logo" class="h-8 w-8 rounded-lg" />
+            <span class="text-lg font-bold">Pulse Daily</span>
+          </div>
+          <p class="mt-3 text-sm text-gray-700">Independent reporting, thoughtful analysis, and community perspectives. We believe journalism should illuminate the path forward.</p>
+          <img src="images/photo18.png" alt="Newsroom exterior" class="mt-4 w-full h-32 object-cover rounded-lg" />
+        </div>
+        <div>
+          <h3 class="font-semibold">Sections</h3>
+          <ul class="mt-2 space-y-2 text-sm text-gray-700">
+            <li><a href="#" class="hover:text-blue-700">World</a></li>
+            <li><a href="#" class="hover:text-blue-700">Politics</a></li>
+            <li><a href="#" class="hover:text-blue-700">Business</a></li>
+            <li><a href="#" class="hover:text-blue-700">Technology</a></li>
+            <li><a href="#" class="hover:text-blue-700">Sports</a></li>
+            <li><a href="#" class="hover:text-blue-700">Culture</a></li>
+          </ul>
+        </div>
+        <div>
+          <h3 class="font-semibold">Company</h3>
+          <ul class="mt-2 space-y-2 text-sm text-gray-700">
+            <li><a href="#" class="hover:text-blue-700">About</a></li>
+            <li><a href="#" class="hover:text-blue-700">Careers</a></li>
+            <li><a href="#" class="hover:text-blue-700">Contact</a></li>
+            <li><a href="#" class="hover:text-blue-700">Press</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="border-t border-gray-200">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-4 text-sm text-gray-600 flex flex-col sm:flex-row items-center justify-between">
+          <p>© 2025 Pulse Daily. All rights reserved.</p>
+          <div class="flex items-center space-x-3">
+            <a href="#" class="hover:text-blue-700">Privacy</a>
+            <span aria-hidden="true">•</span>
+            <a href="#" class="hover:text-blue-700">Terms</a>
+            <span aria-hidden="true">•</span>
+            <a href="#" class="hover:text-blue-700">Cookie Policy</a>
+          </div>
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>
+

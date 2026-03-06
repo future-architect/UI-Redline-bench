@@ -1,0 +1,7 @@
+/* Minimal custom CSS: hide scrollbars for the breaking news ticker (not available in core Tailwind) */
+.no-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
+.no-scrollbar::-webkit-scrollbar { display: none; }
+
+/* Improve legibility of primary nav links */
+header .max-w-7xl .flex > nav a { font-size: 1rem !important; font-weight: 600 !important; }
+

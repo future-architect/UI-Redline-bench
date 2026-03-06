@@ -1,0 +1,6 @@
+/* Minimal custom styles; most layout uses Bootstrap classes */
+.fit-cover { object-fit: cover; }
+
+/* Increase contrast of outline buttons in Featured Products */
+section#shop .card .btn.btn-outline-primary.btn-sm { color: #0a3d91 !important; border-color: #0a3d91 !important; }
+

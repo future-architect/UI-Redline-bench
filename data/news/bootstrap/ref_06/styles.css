@@ -1,0 +1,10 @@
+/* Minimal custom CSS. Bootstrap utility classes are used throughout. */
+
+/* High-specificity styling for the visible "Sections:" label in the navbar */
+nav.navbar.navbar-dark.bg-dark .navbar-nav .nav-sections-label span.small {
+  color: #adb5bd !important;
+  font-weight: 600 !important;
+  text-transform: uppercase !important;
+  letter-spacing: 0.02em !important;
+}
+
