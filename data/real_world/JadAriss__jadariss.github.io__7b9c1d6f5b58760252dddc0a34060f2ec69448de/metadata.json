@@ -1,0 +1,19 @@
+{
+  "repo_name": "JadAriss/jadariss.github.io",
+  "license": "MIT",
+  "commit_id": "7b9c1d6f5b58760252dddc0a34060f2ec69448de",
+  "parent_sha": "b32a5d74e3d1ddd6917393f112c67411eb8e93eb",
+  "commit_message": "hide blog from navbar",
+  "commit_url": "https://github.com/JadAriss/jadariss.github.io/commit/7b9c1d6f5b58760252dddc0a34060f2ec69448de",
+  "commit_date": "2024-08-01T06:55:56Z",
+  "github_compare_url": "https://api.github.com/repos/JadAriss/jadariss.github.io/compare/b32a5d74e3d1ddd6917393f112c67411eb8e93eb...7b9c1d6f5b58760252dddc0a34060f2ec69448de",
+  "changed_files": [
+    {
+      "filename": "index.html",
+      "status": "modified",
+      "additions": 2,
+      "deletions": 2,
+      "patch": "@@ -153,9 +153,9 @@ <h1 class=\"name\" title=\"Jad Ariss\">Jad Ariss</h1>\n             <button class=\"navbar-link\" data-nav-link>Portfolio</button>\n           </li>\n \n-          <li class=\"navbar-item\">\n+          <!-- <li class=\"navbar-item\">\n             <button class=\"navbar-link\" data-nav-link>Blog</button>\n-          </li>\n+          </li> -->\n \n           <li class=\"navbar-item\">\n             <button class=\"navbar-link\" data-nav-link>Contact</button>"
+    }
+  ]
+}

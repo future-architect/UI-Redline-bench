@@ -114,6 +114,7 @@ def call_llm_inference(
     kwargs = {
         "model": model_name,
         "messages": messages,
+        "reasoning_effort": "high",
         "response_format": {"type": "json_schema", "json_schema": json_schema},
         "temperature": 1.0,
         "seed": 42,
@@ -148,7 +149,8 @@ def run_inference(
     html_code: str, 
     css_code: str,
     image_path: str,
-    output_dir: str
+    output_dir: str,
+    model_name: str = DEFAULT_MODEL,
 ):
     """Constructs prompt, runs inference, and saves result."""
     
@@ -164,7 +166,7 @@ def run_inference(
     # Execute Inference
     latency, raw_response = call_llm_inference(
         client, 
-        DEFAULT_MODEL,
+        model_name,
         SYSTEM_PROMPT, 
         user_message, 
         WEBSITE_CODE_SCHEMA
@@ -190,7 +192,8 @@ def run_inference(
             f.write(raw_response)
 
 
-def process_sample(html_path: str, css_path: str, image_path: str, output_dir: str) -> None:
+def process_sample(html_path: str, css_path: str, image_path: str, output_dir: str,
+                   model_name: str = DEFAULT_MODEL) -> None:
     client = get_openai_client()
     try:
         with open(html_path, "r", encoding="utf-8") as f:
@@ -200,7 +203,7 @@ def process_sample(html_path: str, css_path: str, image_path: str, output_dir: s
     except FileNotFoundError as e:
         logger.error(f"Input file not found: {e}")
         sys.exit(1)
-    return run_inference(client, html_code, css_code, image_path, output_dir)
+    return run_inference(client, html_code, css_code, image_path, output_dir, model_name)
 
 
 def main():
@@ -209,9 +212,11 @@ def main():
     parser.add_argument("--css_path", required=True, help="Path to original CSS file")
     parser.add_argument("--image", required=True, help="Path to instruction image file")
     parser.add_argument("--output", required=True, help="Path to output directory")
+    parser.add_argument("--model", default=DEFAULT_MODEL,
+                        help="Model (or Azure deployment) name (e.g., gpt-5, gpt-5.4)")
     args = parser.parse_args()
 
-    process_sample(args.html_path, args.css_path, args.image, args.output)
+    process_sample(args.html_path, args.css_path, args.image, args.output, args.model)
 
 
 if __name__ == "__main__":

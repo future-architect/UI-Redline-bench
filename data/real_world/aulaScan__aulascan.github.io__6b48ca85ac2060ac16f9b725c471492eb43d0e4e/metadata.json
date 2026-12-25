@@ -1,0 +1,19 @@
+{
+  "repo_name": "aulaScan/aulascan.github.io",
+  "license": "MIT",
+  "commit_id": "6b48ca85ac2060ac16f9b725c471492eb43d0e4e",
+  "parent_sha": "2332ed0d052c62ed35ccd27c4e0fda4688216ddd",
+  "commit_message": "prueba color",
+  "commit_url": "https://github.com/aulaScan/aulascan.github.io/commit/6b48ca85ac2060ac16f9b725c471492eb43d0e4e",
+  "commit_date": "2025-02-19T22:30:11Z",
+  "github_compare_url": "https://api.github.com/repos/aulaScan/aulascan.github.io/compare/2332ed0d052c62ed35ccd27c4e0fda4688216ddd...6b48ca85ac2060ac16f9b725c471492eb43d0e4e",
+  "changed_files": [
+    {
+      "filename": "index.html",
+      "status": "modified",
+      "additions": 1,
+      "deletions": 1,
+      "patch": "@@ -54,7 +54,7 @@\n     <center>\r\n         <main class=\"wrapper\" style=\"padding-top:2em\">\r\n             <section class=\"container\" id=\"demo-content\">\r\n-                <h1 class=\"title text-blue-200\">AulaScan beta 1.1</h1>\r\n+                <h1 class=\"title text-blue-900 dark:text-blue-200\">AulaScan beta 1.1</h1>\r\n                 <div\r\n                     class=\"container mx-auto p-4 block max-w-sm p-6 bg-white border border-gray-200 rounded-lg shadow-sm dark:bg-gray-800 dark:border-gray-700\">\r\n                     <!-- Pestañas para separar controles y tabla de asistencia -->\r"
+    }
+  ]
+}

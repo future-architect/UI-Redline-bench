@@ -1,0 +1,19 @@
+{
+  "repo_name": "securelay/securelay.github.io",
+  "license": "MIT",
+  "commit_id": "a1e05789b6da76aafc63e3875fa26c134597f08a",
+  "parent_sha": "36af72131b50d9aeb559f3c9342e06e7d600353c",
+  "commit_message": "Footer is fixed-bottom instead of sticky",
+  "commit_url": "https://github.com/securelay/securelay.github.io/commit/a1e05789b6da76aafc63e3875fa26c134597f08a",
+  "commit_date": "2025-03-25T09:55:00Z",
+  "github_compare_url": "https://api.github.com/repos/securelay/securelay.github.io/compare/36af72131b50d9aeb559f3c9342e06e7d600353c...a1e05789b6da76aafc63e3875fa26c134597f08a",
+  "changed_files": [
+    {
+      "filename": "index.html",
+      "status": "modified",
+      "additions": 3,
+      "deletions": 1,
+      "patch": "@@ -45,8 +45,10 @@ <h1>Welcome to Securelay</h1>\n                 </p>\n             </div>\n         </div>      \n-        <footer class=\"mt-auto container-fluid p-2 text-bg-dark text-center sticky-bottom\">\n+        <footer class=\"fixed-bottom\">\n+          <div class=\"mt-auto container-fluid p-2 text-bg-dark text-center\">\n             <a class=\"navbar-dark nav-link\" href=\"https://github.com/securelay\">Copyright &copy; 2025 Securelay</a>\n+          </div>\n         </footer>\n     </body>\n </html>"
+    }
+  ]
+}

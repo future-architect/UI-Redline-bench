@@ -1,0 +1,33 @@
+{
+  "repo_name": "thelpix/olimpiadas2022.github.io",
+  "license": "MIT",
+  "commit_id": "8faded871a69cee4414e4b70f38f709628ffaea3",
+  "parent_sha": "2c11f77b6c2fb70efafac21124953776baea2f07",
+  "commit_message": "SIII HEADER LOCOOO",
+  "commit_url": "https://github.com/thelpix/olimpiadas2022.github.io/commit/8faded871a69cee4414e4b70f38f709628ffaea3",
+  "commit_date": "2022-09-16T00:44:32Z",
+  "github_compare_url": "https://api.github.com/repos/thelpix/olimpiadas2022.github.io/compare/2c11f77b6c2fb70efafac21124953776baea2f07...8faded871a69cee4414e4b70f38f709628ffaea3",
+  "changed_files": [
+    {
+      "filename": "index.html",
+      "status": "modified",
+      "additions": 4,
+      "deletions": 3,
+      "patch": "@@ -8,7 +8,6 @@\n         <meta name=\"viewport\" content=\"width=device-width,initial-scale=1\">\n         <link rel=\"stylesheet\" href=\"style.css\">\n         <link rel=\"stylesheet\" href=\"https://cdn.jsdelivr.net/npm/reseter.css\"/>\n-        <script src=\"main.js\"></script>\n     </head>\n     <body>\n         <header>\n@@ -17,9 +16,11 @@\n                 <ul class=\"nav-wrapper\">\n                     <li><a href=\"#\">Visita</a></li>\n                     <li><a href=\"#\">Colección</a></li>\n-                    <li><a href=\"#\">Exhibiciones</a></li>\n-                    <li><a href=\"#\">Agenda</a></li>\n                 </ul>\n+                <div class=\"menu-btn\">\n+                    <div class=\"menu-btn__burguer\"></div>\n+                </div>\n+                <script src=\"main.js\"></script>\n             </nav>\n         </header>\n         <section class=\"cover\">"
+    },
+    {
+      "filename": "main.js",
+      "status": "modified",
+      "additions": 14,
+      "deletions": 0,
+      "patch": "@@ -0,0 +1,14 @@\n+const menuBtn = document.querySelector('.menu-btn');\n+const nav = document.querySelector('.nav-wrapper');\n+let menuOpen = false;\n+menuBtn.addEventListener('click',() => {\n+    if(!menuOpen) {\n+        menuBtn.classList.add('open');\n+        nav.classList.add('open');\n+        menuOpen = true;\n+    } else {\n+        menuBtn.classList.remove('open');\n+        nav.classList.remove('open');\n+        menuOpen = false;\n+    }\n+})\n\\ No newline at end of file"
+    },
+    {
+      "filename": "style.css",
+      "status": "modified",
+      "additions": 91,
+      "deletions": 0,
+      "patch": "@@ -21,12 +21,103 @@ h1{\n nav{\n     display: flex;\n     flex-direction: row;\n+    align-items: center;\n+}\n+\n+.nav-wrapper{\n+    display:flex;\n+    flex-direction: column;\n+    height: 0;\n+    overflow: hidden;\n+    transition: height 0.3s;\n+    z-index: 999;\n+    transition: all .5s ease-in-out;\n+}\n+\n+.nav-wrapper a{\n+    color:#36558F;\n+    transition: all .5s ease-in-out;\n+    text-decoration: none;\n }\n \n .nav-wrapper li{\n     list-style: none;\n     display: inline-block;\n+    z-index: 999;\n+    transition: all 1s ease-in-out;\n+    padding: 1vh 0;\n+    background-color: #36558F;\n+}\n+\n+\n+/*Animacion del Nav*/\n+.nav-wrapper.open{\n+    transform: translateY(5.5vh);\n+    overflow: visible;\n+}\n+\n+.nav-wrapper.open a{\n+    color:#fff;\n+}\n+\n+.nav-wrapper.open li{\n+    background-color: #000000;\n }\n+.menu-btn{\n+    position: relative;\n+    display: flex;\n+    justify-content: center;\n+    align-items: center;\n+    width: 3rem;\n+    height: 3rem;\n+    cursor:pointer;\n+    transition: all .5s ease-in-out;\n+}\n+\n+.menu-btn__burguer{\n+    width: 2rem;\n+    height: 6px;\n+    background: #fff;\n+    transition: all .5s ease-in-out;\n+    border-radius: 5px;\n+}\n+\n+.menu-btn__burguer::before,\n+.menu-btn__burguer::after{\n+    content: \"\";\n+    position: absolute;\n+    width: 2rem;\n+    height: 6px;\n+    background: #fff;\n+    transition: all .5s ease-in-out;\n+    border-radius: 5px;\n+}\n+\n+.menu-btn__burguer::before{\n+    transform: translateY(-200%);\n+}\n+\n+.menu-btn__burguer::after{\n+    transform: translateY(200%);\n+}\n+\n+\n+/*Animacion de la hamburguesa*/\n+\n+.menu-btn.open .menu-btn__burguer{\n+    transform: translateX(-50px);\n+    background: transparent;\n+    box-shadow: none;\n+}\n+\n+.menu-btn.open .menu-btn__burguer::before{\n+    transform: rotate(45deg) translate(35px, -35px);\n+}\n+\n+.menu-btn.open .menu-btn__burguer::after{\n+    transform: rotate(-45deg) translate(35px, 35px);\n+}\n+\n \n .cover{\n     display: flex;"
+    }
+  ]
+}

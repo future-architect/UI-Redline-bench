@@ -1,0 +1,19 @@
+{
+  "repo_name": "abdullah-daulatzai/abdullah-daulatzai.github.io",
+  "license": "MIT",
+  "commit_id": "55cb179e59787e96d01d6bdc359d9d4259d2bb88",
+  "parent_sha": "3123111f5e1c814ca5971957ce3dd1d39e6875ac",
+  "commit_message": "fix blog layout. Blog section layout has been fixed",
+  "commit_url": "https://github.com/abdullah-daulatzai/abdullah-daulatzai.github.io/commit/55cb179e59787e96d01d6bdc359d9d4259d2bb88",
+  "commit_date": "2024-09-16T11:08:37Z",
+  "github_compare_url": "https://api.github.com/repos/abdullah-daulatzai/abdullah-daulatzai.github.io/compare/3123111f5e1c814ca5971957ce3dd1d39e6875ac...55cb179e59787e96d01d6bdc359d9d4259d2bb88",
+  "changed_files": [
+    {
+      "filename": "index.html",
+      "status": "modified",
+      "additions": 6,
+      "deletions": 4,
+      "patch": "@@ -85,9 +85,11 @@ <h1>CSS Positioning</h1></a\n           <br />\n \n           <a\n-            href=\"https://abdullah-daulatzai.github.io/blog/te-houtaewa-template.html\"\n+            href=\"https://abdullah-daulatzai.github.io/blog/javascript-dom.html\"\n+          >\n+            <h1>JS Fundamentals</h1></a\n           >\n-            <h1>Stories and Legends</h1></a\n+         \n           >\n           <br />\n           <a\n@@ -106,9 +108,9 @@ <h1>Learning Plan</h1></a\n           \n \n           <a\n-            href=\"https://abdullah-daulatzai.github.io/blog/javascript-dom.html\"\n+            href=\"https://abdullah-daulatzai.github.io/blog/te-houtaewa-template.html\"\n           >\n-            <h1>JS Fundamentals</h1></a\n+            <h1>Stories and Legends</h1></a/a\n           >\n           <br />\n           <a"
+    }
+  ]
+}

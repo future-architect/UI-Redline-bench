@@ -1,0 +1,54 @@
+{
+  "repo_name": "troddy-jpg/troddy-jpg.github.io",
+  "license": "MIT",
+  "commit_id": "6352f486a9d480f4ac06927e3a6d547d5e1d73c3",
+  "parent_sha": "5c23d228b73bd9d1f8c360efc74e18490b656c9a",
+  "commit_message": "more background changes",
+  "commit_url": "https://github.com/troddy-jpg/troddy-jpg.github.io/commit/6352f486a9d480f4ac06927e3a6d547d5e1d73c3",
+  "commit_date": "2022-05-10T04:39:44Z",
+  "github_compare_url": "https://api.github.com/repos/troddy-jpg/troddy-jpg.github.io/compare/5c23d228b73bd9d1f8c360efc74e18490b656c9a...6352f486a9d480f4ac06927e3a6d547d5e1d73c3",
+  "changed_files": [
+    {
+      "filename": "index.html",
+      "status": "modified",
+      "additions": 1,
+      "deletions": 1,
+      "patch": "@@ -15,7 +15,7 @@\n \t\n </head>\n \n-<body style = \"background-color: #73bf7c\">\n+<body style = \"background-color: #ADFA91\">\n \t<div id = \"homepage\">\n \t\t\t<h1 style = \"margin-top:0;\">Essays</h1>\n \t\t\t<a class = \"subpage-link\" href=\"./unbearable-talent.html\"> Depth in a Meta-Narrative Film</a>"
+    },
+    {
+      "filename": "nothing-at-all-at-the-end-of-the-universe.html",
+      "status": "modified",
+      "additions": 2,
+      "deletions": 2,
+      "patch": "@@ -16,8 +16,8 @@\n </head>\n \n \n-\t<body id = \"essay-body\" style = \"background-color: #ABD0C1\">\n-\t\t<div id= \"essay\">\n+\t<body id = \"essay-body\" style = \"background-color: #76A46A\">\n+\t\t<div style = \"text-decoration-color: white;\"id= \"essay\">\n \t\t\t<div id = \"essay-title\">\n \t\t\t\t<h1>Nothing at All at the End of the Universe</h1>\n \t\t\t\t<p>The Hitch-Hikers Guide to the Galaxy (1978), radio series</p>"
+    },
+    {
+      "filename": "paying-in-youth.html",
+      "status": "modified",
+      "additions": 1,
+      "deletions": 1,
+      "patch": "@@ -15,7 +15,7 @@\n \t</div>\n </head>\n \n-<body style = \"background-color: #81c38d\">\n+<body style = \"background-color: #9FE487\">\n \t<div id= \"essay\">\n \t\t<div id = \"essay-title\">\n \t\t\t<h1>Paying in Youth</h1>"
+    },
+    {
+      "filename": "the-bomb-under-the-table.html",
+      "status": "modified",
+      "additions": 1,
+      "deletions": 1,
+      "patch": "@@ -16,7 +16,7 @@\n </head>\n \n \n-\t<body id = \"essay-body\" style = \"background-color: #8fc89f\">\n+\t<body id = \"essay-body\" style = \"background-color: #91CF7D\">\n \t\t<div id= \"essay\">\n \t\t\t<div id = \"essay-title\">\n \t\t\t\t<h1>The Bomb Under the Table</h1>"
+    },
+    {
+      "filename": "the-duality-of-man.html",
+      "status": "modified",
+      "additions": 1,
+      "deletions": 1,
+      "patch": "@@ -16,7 +16,7 @@\n </head>\n \n \n-\t<body id = \"essay-body\" style = \"background-color: #9DCCB0\">\n+\t<body id = \"essay-body\" style = \"background-color: #84B974\">\n \t\t<div id= \"essay\">\n \t\t\t<div id = \"essay-title\">\n \t\t\t\t<h1>The Duality of Man</h1>"
+    },
+    {
+      "filename": "unbearable-talent.html",
+      "status": "modified",
+      "additions": 1,
+      "deletions": 1,
+      "patch": "@@ -16,7 +16,7 @@\n </head>\n \n \n-\t<body id = \"essay-body\" style = \"background-color: #73bf7c\">\n+\t<body id = \"essay-body\" style = \"background-color: #ADFA91\">\n \t\t<div id= \"essay\">\n \t\t\t<div id = \"essay-title\">\n \t\t\t\t<h1>Depth in a Meta-Narrative Film</h1>"
+    }
+  ]
+}

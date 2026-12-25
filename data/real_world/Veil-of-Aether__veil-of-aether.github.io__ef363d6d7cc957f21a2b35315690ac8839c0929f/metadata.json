@@ -1,0 +1,19 @@
+{
+  "repo_name": "Veil-of-Aether/veil-of-aether.github.io",
+  "license": "MIT",
+  "commit_id": "ef363d6d7cc957f21a2b35315690ac8839c0929f",
+  "parent_sha": "4905d52e60d5933c0b15052b1809501c1a16ec2e",
+  "commit_message": "Added background color",
+  "commit_url": "https://github.com/Veil-of-Aether/veil-of-aether.github.io/commit/ef363d6d7cc957f21a2b35315690ac8839c0929f",
+  "commit_date": "2025-05-14T15:38:30Z",
+  "github_compare_url": "https://api.github.com/repos/Veil-of-Aether/veil-of-aether.github.io/compare/4905d52e60d5933c0b15052b1809501c1a16ec2e...ef363d6d7cc957f21a2b35315690ac8839c0929f",
+  "changed_files": [
+    {
+      "filename": "styles.css",
+      "status": "modified",
+      "additions": 2,
+      "deletions": 0,
+      "patch": "@@ -1,6 +1,8 @@\n body {\n   margin: 0;\n   font-family: Arial, sans-serif;\n+  background-color: #1b1f3b;\n+  color: white;\n }\n \n .quick-links-ribbon {"
+    }
+  ]
+}

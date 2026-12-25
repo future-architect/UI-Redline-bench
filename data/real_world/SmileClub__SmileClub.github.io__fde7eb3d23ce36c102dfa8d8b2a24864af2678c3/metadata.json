@@ -1,0 +1,19 @@
+{
+  "repo_name": "SmileClub/SmileClub.github.io",
+  "license": "Apache-2.0",
+  "commit_id": "fde7eb3d23ce36c102dfa8d8b2a24864af2678c3",
+  "parent_sha": "dc44d4eef847120fd3851f2884d9d041294b21f1",
+  "commit_message": "footer/contact change",
+  "commit_url": "https://github.com/SmileClub/SmileClub.github.io/commit/fde7eb3d23ce36c102dfa8d8b2a24864af2678c3",
+  "commit_date": "2016-07-07T22:05:14Z",
+  "github_compare_url": "https://api.github.com/repos/SmileClub/SmileClub.github.io/compare/dc44d4eef847120fd3851f2884d9d041294b21f1...fde7eb3d23ce36c102dfa8d8b2a24864af2678c3",
+  "changed_files": [
+    {
+      "filename": "index.html",
+      "status": "modified",
+      "additions": 5,
+      "deletions": 5,
+      "patch": "@@ -198,7 +198,7 @@ <h2>Contact Us</h2>\n             </div>\n             <div class=\"row\">\n                 <div class=\"col-lg-8 col-lg-offset-2\">\n-                <h3>SmileClubOnline@gmail.com</h3>\n+                <p style=\"text-align: center; font-size:25pt;\"><b>SmileClubOnline@gmail.com</b></p>\n                 </div>\n             </div>\n         </div>\n@@ -211,7 +211,7 @@ <h3>SmileClubOnline@gmail.com</h3>\n                 <div class=\"row\">\n                     <div class=\"footer-col col-md-4\">\n                         <h3>Location</h3>\n-                        <p>3481 Melrose Place<br>Beverly Hills, CA 90210</p>\n+                        <p>1234 Random Place<br>Fake Place, FP 91234</p>\n                     </div>\n                     <div class=\"footer-col col-md-4\">\n                         <h3>Around the Web</h3>\n@@ -234,8 +234,8 @@ <h3>Around the Web</h3>\n                         </ul>\n                     </div>\n                     <div class=\"footer-col col-md-4\">\n-                        <h3>About Freelancer</h3>\n-                        <p>Freelance is a free to use, open source Bootstrap theme created by <a href=\"http://startbootstrap.com\">Start Bootstrap</a>.</p>\n+                        <h3>About Us</h3>\n+                        <p style=\"font-size: 12pt;\">We are a team of Middle Schoolers in Dublin and San Ramon CA. This startup was created because of a great summer camp called startup academy. For more information, visit <a target=\"_blank\" href=\"https://codercentral.org/start-up-academy.html\">Coder Central</a></a>.</p>\n                     </div>\n                 </div>\n             </div>\n@@ -244,7 +244,7 @@ <h3>About Freelancer</h3>\n             <div class=\"container\">\n                 <div class=\"row\">\n                     <div class=\"col-lg-12\">\n-                        Copyright &copy; Your Website 2014\n+                        Copyright &copy; SmileClub 2016\n                     </div>\n                 </div>\n             </div>"
+    }
+  ]
+}

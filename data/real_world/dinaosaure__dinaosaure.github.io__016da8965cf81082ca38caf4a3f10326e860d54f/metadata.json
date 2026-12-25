@@ -1,0 +1,19 @@
+{
+  "repo_name": "dinaosaure/dinaosaure.github.io",
+  "license": "MIT",
+  "commit_id": "016da8965cf81082ca38caf4a3f10326e860d54f",
+  "parent_sha": "411ac1b75bd0a5814524046ea4346a7d0241714f",
+  "commit_message": "fix mobile buttons",
+  "commit_url": "https://github.com/dinaosaure/dinaosaure.github.io/commit/016da8965cf81082ca38caf4a3f10326e860d54f",
+  "commit_date": "2025-07-20T12:10:38Z",
+  "github_compare_url": "https://api.github.com/repos/dinaosaure/dinaosaure.github.io/compare/411ac1b75bd0a5814524046ea4346a7d0241714f...016da8965cf81082ca38caf4a3f10326e860d54f",
+  "changed_files": [
+    {
+      "filename": "css/style.css",
+      "status": "modified",
+      "additions": 22,
+      "deletions": 0,
+      "patch": "@@ -347,6 +347,11 @@ html[data-theme=\"light\"] .hero-section {\n     border: 2px solid var(--theme-accent);\n     box-shadow: 0 5px 15px rgba(52, 152, 219, 0.2); \n     cursor: pointer;\n+    margin-bottom: 1.2rem;\n+    margin-left: auto;\n+    margin-right: auto;\n+    display: block;\n+    text-align: center;\n }\n \n .cta-button:hover {\n@@ -939,4 +944,21 @@ a,\n @keyframes fadeIn {\n   from { opacity: 0; transform: translateY(10px); }\n   to   { opacity: 1; transform: translateY(0); }\n+}\n+\n+@media (max-width: 700px) {\n+    .cta-button {\n+        width: 90%;\n+        max-width: 350px;\n+        margin-left: auto;\n+        margin-right: auto;\n+        margin-bottom: 1.5rem;\n+        font-size: 1rem;\n+    }\n+    .project-links, .project-links .cta-button {\n+        display: flex;\n+        flex-direction: column;\n+        align-items: center;\n+        gap: 1rem;\n+    }\n }\n\\ No newline at end of file"
+    }
+  ]
+}

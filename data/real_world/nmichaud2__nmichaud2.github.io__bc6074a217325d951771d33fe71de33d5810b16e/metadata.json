@@ -1,0 +1,33 @@
+{
+  "repo_name": "nmichaud2/nmichaud2.github.io",
+  "license": "Apache-2.0",
+  "commit_id": "bc6074a217325d951771d33fe71de33d5810b16e",
+  "parent_sha": "63323d4f61fe0b6fc37737c2de82bef8def908b6",
+  "commit_message": "Layouting",
+  "commit_url": "https://github.com/nmichaud2/nmichaud2.github.io/commit/bc6074a217325d951771d33fe71de33d5810b16e",
+  "commit_date": "2015-05-18T18:01:15Z",
+  "github_compare_url": "https://api.github.com/repos/nmichaud2/nmichaud2.github.io/compare/63323d4f61fe0b6fc37737c2de82bef8def908b6...bc6074a217325d951771d33fe71de33d5810b16e",
+  "changed_files": [
+    {
+      "filename": "controllers/nhl.ctrl.js",
+      "status": "modified",
+      "additions": 1,
+      "deletions": 3,
+      "patch": "@@ -14,16 +14,14 @@\n       $scope.players = PlayerService.query();\n \n \t\t\t$scope.querySearch = function(query) {\n-\t\t\t\tconsole.log($scope.players)\n \t\t\t\tvar results = $scope.players.filter($scope.createFilterFor(query));\n-\t\t\t\tconsole.log(results);\n \t      return results;\n \t    }\n \n \t\t\t$scope.createFilterFor = function(query) {\n \t\t\t\tvar lowercaseQuery = angular.lowercase(query);\n \t\t\t\treturn function filterFn(player) {\n-\t\t\t\t\treturn(angular.lowercase(player.firstName+' '+player.lastName).indexOf(query)!=-1);\n+\t\t\t\t\treturn(angular.lowercase(player.firstName+' '+player.lastName).indexOf(query)===0);\n \t\t\t\t};\n \t\t\t}\n "
+    },
+    {
+      "filename": "index.html",
+      "status": "modified",
+      "additions": 14,
+      "deletions": 13,
+      "patch": "@@ -4,22 +4,23 @@\n \t<head>\n     <meta charset=\"utf-8\">\n     <meta http-equiv=\"X-UA-Compatible\" content=\"IE=edge\">\n-    <meta name=\"viewport\" content=\"width=device-width, initial-scale=1\">\n+\t\t<meta name=\"viewport\" content=\"initial-scale=1\">\n     <link href=\"angular-material/angular-material.min.css\" rel=\"stylesheet\">\n+\t\t<link href=\"main.css\" rel=\"stylesheet\">\n \t</head>\n \n \t<body ng-app=\"app\">\n     <div ng-controller=\"PlayerCtrl\">\n-\t\t\t<div layout=\"row\" layout-align=\"center start\">\n-\t\t\t\t<div layout-padding class=\"md-whiteframe-z2\">\n-\t\t\t\t\t<md-toolbar md-scroll-shrink>\n-\t\t\t\t    <div class=\"md-toolbar-tools\">\n-\t\t\t\t      <h3>\n-\t\t\t\t        <span>Yobboyo's team salary</span>\n-\t\t\t\t      </h3>\n-\t\t\t\t\t\t</div>\n-\t\t\t\t  </md-toolbar>\n-\t\t      <md-content>\n+\t\t\t<md-toolbar md-scroll-shrink>\n+\t\t    <div class=\"md-toolbar-tools\">\n+\t\t      <h3>\n+\t\t        <span>Yobboyo's team salary</span>\n+\t\t      </h3>\n+\t\t\t\t</div>\n+\t\t  </md-toolbar>\n+\t\t\t<div layout=\"row\" layout-align=\"start start\">\n+\t\t\t\t<md-whiteframe flex layout-padding class=\"md-whiteframe-z2 mainSection\">\n+\t\t\t    <md-content layout-padding layout=\"column\">\n \t\t\t\t\t\t<p>Players to add</p>\n \t\t\t\t\t\t<md-autocomplete\n \t\t\t\t\t\t\tmd-selected-item=\"selectedItem\"\n@@ -32,8 +33,8 @@ <h3>\n \t\t\t\t\t\t\t\t<span md-highlight-text=\"searchText\" md-highlight-flags=\"^i\">{{item.firstName}} {{item.lastName}}</span>\n \t\t\t\t\t\t\t</md-item-template>\n \t\t\t\t\t\t</md-autocomplete>\n-\t\t      </md-content>\n-\t\t\t\t</div>\n+\t\t\t    </md-content>\n+\t\t\t\t</md-whiteframe>\n \t\t\t</div>\n     </div>\n \t</body>"
+    },
+    {
+      "filename": "main.css",
+      "status": "added",
+      "additions": 3,
+      "deletions": 0,
+      "patch": "@@ -0,0 +1,3 @@\n+.mainSection {\n+  margin : 16px;\n+}"
+    }
+  ]
+}

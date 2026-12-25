@@ -1,0 +1,19 @@
+{
+  "repo_name": "stuxvii/stuxvii.github.io",
+  "license": "Apache-2.0",
+  "commit_id": "436ec6e935668a1006edf581ed38235c59e75316",
+  "parent_sha": "761e2b7abb8eeb2125d11ead247415ac768c3c98",
+  "commit_message": "change navbar stuff",
+  "commit_url": "https://github.com/stuxvii/stuxvii.github.io/commit/436ec6e935668a1006edf581ed38235c59e75316",
+  "commit_date": "2026-05-15T03:36:52Z",
+  "github_compare_url": "https://api.github.com/repos/stuxvii/stuxvii.github.io/compare/761e2b7abb8eeb2125d11ead247415ac768c3c98...436ec6e935668a1006edf581ed38235c59e75316",
+  "changed_files": [
+    {
+      "filename": "style.css",
+      "status": "modified",
+      "additions": 3,
+      "deletions": 3,
+      "patch": "@@ -35,11 +35,11 @@ body {\n     align-items: center;\n     z-index: 32;\n     width: 100%;\n+    background-color: var(--c1);\n+    border: 1px var(--text) solid;\n }\n .navbar > * {\n-    background-color: var(--c1);\n     padding: 5px;\n-    border: 1px var(--text) solid;\n }\n #categories {\n     display: flex;\n@@ -95,4 +95,4 @@ body {\n     display: flex;\n     flex-direction: column;\n     border: var(--text) solid 1px;\n-}\n\\ No newline at end of file\n+}"
+    }
+  ]
+}

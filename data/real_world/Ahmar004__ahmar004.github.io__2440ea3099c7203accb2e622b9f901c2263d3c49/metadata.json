@@ -1,0 +1,19 @@
+{
+  "repo_name": "Ahmar004/ahmar004.github.io",
+  "license": "Apache-2.0",
+  "commit_id": "2440ea3099c7203accb2e622b9f901c2263d3c49",
+  "parent_sha": "224900eab5fdf451f52ec4a8ac5e5a32a871179b",
+  "commit_message": "Reduce font size for hero name line 2",
+  "commit_url": "https://github.com/Ahmar004/ahmar004.github.io/commit/2440ea3099c7203accb2e622b9f901c2263d3c49",
+  "commit_date": "2026-03-16T02:59:12Z",
+  "github_compare_url": "https://api.github.com/repos/Ahmar004/ahmar004.github.io/compare/224900eab5fdf451f52ec4a8ac5e5a32a871179b...2440ea3099c7203accb2e622b9f901c2263d3c49",
+  "changed_files": [
+    {
+      "filename": "index.html",
+      "status": "modified",
+      "additions": 1,
+      "deletions": 1,
+      "patch": "@@ -260,7 +260,7 @@\n     .hero-name .line2 {\n       color: var(--accent);\n       font-style: italic; \n-      font-size: clamp(1.8rem, 7vw, 5.5rem);\n+      font-size: clamp(1.8rem, 7vw, 3.5rem);\n     }\n     .hero-tagline {\n       font-size: 1.15rem;"
+    }
+  ]
+}

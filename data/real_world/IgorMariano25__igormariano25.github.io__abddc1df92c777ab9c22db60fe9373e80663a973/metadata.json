@@ -1,0 +1,19 @@
+{
+  "repo_name": "IgorMariano25/igormariano25.github.io",
+  "license": "MIT",
+  "commit_id": "abddc1df92c777ab9c22db60fe9373e80663a973",
+  "parent_sha": "0c77b2976fda8c731bd1575a89f71725c488fd77",
+  "commit_message": "Alterando cor do background home",
+  "commit_url": "https://github.com/IgorMariano25/igormariano25.github.io/commit/abddc1df92c777ab9c22db60fe9373e80663a973",
+  "commit_date": "2023-12-21T13:43:55Z",
+  "github_compare_url": "https://api.github.com/repos/IgorMariano25/igormariano25.github.io/compare/0c77b2976fda8c731bd1575a89f71725c488fd77...abddc1df92c777ab9c22db60fe9373e80663a973",
+  "changed_files": [
+    {
+      "filename": "CSS/style.css",
+      "status": "modified",
+      "additions": 2,
+      "deletions": 0,
+      "patch": "@@ -108,6 +108,7 @@ section {\n     display: flex;\n     justify-content: center;\n     align-items: center;\n+    background-color: var(--second-bg-color);\n }\n \n .home-img img {\n@@ -336,6 +337,7 @@ span {\n     overflow: hidden;\n     display: flex;\n }\n+\n .portfolio-box {\n     width: auto;\n     height: 550px;"
+    }
+  ]
+}

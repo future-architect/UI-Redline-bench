@@ -1,0 +1,208 @@
+/* Tag Customisation. */
+body {
+    background-color: var(--backgroundColour);
+
+    font-family: 'Inter', sans-serif;
+    color: var(--primaryTextColour);
+}
+
+a {
+    color: var(--accentHover);
+}
+
+a:hover {
+    color: var(--accentColour);
+}
+
+/* Class Customisation. */
+
+.show-box {
+    border: solid red 1px;
+}
+
+.header {
+    height: 15%;
+}
+
+.footer {
+    position: fixed;
+    left: 0px;
+    bottom: 0px;
+
+    height: 5%;
+
+    color: var(--secondaryTextColour);
+}
+
+.panel {
+    width: 95%;
+
+    margin-top: max(10px, 1%);
+
+    border-radius: 10px;
+
+    padding: max(7px, 1%) max(10px, 1.5%);
+}
+
+.panel:hover {
+    border: 0.1vh solid var(--accentColour);
+}
+
+.block {
+    background-color: var(--elementColour);
+    box-shadow: 0 0 2vh var(--shadowColour);
+    margin-bottom: 1%;
+}
+
+.primary-text {
+    color: var(--primaryTextColour);
+}
+
+.secondary-text {
+    color: var(--secondaryTextColour);
+}
+
+.fill {
+    display: flex;
+
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+
+    overflow: hidden;
+}
+
+.clickable:hover {
+    cursor: pointer;
+}
+
+.header-link {
+    text-align: center;
+    height: 25px;
+    width: auto;
+}
+
+.no-formatting {
+    color: var(--primaryTextColour);
+    text-decoration: none;
+}
+
+.no-formatting:hover {
+    color: var(--primaryTextColour);
+    text-decoration: none;
+}
+
+.home-page-images {
+    height: 10vh;
+    width: auto;
+
+    object-fit: contain;
+}
+
+.summary-logo {
+    height: auto;
+    width: 100%;
+}
+
+.header-image {
+    height: 25px;
+    width: auto;
+}
+
+.popup {
+    display: none;
+
+    position: fixed;
+    top: 0;
+    left: 0;
+
+    width: 100%;
+    height: 100%;
+
+    background-color: var(--shadowColour);
+    opacity: 95%;
+
+    justify-content: center;
+    align-items: center;
+}
+
+.popup-content {
+    position: relative;
+
+    width: 95%;
+    height: 85%;
+
+    padding: 1.5%;
+    margin: 2.5%;
+    margin-top: 0;
+
+    overflow-y: auto;
+    overflow-x: wrap;
+
+    background-color: var(--elementColour);
+
+    border-radius: 10px;
+    border: 0.2pc solid var(--accentColour);
+}
+
+.popup-body {
+    height: 80%;
+    overflow-y: auto;
+}
+
+.popup-title {
+    border-bottom: 2px solid var(--accentHover);
+    padding-bottom: 8px;
+    margin-bottom: 15px;
+}
+
+@media screen and (min-width: 1101px) {
+    .mobile-navigation {
+        display: none;
+    }
+    
+}
+
+@media screen and (max-width: 1100px) {
+    .desktop-navigation {
+        display: none;
+    }
+    .mobile-navigation {
+        display: block;
+    }
+    .mobile-fill-width {
+        padding-top: 2.5%;
+        padding-bottom: 2.5%;
+    }
+}
+
+.hidden {
+    display: none;
+}
+
+.mobile-fill-width {
+    max-width: 450px;
+
+    margin-left: 2.5%;
+    margin-right: 2.5%;
+
+    column-width: 450px;
+}
+
+.centered-box {
+    justify-content: center;
+    text-align: center;
+}
+
+/* ID Customisation. */
+
+#closeButton {
+    position: absolute;
+    top: 10px;
+    right: 20px;
+
+    font-size: 30px;
+    cursor: pointer;
+
+    color: var(--errorStatus);
+}

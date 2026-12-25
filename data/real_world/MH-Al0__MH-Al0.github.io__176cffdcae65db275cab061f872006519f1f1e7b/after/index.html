@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="fr" data-theme="dark">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mohamed H. | Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="background-glow"></div>
+    
+    <nav>
+        <div class="nav-container">
+            <div class="logo">M<span>.</span>H</div>
+            <ul>
+                <li><a href="#about" data-i18n="navAbout">À propos</a></li>
+                <li><a href="#projects" data-i18n="navProjects">Projets</a></li>
+                <li><a href="#skills" data-i18n="navSkills">Skills</a></li>
+                <li><a href="#contact" data-i18n="navContact">Contact</a></li>
+            </ul>
+            <div class="theme-lang-group123">
+                <button id="lang-toggle" aria-label="Toggle Language" class="theme-lang-btn123">EN</button>
+                <button id="theme-toggle" aria-label="Toggle Theme" class="theme-lang-btn123">⏾</button>
+            </div>
+        </div>
+    </nav>
+
+    <header class="hero">
+        <div class="container">
+            <h1 class="reveal" data-i18n="heroTitle">Mohamed H<span>.</span></h1>
+            <p class="tagline reveal" data-i18n="heroTagline">Développeur & Explorateur de Systèmes</p>
+        </div>
+    </header>
+
+    <main class="container">
+        <section id="about" class="reveal">
+            <div class="glass-card about-content">
+                <h2 data-i18n="aboutTitle">À propos</h2>
+                <p data-i18n="aboutText">Étudiant passionné d'informatique, spécialisé dans l'innovation technique et l'administration système. Mon approche mélange rigueur scientifique et créativité logicielle.</p>
+            </div>
+        </section>
+
+        <section id="projects">
+            <h2 class="section-title reveal" data-i18n="projectsTitle">Projets Sélectionnés</h2>
+            <div class="project-grid">
+                <article class="project-card glass-card reveal">
+                    <div class="project-header">
+                        <span class="date">2024</span>
+                        <h3 data-i18n="proj1Title">Serveur Maison</h3>
+                    </div>
+                    <p data-i18n="proj1Desc">Migration d'un hardware de 2011 vers une architecture Arch Linux optimisée pour le self-hosting.</p>
+                    <div class="tags">
+                        <span>Linux</span><span>Networking</span>
+                    </div>
+                </article>
+
+                <article class="project-card glass-card reveal">
+                    <div class="project-header">
+                        <span class="date">Sept 2025</span>
+                        <h3 data-i18n="proj2Title">XOR Brute-Forcer</h3>
+                    </div>
+                    <p data-i18n="proj2Desc">Outil de cryptanalyse utilisant le beam search et le scoring fréquentiel pour casser des chiffrements XOR.</p>
+                    <div class="tags">
+                        <span>Python</span><span>Cryptographie</span>
+                    </div>
+                    <a href="https://github.com/Ayoo-23/xor-bruteforcer" target="_blank" class="project-link">View Source →</a>
+                </article>
+
+                <article class="project-card glass-card reveal">
+                    <div class="project-header">
+                        <span class="date">Oct 2025</span>
+                        <h3 data-i18n="proj3Title">Rocket Sim</h3>
+                    </div>
+                    <p data-i18n="proj3Desc">Simulateur de trajectoire basé sur NumPy/SciPy intégrant traînée atmosphérique et poussée variable.</p>
+                    <div class="tags">
+                        <span>Physics</span><span>Python</span>
+                    </div>
+                    <a href="https://github.com/MH-Al0/rocket-trajectory-sim" target="_blank" class="project-link">View Source →</a>
+                </article>
+
+                <article class="project-card glass-card reveal">
+                    <div class="project-header">
+                        <span class="date">Dec 2025</span>
+                        <h3 data-i18n="proj4Title">WardenHeart</h3>
+                    </div>
+                    <p data-i18n="proj4Desc">Module serveur Java de récompenses dynamiques avec gestion d'événements temps réel et config YAML.</p>
+                    <div class="tags">
+                        <span>Java</span><span>Minecraft - Paper</span>
+                    </div>
+                    <a href="https://github.com/MH-Al0/WardenHeart" target="_blank" class="project-link">View Source →</a>
+                </article>
+            </div>
+        </section>
+
+        <section id="skills" class="reveal">
+            <h2 class="section-title" data-i18n="skillsTitle">Expertise</h2>
+            <div class="skills-grid">
+                <div class="skill-item glass-card" data-i18n="skill1">Python / JS / Java</div>
+                <div class="skill-item glass-card" data-i18n="skill2">Admin Linux</div>
+                <div class="skill-item glass-card" data-i18n="skill3">Résolution de Problèmes</div>
+                <div class="skill-item glass-card" data-i18n="skill4">Français / Anglais / Arabe</div>
+            </div>
+        </section>
+    </main>
+
+    <footer id="contact" class="reveal">
+        <div class="glass-card contact-footer">
+            <h2 data-i18n="contactTitle">Prêt à collaborer ?</h2>
+            <p>MohamedH.Pro@mail.com</p>
+            <div class="social-links">GitHub: MH-Al0</div>
+            <p class="quote" data-i18n="contactQuote">"La connaissance n'a aucune valeur si vous ne la mettez pas en pratique."</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

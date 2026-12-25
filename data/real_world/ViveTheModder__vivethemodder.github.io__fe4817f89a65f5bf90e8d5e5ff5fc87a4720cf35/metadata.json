@@ -1,0 +1,19 @@
+{
+  "repo_name": "ViveTheModder/vivethemodder.github.io",
+  "license": "Apache-2.0",
+  "commit_id": "fe4817f89a65f5bf90e8d5e5ff5fc87a4720cf35",
+  "parent_sha": "b090f85f3c5050f3713ab3ddd990350169c66fc7",
+  "commit_message": "adjusted font size for video links",
+  "commit_url": "https://github.com/ViveTheModder/vivethemodder.github.io/commit/fe4817f89a65f5bf90e8d5e5ff5fc87a4720cf35",
+  "commit_date": "2023-10-14T20:13:01Z",
+  "github_compare_url": "https://api.github.com/repos/ViveTheModder/vivethemodder.github.io/compare/b090f85f3c5050f3713ab3ddd990350169c66fc7...fe4817f89a65f5bf90e8d5e5ff5fc87a4720cf35",
+  "changed_files": [
+    {
+      "filename": "assets/index.css",
+      "status": "modified",
+      "additions": 1,
+      "deletions": 1,
+      "patch": "@@ -170,7 +170,7 @@ table {\n .video-links {\n   color: #70bdf1;\n   font-weight: bold;\n-  font-size: 0.8vw; \n+  font-size: 95%; \n }\n /* position adjustment for items on ordered list */\n li {"
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "repo_name": "jrlawyer/jrlawyer.github.io",
+  "license": "Apache-2.0",
+  "commit_id": "a5d4150037ede62bd47628e2e33b6c3c09ca2679",
+  "parent_sha": "099885acad8280ebe402e995478ef3368441e02b",
+  "commit_message": "I tried a different image for the contact me section but changed it back.  I also changed the text color for the quote section.",
+  "commit_url": "https://github.com/jrlawyer/jrlawyer.github.io/commit/a5d4150037ede62bd47628e2e33b6c3c09ca2679",
+  "commit_date": "2016-08-22T13:51:31Z",
+  "github_compare_url": "https://api.github.com/repos/jrlawyer/jrlawyer.github.io/compare/099885acad8280ebe402e995478ef3368441e02b...a5d4150037ede62bd47628e2e33b6c3c09ca2679",
+  "changed_files": [
+    {
+      "filename": "img/Items5.JPG",
+      "status": "added",
+      "additions": 0,
+      "deletions": 0,
+      "patch": ""
+    },
+    {
+      "filename": "index.html",
+      "status": "modified",
+      "additions": 1,
+      "deletions": 1,
+      "patch": "@@ -298,7 +298,7 @@ <h4 class=\"text-center\">JavaScript From Portfolio</h4></a>\n                    <hr class=\"section-heading-spacer1\">\n                     <div class=\"clearfix\"></div>\n                     <h1 class=\"section-heading\">Quote of The Day:</h1>\n-                    <h2 style=\"color: #527a7a\"id=\"test\"></h2>\n+                    <h2 style=\"color: #026f97\"id=\"test\"></h2>\n                     <br>\n                     <h3 id=\"auth\"></h3>         \n                 </div>"
+    }
+  ]
+}

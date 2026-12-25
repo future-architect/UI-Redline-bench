@@ -1,0 +1,19 @@
+{
+  "repo_name": "Fermentedbeats/Fermentedbeats.github.io",
+  "license": "MIT",
+  "commit_id": "261c2145a2ed998085bfae10010c05c19f076f76",
+  "parent_sha": "5dce5c5b5d7560c435aeb146283d407a7bbe9172",
+  "commit_message": "firefox font wrap fix 4",
+  "commit_url": "https://github.com/Fermentedbeats/Fermentedbeats.github.io/commit/261c2145a2ed998085bfae10010c05c19f076f76",
+  "commit_date": "2015-06-21T21:42:26Z",
+  "github_compare_url": "https://api.github.com/repos/Fermentedbeats/Fermentedbeats.github.io/compare/5dce5c5b5d7560c435aeb146283d407a7bbe9172...261c2145a2ed998085bfae10010c05c19f076f76",
+  "changed_files": [
+    {
+      "filename": "stylesheets/main/main.css",
+      "status": "modified",
+      "additions": 5,
+      "deletions": 5,
+      "patch": "@@ -161,7 +161,7 @@ body {\n #about p {\n \ttext-align: center;\n \tmargin: 2em 2em 6em 2em;\n-\tfont-size: 1em;\n+\tfont-size: 1.2em;\n \tcolor: white;\n }\n \n@@ -334,21 +334,21 @@ body {\n #blog td:hover p {\n \tcolor: blue;\n }\n-@media screen and (max-width: 700px) {\n+@media screen and (max-width: 770px) {\n     #contactAboutContainer, #about, #contact {\n         display: block;\n         width: 80%;\n         margin-bottom: 2%;\n         float: left;\n     }\n-    body {font-size: 60%}\n+    body {font-size: 100%}\n }\n @media screen and (max-width: 1115px) {\n-\t    body {font-size: 75%}\n+\t    body {font-size: 80%}\n \n }\n @media screen and (max-width: 900px) {\n-\t    body {font-size: 60%}\n+\t    body {font-size: 70%}\n \n }\n "
+    }
+  ]
+}

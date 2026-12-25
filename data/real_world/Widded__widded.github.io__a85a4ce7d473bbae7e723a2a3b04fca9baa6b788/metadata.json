@@ -1,0 +1,19 @@
+{
+  "repo_name": "Widded/widded.github.io",
+  "license": "MIT",
+  "commit_id": "a85a4ce7d473bbae7e723a2a3b04fca9baa6b788",
+  "parent_sha": "fd0a582918e236d34cc9ce1cd32d54a50703431d",
+  "commit_message": "Some changes on UI",
+  "commit_url": "https://github.com/Widded/widded.github.io/commit/a85a4ce7d473bbae7e723a2a3b04fca9baa6b788",
+  "commit_date": "2022-07-15T09:37:54Z",
+  "github_compare_url": "https://api.github.com/repos/Widded/widded.github.io/compare/fd0a582918e236d34cc9ce1cd32d54a50703431d...a85a4ce7d473bbae7e723a2a3b04fca9baa6b788",
+  "changed_files": [
+    {
+      "filename": "index.html",
+      "status": "modified",
+      "additions": 2,
+      "deletions": 3,
+      "patch": "@@ -91,8 +91,7 @@ <h1>Hello, I'm <span id=\"loopText\"></span></h1>\n                         href=\"https://github.com/Widded\">Github</a>. You can stay tuned.</p>\r\n \r\n                 <div class=\"more\">\r\n-                    <a href=\"\">More</a>\r\n-                    <a href=\"\">References</a>\r\n+                    <a>This page will be updated soon.</a>\r\n                 </div>\r\n             </div>\r\n         </div>\r\n@@ -145,4 +144,4 @@ <h1>Hello, I'm <span id=\"loopText\"></span></h1>\n \r\n </body>\r\n \r\n-</html>\n\\ No newline at end of file\n+</html>\r"
+    }
+  ]
+}

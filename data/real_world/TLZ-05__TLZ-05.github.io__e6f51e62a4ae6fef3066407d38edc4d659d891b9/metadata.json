@@ -1,0 +1,26 @@
+{
+  "repo_name": "TLZ-05/TLZ-05.github.io",
+  "license": "MIT",
+  "commit_id": "e6f51e62a4ae6fef3066407d38edc4d659d891b9",
+  "parent_sha": "ddb04b46d4b7e18d9b6271c820ed13d39c8d2dc2",
+  "commit_message": "increase border thickness and change bio header style",
+  "commit_url": "https://github.com/TLZ-05/TLZ-05.github.io/commit/e6f51e62a4ae6fef3066407d38edc4d659d891b9",
+  "commit_date": "2025-06-19T22:47:17Z",
+  "github_compare_url": "https://api.github.com/repos/TLZ-05/TLZ-05.github.io/compare/ddb04b46d4b7e18d9b6271c820ed13d39c8d2dc2...e6f51e62a4ae6fef3066407d38edc4d659d891b9",
+  "changed_files": [
+    {
+      "filename": "css/skills_and_experience.css",
+      "status": "modified",
+      "additions": 1,
+      "deletions": 1,
+      "patch": "@@ -14,7 +14,7 @@\n }\n \n .skills-n-exp-page-section-body{\t\t\n-  border:1px solid black;\n+  border:2px solid black;\n   border-radius:20px;\n   padding:10px;\n   font-weight:500;"
+    },
+    {
+      "filename": "index.html",
+      "status": "modified",
+      "additions": 10,
+      "deletions": 4,
+      "patch": "@@ -40,14 +40,20 @@\n \n \t\t.about-me{\n \t\t\tfont-weight:600;\n-\t\t\tfont-size:30px;\n-\t\t\ttext-decoration:underline;\n-\t\t\tfont-style:italic;\n+\t\t\tfont-size:28px;\n \t\t\ttext-align:center;\n+\t\t\tbackground-color:#9803FC;\n+\t\t\tpadding:8px;\n+\t\t\tcolor:gold;\n+\t\t\tborder-radius:20px;\n+\t\t\tmargin-bottom:10px;\n \t\t}\n \n \t\t.about-me-content{\n \t\t\tfont-size:20px;\n+\t\t\tborder:2px solid black;\n+\t\t\tborder-radius:20px;\n+\t\t\tpadding:8px;\n \t\t}\n \n \t\t.landing-page-body-right-section-half-header{\n@@ -63,7 +69,7 @@\n \t\t.landing-page-body-right-section-half-content{\n \t\t\tfont-size:20px;\n \t\t\tpadding:8px;\n-\t\t\tborder:1px solid black;\n+\t\t\tborder:2px solid black;\n \t\t\tborder-radius:20px;\n \t\t\theight:180px;\n \t\t}"
+    }
+  ]
+}

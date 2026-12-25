@@ -1,0 +1,24 @@
+:root {
+    --backgroundColour: #1A1A22;
+    --secondaryBackgroundColour: #23232D;
+    --shadowColour: #000000;
+
+    --elementColour: #2D2D38;
+    --hoverElementColour: #3A3A48;
+
+    --primaryTextColour: #F4F4F8;
+    --secondaryTextColour: #C2C2CC;
+    --disabledTextColour: #8A8A96;
+
+    --accentColour: #b13fb9;
+    --accentHover: #903397;
+    --alternateAccent: #4AA8E5;
+
+    --successStatus: #3BC174;
+    --warningStatus: #F5D36A;
+    --errorStatus: #F06A6A;
+    --infoStatus: #6FD6F7;
+
+    --borderColour: #3A3A46;
+    --inputColour: #2A2A35;
+}

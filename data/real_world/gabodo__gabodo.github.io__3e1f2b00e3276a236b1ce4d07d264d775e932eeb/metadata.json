@@ -1,0 +1,19 @@
+{
+  "repo_name": "gabodo/gabodo.github.io",
+  "license": "MIT",
+  "commit_id": "3e1f2b00e3276a236b1ce4d07d264d775e932eeb",
+  "parent_sha": "f2373a5db6ad87faaf0d86dc2600fc90888dc888",
+  "commit_message": "fix: remove duplicate year in footer",
+  "commit_url": "https://github.com/gabodo/gabodo.github.io/commit/3e1f2b00e3276a236b1ce4d07d264d775e932eeb",
+  "commit_date": "2026-05-26T05:50:32Z",
+  "github_compare_url": "https://api.github.com/repos/gabodo/gabodo.github.io/compare/f2373a5db6ad87faaf0d86dc2600fc90888dc888...3e1f2b00e3276a236b1ce4d07d264d775e932eeb",
+  "changed_files": [
+    {
+      "filename": "index.html",
+      "status": "modified",
+      "additions": 1,
+      "deletions": 1,
+      "patch": "@@ -216,7 +216,7 @@ <h2 class=\"es\" style=\"display: none;\">Trabajemos Juntos</h2>\n   </main>\n \n   <footer>\n-    <p>&copy; 2026 <span id=\"year\"></span> Gustavo Bohorquez. All rights reserved.</p>\n+    <p>&copy; <span id=\"year\"></span> Gustavo Bohorquez. All rights reserved.</p>\n   </footer>\n \n   <script>"
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "repo_name": "Fingal99/fingal99.github.io",
+  "license": "Apache-2.0",
+  "commit_id": "2f777687089b1919cf48b453f4432a1d5e386f8b",
+  "parent_sha": "d0bd7e660c3356403778f0edd4e2072d974fa359",
+  "commit_message": "New profile image and no colour header",
+  "commit_url": "https://github.com/Fingal99/fingal99.github.io/commit/2f777687089b1919cf48b453f4432a1d5e386f8b",
+  "commit_date": "2019-06-24T14:55:08Z",
+  "github_compare_url": "https://api.github.com/repos/Fingal99/fingal99.github.io/compare/d0bd7e660c3356403778f0edd4e2072d974fa359...2f777687089b1919cf48b453f4432a1d5e386f8b",
+  "changed_files": [
+    {
+      "filename": "img/profile.jpg",
+      "status": "modified",
+      "additions": 0,
+      "deletions": 0,
+      "patch": ""
+    },
+    {
+      "filename": "index.html",
+      "status": "modified",
+      "additions": 1,
+      "deletions": 3,
+      "patch": "@@ -63,9 +63,7 @@\n \n     <section class=\"resume-section p-3 p-lg-5 d-flex align-items-center\" id=\"about\">\n       <div class=\"w-100\">\n-        <h1 class=\"mb-0\">Toby\n-          <span class=\"text-primary\">Jackson</span>\n-        </h1>\n+        <h1 class=\"mb-0\">Toby Jackson</h1>\n         <div class=\"subheading mb-5\">Digital Artist · \n           <a href=\"mailto:tobyjacksonart@gmail.com\">tobyjacksonart@gmail.com</a>\n         </div>"
+    }
+  ]
+}

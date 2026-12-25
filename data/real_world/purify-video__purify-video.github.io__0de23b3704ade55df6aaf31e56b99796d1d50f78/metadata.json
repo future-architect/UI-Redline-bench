@@ -1,0 +1,19 @@
+{
+  "repo_name": "purify-video/purify-video.github.io",
+  "license": "MIT",
+  "commit_id": "0de23b3704ade55df6aaf31e56b99796d1d50f78",
+  "parent_sha": "7383f17a693b18bb4fe912bda7f58ad9baaaba03",
+  "commit_message": "Fix HTML structure in index.html header",
+  "commit_url": "https://github.com/purify-video/purify-video.github.io/commit/0de23b3704ade55df6aaf31e56b99796d1d50f78",
+  "commit_date": "2026-05-20T12:05:24Z",
+  "github_compare_url": "https://api.github.com/repos/purify-video/purify-video.github.io/compare/7383f17a693b18bb4fe912bda7f58ad9baaaba03...0de23b3704ade55df6aaf31e56b99796d1d50f78",
+  "changed_files": [
+    {
+      "filename": "index.html",
+      "status": "modified",
+      "additions": 2,
+      "deletions": 2,
+      "patch": "@@ -752,11 +752,11 @@\n   </div>\n \n   <header>\n-   <h1 class=\"brand-heading\">\n+  <h1 class=\"brand-heading\">\n   <span class=\"brand-mark\" aria-hidden=\"true\">\n     <svg viewBox=\"0 0 24 24\" width=\"22\" height=\"22\"><path d=\"M9 7l9 5-9 5z\" fill=\"#fff\"/></svg>\n   </span>\n-  purify.<span class=\"brand-text-accent\">video</span>\n+  <span class=\"brand-text\">purify.<span class=\"brand-text-accent\">video</span></span>\n </h1>\n     <h2>Watch purified YouTube videos with no ads. Just focus</h2>\n "
+    }
+  ]
+}

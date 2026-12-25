@@ -1,0 +1,19 @@
+{
+  "repo_name": "itta611/itta611.github.io",
+  "license": "MIT",
+  "commit_id": "afcfe982f922e426741ea6aff8672d3755a056a1",
+  "parent_sha": "05f6d37b12962460e9b1a9050e7aec143bc49485",
+  "commit_message": "Update font-size",
+  "commit_url": "https://github.com/itta611/itta611.github.io/commit/afcfe982f922e426741ea6aff8672d3755a056a1",
+  "commit_date": "2021-08-13T01:15:29Z",
+  "github_compare_url": "https://api.github.com/repos/itta611/itta611.github.io/compare/05f6d37b12962460e9b1a9050e7aec143bc49485...afcfe982f922e426741ea6aff8672d3755a056a1",
+  "changed_files": [
+    {
+      "filename": "styles.css",
+      "status": "modified",
+      "additions": 1,
+      "deletions": 0,
+      "patch": "@@ -58,4 +58,5 @@ a {\n   padding: .75rem 1rem;\n   outline: none;\n   line-height: 2em;\n+  font-size: 2vw;\n }"
+    }
+  ]
+}

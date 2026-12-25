@@ -1,0 +1,61 @@
+{
+  "repo_name": "christianabbet/christianabbet.github.io",
+  "license": "Apache-2.0",
+  "commit_id": "c238190e6184895da275af387da01fdea7babe69",
+  "parent_sha": "55e93b67f3c48872805d4a8764894e0b65b356d0",
+  "commit_message": "Meat sub category layout",
+  "commit_url": "https://github.com/christianabbet/christianabbet.github.io/commit/c238190e6184895da275af387da01fdea7babe69",
+  "commit_date": "2021-02-23T13:42:48Z",
+  "github_compare_url": "https://api.github.com/repos/christianabbet/christianabbet.github.io/compare/55e93b67f3c48872805d4a8764894e0b65b356d0...c238190e6184895da275af387da01fdea7babe69",
+  "changed_files": [
+    {
+      "filename": "cooking.html",
+      "status": "modified",
+      "additions": 3,
+      "deletions": 3,
+      "patch": "@@ -22,8 +22,8 @@\n \n \n             <!-- Logo -->\n-            <a href=\"index.html\" class=\"logo\">\n-                <span class=\"icon solid fa-utensils\"></span><span class=\"title\"> Cooking</span>\n+            <a href=\"cooking.html\" class=\"logo\">\n+                <span class=\"icon solid fa-utensils\" style=\"margin-right:16px\"></span><span class=\"title\"> Cooking</span>\n             </a>\n \n \n@@ -58,7 +58,7 @@ <h1>Some cooking recipes</h1>\n                     <span class=\"image\">\n                         <img src=\"images/cooking/meat.jpg\" alt=\"\" />\n                     </span>\n-                    <a href=\"ressources/cooking/recipe_template.html\">\n+                    <a href=\"ressources/cooking/meat/meat_index.html\">\n                         <h2> <span class=\"icon solid fa-fish\"></span> Meat</h2>\n                         <div class=\"content\">\n                             <p>Meat based recipes.</p>"
+    },
+    {
+      "filename": "images/cooking/dessert.jpeg",
+      "status": "removed",
+      "additions": 0,
+      "deletions": 0,
+      "patch": ""
+    },
+    {
+      "filename": "images/cooking/meat.jpg",
+      "status": "removed",
+      "additions": 0,
+      "deletions": 0,
+      "patch": ""
+    },
+    {
+      "filename": "images/cooking/others.jpeg",
+      "status": "removed",
+      "additions": 0,
+      "deletions": 0,
+      "patch": ""
+    },
+    {
+      "filename": "images/cooking/veggie.jpeg",
+      "status": "removed",
+      "additions": 0,
+      "deletions": 0,
+      "patch": ""
+    },
+    {
+      "filename": "index.html",
+      "status": "modified",
+      "additions": 3,
+      "deletions": 3,
+      "patch": "@@ -21,9 +21,9 @@\n \t\t\t\t\t\t<div class=\"inner\">\n \n \t\t\t\t\t\t\t<!-- Logo -->\n-\t\t\t\t\t\t\t\t<a href=\"index.html\" class=\"logo\">\n-\t\t\t\t\t\t\t\t\t<span class=\"symbol\"></span><span class=\"title\">Christian Abbet</span>\n-\t\t\t\t\t\t\t\t</a>\n+\t\t\t\t\t\t\t<a href=\"index.html\" class=\"logo\">\n+\t\t\t\t\t\t\t\t<span class=\"icon solid fa-user\" style=\"margin-right:16px\"></span><span class=\"title\">  Christian Abbet</span>\n+\t\t\t\t\t\t\t</a>\n \n \t\t\t\t\t\t\t<!-- Nav -->\n \t\t\t\t\t\t\t\t<nav>"
+    },
+    {
+      "filename": "ressources/cooking/meat/meat_index.html",
+      "status": "added",
+      "additions": 111,
+      "deletions": 0,
+      "patch": "@@ -0,0 +1,111 @@\n+<!DOCTYPE HTML>\n+<!--\n+\tPhantom by HTML5 UP\n+\thtml5up.net | @ajlkn\n+\tFree for personal and commercial use under the CCA 3.0 license (html5up.net/license)\n+-->\n+<html>\n+<head>\n+    <title>Christian Abbet</title>\n+    <meta charset=\"utf-8\" />\n+    <meta name=\"viewport\" content=\"width=device-width, initial-scale=1, user-scalable=no\" />\n+    <link rel=\"stylesheet\" href=\"../../../assets/css/main.css\" />\n+    <noscript><link rel=\"stylesheet\" href=\"../../../assets/css/noscript.css\" /></noscript>\n+</head>\n+<body class=\"is-preload\">\n+<!-- Wrapper -->\n+<div id=\"wrapper\">\n+\n+    <!-- Header -->\n+    <header id=\"header\">\n+        <div class=\"inner\">\n+\n+\n+            <!-- Logo -->\n+            <a href=\"../../../cooking.html\" class=\"logo\">\n+                <span class=\"icon solid fa-fish\" style=\"margin-right:16px\"></span><span class=\"title\"> Cooking</span>\n+            </a>\n+\n+\n+            <!-- Nav -->\n+            <nav>\n+                <ul>\n+                    <li><a href=\"#menu\">Menu</a></li>\n+                </ul>\n+            </nav>\n+\n+        </div>\n+    </header>\n+\n+    <!-- Menu -->\n+    <nav id=\"menu\">\n+        <h2>Menu</h2>\n+        <ul>\n+            <li><a href=\"../../../index.html\">Home</a></li>\n+            <li><a href=\"../../../cooking.html\">Cooking</a></li>\n+        </ul>\n+    </nav>\n+\n+    <!-- Main -->\n+    <div id=\"main\">\n+        <div class=\"inner\">\n+            <header>\n+                <h1>Meat based recipes.</h1>\n+                <p>Multiple recipes I tried and liked. If existing, the reference to the original website is linked. Enjoy :).</p>\n+            </header>\n+            <section class=\"tiles\">\n+                <!-- Egg rolls -->\n+                <article class=\"style1\">\n+                    <span class=\"image\">\n+                        <img src=\"../../../images/pic01.jpg\" alt=\"\" />\n+                    </span>\n+                    <a href=\"#\">\n+                        <h2>Egg rolls</h2>\n+                        <div class=\"content\">\n+                            <p>\n+                                <span class=\"icon solid fa-users\"></span>\n+                                <span style=\"display:inline-block; width: 4px;\"></span> 10\n+                                <span style=\"display:inline-block; width: 32px;\"></span>\n+                                <span class=\"icon solid fa-clock\"></span>\n+                                <span style=\"display:inline-block; width: 4px;\"></span> 1h30\n+                                <span style=\"display:inline-block; width: 32px;\"></span>\n+                                <span class=\"icon solid fa-fire\"></span>\n+                                <span style=\"display:inline-block; width: 4px;\"></span> 30 min\n+                            </p>\n+                        </div>\n+                    </a>\n+                </article>\n+\n+\n+            </section>\n+        </div>\n+    </div>\n+\n+    <!-- Footer -->\n+    <footer id=\"footer\">\n+        <div class=\"inner\">\n+            <section>\n+                <h2>Follow</h2>\n+                <ul class=\"icons\">\n+                    <li><a href=\"https://github.com/christianabbet/\" class=\"icon brands style2 fa-github\"><span class=\"label\">GitHub</span></a></li>\n+                    <li><a href=\"https://www.linkedin.com/in/christian-abbet-519090142/\" class=\"icon brands style2 fa-linkedin\"><span class=\"label\">Linkedin</span></a></li>\n+                    <li><a href=\"mailto:christian.abbet@epfl.ch\" class=\"icon solid style2 fa-envelope\"><span class=\"label\">Email</span></a></li>\n+                </ul>\n+            </section>\n+            <ul class=\"copyright\">\n+                <li>Design: <a href=\"http://html5up.net\">HTML5 UP</a></li>\n+            </ul>\n+        </div>\n+    </footer>\n+\n+</div>\n+\n+<!-- Scripts -->\n+<script src=\"../../../assets/js/jquery.min.js\"></script>\n+<script src=\"../../../assets/js/browser.min.js\"></script>\n+<script src=\"../../../assets/js/breakpoints.min.js\"></script>\n+<script src=\"../../../assets/js/util.js\"></script>\n+<script src=\"../../../assets/js/main.js\"></script>\n+\n+</body>\n+</html>\n\\ No newline at end of file"
+    }
+  ]
+}

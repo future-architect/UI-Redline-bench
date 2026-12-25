@@ -1,0 +1,19 @@
+{
+  "repo_name": "reset42/reset42.github.io",
+  "license": "Apache-2.0",
+  "commit_id": "82263c2219de25720f655d104a4271296b24eef7",
+  "parent_sha": "0ab04b9ec4602933dfec8f0f0ad21f92408cdf89",
+  "commit_message": "Fix HTML structure for hero section",
+  "commit_url": "https://github.com/reset42/reset42.github.io/commit/82263c2219de25720f655d104a4271296b24eef7",
+  "commit_date": "2025-12-14T12:57:38Z",
+  "github_compare_url": "https://api.github.com/repos/reset42/reset42.github.io/compare/0ab04b9ec4602933dfec8f0f0ad21f92408cdf89...82263c2219de25720f655d104a4271296b24eef7",
+  "changed_files": [
+    {
+      "filename": "index.html",
+      "status": "modified",
+      "additions": 1,
+      "deletions": 2,
+      "patch": "@@ -38,8 +38,7 @@\n \n   <div class=\"page\">\n     <section id=\"home\" class=\"hero\">\n-      <img src=\"img/reset42.svg\" alt=\"reset42 Logo\" class=\"logo\">\n-      <h1>&gt; reset(42)<span class=\"cursor\"></span></h1>\n+      <img src=\"img/reset42.svg\" alt=\"reset42 Logo\" class=\"logo\"><span class=\"cursor\"></span></img>\n       <div class=\"claim\" id=\"claim-de\">Embedded. Linux. Automation. Maßgeschneidert.</div>\n       <div class=\"claim\" id=\"claim-en\" style=\"display:none;\">Embedded. Linux. Automation. Tailored.</div>\n       <div class=\"badge-row\">"
+    }
+  ]
+}

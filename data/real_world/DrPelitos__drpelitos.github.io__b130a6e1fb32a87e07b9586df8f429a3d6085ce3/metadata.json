@@ -1,0 +1,19 @@
+{
+  "repo_name": "DrPelitos/drpelitos.github.io",
+  "license": "MIT",
+  "commit_id": "b130a6e1fb32a87e07b9586df8f429a3d6085ce3",
+  "parent_sha": "6a5316e45387d3af4d41819d5284c84243819843",
+  "commit_message": "Update index.html\n\nadd link to background",
+  "commit_url": "https://github.com/DrPelitos/drpelitos.github.io/commit/b130a6e1fb32a87e07b9586df8f429a3d6085ce3",
+  "commit_date": "2025-03-10T12:58:32Z",
+  "github_compare_url": "https://api.github.com/repos/DrPelitos/drpelitos.github.io/compare/6a5316e45387d3af4d41819d5284c84243819843...b130a6e1fb32a87e07b9586df8f429a3d6085ce3",
+  "changed_files": [
+    {
+      "filename": "index.html",
+      "status": "modified",
+      "additions": 2,
+      "deletions": 0,
+      "patch": "@@ -170,6 +170,8 @@ <h2>Games from <a href=\"https://nintendoboi2222.github.io/\">nintendoboigames2222\n         <a href=\"/nintendoboigames/unicycle-hero\">unicycle-hero</a><br>\n         <a href=\"/nintendoboigames/volley-random\">volley-random</a><br>\n         <a href=\"/nintendoboigames/wheely-1\">wheely-1</a><br>\n+        <br><br><br><br><br><br>\n+        <a href=\"/background.html\">This page's background</a>\n     </div>\n     <script src=\"background.js\"></script>\n     <script src=\"page.js\"></script>"
+    }
+  ]
+}

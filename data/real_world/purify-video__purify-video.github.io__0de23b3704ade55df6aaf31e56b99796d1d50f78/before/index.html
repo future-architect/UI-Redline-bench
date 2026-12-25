@@ -1,0 +1,840 @@
+<!doctype html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="description" content="Watch purified YouTube videos without ads, comments, or distractions. Free web tool for teachers, students, and presenters. Just paste a link and focus on the content. Just focus." />
+  <meta name="google-site-verification" content="HggK7KBADvrDMO0csH7fA6nbskBG9TepblYhkGOiljE" />
+  <link rel="canonical" href="https://purify.video/">
+  <link rel="icon" type="image/x-icon" href="/favicon.ico" />
+  <title>purify video – watch purified YouTube videos with no ads</title>
+<!-- Open Graph -->
+<meta property="og:type" content="website" />
+<meta property="og:url" content="https://purify-video.github.io/" />
+<meta property="og:title" content="purify video – watch purified YouTube videos with no ads" />
+<meta property="og:description" content="Watch YouTube videos without ads, comments, or distractions. Free web tool for teachers, students, and presenters. Just paste a link and focus on the content." />
+
+<!-- Twitter Card -->
+<meta name="twitter:card" content="summary" />
+<meta name="twitter:title" content="purify video – watch purified YouTube videos with no ads" />
+<meta name="twitter:description" content="Watch YouTube videos without ads, comments, or distractions. Free web tool for teachers, students, and presenters. Just paste a link and focus on the content." />
+  
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  
+  <!-- ✅ Google Font: Noto Sans. -->
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans:wght@400;600&display=swap" rel="stylesheet" />
+
+  <!-- ✅ Google Material Icons: Light Mode & Dark Mode. -->
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined&display=swap" rel="stylesheet" />
+
+  <style>
+    /* ===================
+       Colors palette.
+    ====================== */
+    :root {
+      --bg-light: #f4f4f5;
+      --text-light: #1f1f1f;
+      --bg-dark: #1e1e20;
+      --text-dark: #dcdcdc;
+      --primary: #46aae9;
+      --input-bg: #ffffff;
+      --input-border: #ced4da;
+    }
+
+    /* ===================
+       Themes.
+    ====================== */
+    [data-theme="dark"] {
+      background-color: var(--bg-dark);
+      color: var(--text-dark);
+    }
+
+    [data-theme="light"] {
+      background-color: var(--bg-light);
+      color: var(--text-light);
+    }
+
+      /* ===================
+       Dark mode-aware input styling:
+    ====================== */
+    [data-theme="dark"] #purify-form input[type="url"] {
+  background-color: #2a2a2c;
+  color: var(--text-dark);
+  border-color: #404040;
+}
+
+    /* ===================
+       Fonts.
+    ====================== */
+    * {
+      box-sizing: border-box;
+      font-family: 'Noto Sans', 'Segoe UI', Helvetica, Arial, sans-serif;
+    }
+
+    body {
+      margin: 0;
+      padding: 0;
+      transition: background-color 0.3s, color 0.3s;
+    }
+
+    /* ===================
+       Layout.
+    ====================== */
+    header, footer, section {
+      max-width: 1200px;
+      margin: auto;
+      padding: 1rem;
+      text-align: center;
+    }
+
+    .iframe {
+      max-width: 100%;
+      aspect-ratio: 16 / 9;
+      padding: 1rem;
+      display: none;
+    }
+
+    iframe {
+      width: 100%;
+      height: 100%;
+      border: none;
+    }
+
+    .visually-hidden {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border: 0;
+}
+
+    /* ===================
+       Input and buttons.
+    ====================== */
+#purify-form {
+  display: flex;
+  gap: 0.5rem;
+  max-width: 560px;
+  margin: 1.5rem auto 0.5rem;
+  align-items: stretch;
+}
+
+#purify-form input[type="url"] {
+  flex: 1;
+  min-width: 0;
+  padding: 0.75rem 1rem;
+  font-size: 1rem;
+  border-radius: 0.5rem;
+  border: 1px solid var(--input-border);
+  background-color: var(--input-bg);
+  color: var(--text-light);
+  min-height: 48px;
+}
+
+#purify-form input[type="url"]:focus {
+  outline: none;
+  border-color: var(--primary);
+  box-shadow: 0 0 0 3px rgba(70, 170, 233, 0.25);
+}
+
+#purify-form button {
+  margin: 0;
+  padding: 0.75rem 1.5rem;
+  background-color: var(--primary);
+  color: white;
+  border: none;
+  border-radius: 0.5rem;
+  cursor: pointer;
+  font-weight: 600;
+  font-size: 1rem;
+  min-height: 48px;
+  white-space: nowrap;
+  transition: background-color 0.15s ease;
+}
+
+#purify-form button:hover {
+  background-color: #3593cf;
+}
+
+#purify-form button:focus-visible {
+  outline: 3px solid rgba(70, 170, 233, 0.5);
+  outline-offset: 2px;
+}
+
+@media (max-width: 600px) {
+  #purify-form {
+    flex-direction: column;
+    max-width: 100%;
+  }
+  #purify-form button {
+    width: 100%;
+  }
+}
+
+    a {
+      color: inherit;
+      text-decoration: underline;
+    }
+
+    h1 {
+      font-size: 2rem;
+      margin-bottom: 0.5rem;
+      border-bottom: 1px solid #ccc;
+    }
+    .brand-heading {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  font-weight: 700;
+  letter-spacing: -0.01em;
+  border-bottom: none;
+}
+
+.brand-mark {
+  width: 28px;
+  height: 28px;
+  border-radius: 8px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex: 0 0 auto;
+  background: linear-gradient(135deg, var(--primary), rgba(70, 170, 233, 0.5));
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.12);
+}
+
+.brand-mark svg {
+  display: block;
+  width: 22px;
+  height: 22px;
+  margin-left: 1px;
+}
+
+.brand-text-accent {
+  color: var(--primary);
+}
+
+    .official-domain-note {
+      font-size: 0.95rem;
+      opacity: 0.85;
+    }
+
+    .form-note {
+      font-size: 0.85rem;
+      opacity: 0.75;
+      margin-top: 0.75rem;
+    }
+
+  
+    /* ==========================
+       Toggle switch with icons.
+    ============================= */
+    .theme-toggle {
+      position: absolute;
+      top: 1rem;
+      right: 1rem;
+      display: flex;
+      align-items: center;
+    }
+
+    .icon-label {
+      font-family: 'Material Symbols Outlined', Arial, sans-serif;
+      font-size: 24px;
+      margin: 0 0.5rem;
+      line-height: 1;
+      user-select: none;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      width: 24px;
+      height: 24px;
+    }
+
+    .switch {
+      position: relative;
+      display: inline-block;
+      width: 48px;
+      height: 24px;
+    }
+
+    .switch input {
+      opacity: 0;
+      width: 0;
+      height: 0;
+    }
+
+    .slider {
+      position: absolute;
+      cursor: pointer;
+      top: 0;
+      left: 0;
+      right: 0;
+      bottom: 0;
+      background-color: #ccc;
+      border-radius: 24px;
+      transition: 0.4s;
+    }
+
+    .slider:before {
+      position: absolute;
+      content: "";
+      height: 20px;
+      width: 20px;
+      left: 2px;
+      bottom: 2px;
+      background-color: white;
+      border-radius: 50%;
+      transition: 0.4s;
+    }
+
+    input:checked + .slider {
+      background-color: #666;
+    }
+
+    input:checked + .slider:before {
+      transform: translateX(24px);
+    }
+
+    /* Fallback icons. */
+    .fallback-icon {
+      display: none;
+      font-size: 16px;
+    }
+
+    .material-symbols-outlined:empty + .fallback-icon {
+      display: inline;
+    }
+
+    /* ===================
+       Donation box.
+    ====================== */
+    .donation-box {
+      background-color: rgba(255, 255, 255, 0.1);
+      padding: 1rem;
+      margin: 1rem 0;
+      border-radius: 0.5rem;
+    }
+
+    [data-theme="light"] .donation-box {
+      background-color: rgba(0, 0, 0, 0.05);
+    }
+  </style>
+
+  <script>
+    /**
+     * Constants.
+     */
+    const PURIFY_OFFICIAL_DOMAIN = 'https://purify.video/';
+    const VIDEO_ID_RE = /^[A-Za-z0-9_-]{11}$/;
+    const PLAYLIST_ID_RE = /^[A-Za-z0-9_-]{13,42}$/;
+    const MAX_START_SECONDS = 86400;
+
+    /**
+     * Set theme based on system.
+     */
+    function setThemeFromPreference() {
+      const saved = localStorage.getItem("theme");
+      const prefersDark = window.matchMedia("(prefers-color-scheme: dark)").matches;
+      const theme = saved || (prefersDark ? "dark" : "light");
+
+      document.documentElement.setAttribute("data-theme", theme);
+
+      const themeCheckbox = document.getElementById("theme-checkbox");
+      if (themeCheckbox) {
+        themeCheckbox.checked = theme === "dark";
+      }
+    }
+
+    /**
+     * Change the theme and save on localStorage.
+     */
+    function toggleTheme() {
+      const isDark = document.getElementById("theme-checkbox").checked;
+      const newTheme = isDark ? "dark" : "light";
+
+      document.documentElement.setAttribute("data-theme", newTheme);
+      localStorage.setItem("theme", newTheme);
+    }
+
+    /**
+     * Parse YouTube start times:
+     * 60, 60s, 1m30s, 1h2m3s.
+     */
+    function parseStartTime(raw) {
+      if (raw == null) return 0;
+
+      const s = String(raw).trim().toLowerCase();
+      if (!s) return 0;
+
+      if (/^\d+$/.test(s)) {
+        const n = parseInt(s, 10);
+        return isFinite(n) && n > 0 ? Math.min(n, MAX_START_SECONDS) : 0;
+      }
+
+      const m = s.match(/^(?:(\d+)h)?(?:(\d+)m)?(?:(\d+)s)?$/);
+      if (!m) return 0;
+
+      const h = m[1] ? parseInt(m[1], 10) : 0;
+      const mn = m[2] ? parseInt(m[2], 10) : 0;
+      const sc = m[3] ? parseInt(m[3], 10) : 0;
+
+      if (!(h || mn || sc)) return 0;
+
+      const total = h * 3600 + mn * 60 + sc;
+      return total > 0 ? Math.min(total, MAX_START_SECONDS) : 0;
+    }
+
+    /**
+     * Extract start time from URL params or hash.
+     */
+    function extractStartFromUrl(url) {
+      const raw =
+        url.searchParams.get('t') ||
+        url.searchParams.get('start') ||
+        url.searchParams.get('start_seconds');
+
+      const n = parseStartTime(raw);
+      if (n) return n;
+
+      const hash = (url.hash || '').replace(/^#/, '');
+
+      if (hash) {
+        const hp = new URLSearchParams(hash);
+        const hraw = hp.get('t') || hp.get('start');
+
+        if (hraw) return parseStartTime(hraw);
+
+        const bare = parseStartTime(hash);
+        if (bare) return bare;
+      }
+
+      return 0;
+    }
+
+    /**
+     * Accept many YouTube formats and return:
+     * { videoId?, playlistId?, startSeconds? }
+     */
+    function parseInput(input) {
+      if (input == null) return null;
+
+      const trimmed = String(input).trim();
+      if (!trimmed) return null;
+
+      // Plain 11-character YouTube video ID.
+      if (VIDEO_ID_RE.test(trimmed)) {
+        return { videoId: trimmed };
+      }
+
+      // Plain playlist ID.
+      if (/^(PL|UU|LL|FL|RD|OL|UL|PU|TL)[A-Za-z0-9_-]{10,}$/.test(trimmed) && PLAYLIST_ID_RE.test(trimmed)) {
+        return { playlistId: trimmed };
+      }
+
+      let url;
+
+      try {
+        const candidate = /^[a-z]+:\/\//i.test(trimmed) ? trimmed : 'https://' + trimmed;
+        url = new URL(candidate);
+      } catch (e) {
+        try {
+          const decoded = decodeURIComponent(trimmed);
+
+          if (decoded && decoded !== trimmed) {
+            return parseInput(decoded);
+          }
+        } catch (_) {}
+
+        return null;
+      }
+
+      const host = url.hostname.toLowerCase().replace(/^www\./, '');
+      const params = url.searchParams;
+
+      // youtu.be/<id>
+      if (host === 'youtu.be') {
+        const shortId = url.pathname.replace(/^\/+/, '').split('/')[0] || '';
+        const out = {};
+
+        if (VIDEO_ID_RE.test(shortId)) {
+          out.videoId = shortId;
+        }
+
+        const list = params.get('list');
+        if (list && PLAYLIST_ID_RE.test(list)) {
+          out.playlistId = list;
+        }
+
+        const start = extractStartFromUrl(url);
+        if (start && out.videoId) {
+          out.startSeconds = start;
+        }
+
+        return (out.videoId || out.playlistId) ? out : null;
+      }
+
+      const isYouTube =
+        host === 'youtube.com' ||
+        host === 'm.youtube.com' ||
+        host === 'music.youtube.com' ||
+        host === 'youtube-nocookie.com' ||
+        host === 'gaming.youtube.com';
+
+      if (isYouTube) {
+        const path = url.pathname;
+        const out = {};
+
+        if (path === '/watch' || path === '/watch/') {
+          const videoId = params.get('v');
+          if (videoId && VIDEO_ID_RE.test(videoId)) {
+            out.videoId = videoId;
+          }
+
+          const list = params.get('list');
+          if (list && PLAYLIST_ID_RE.test(list)) {
+            out.playlistId = list;
+          }
+        } else if (path.indexOf('/shorts/') === 0) {
+          const shortsId = path.split('/')[2] || '';
+          if (VIDEO_ID_RE.test(shortsId)) {
+            out.videoId = shortsId;
+          }
+        } else if (path.indexOf('/embed/') === 0) {
+          const embedId = path.split('/')[2] || '';
+
+          if (embedId === 'videoseries') {
+            const embedList = params.get('list');
+            if (embedList && PLAYLIST_ID_RE.test(embedList)) {
+              out.playlistId = embedList;
+            }
+          } else if (VIDEO_ID_RE.test(embedId)) {
+            out.videoId = embedId;
+
+            const embedList = params.get('list');
+            if (embedList && PLAYLIST_ID_RE.test(embedList)) {
+              out.playlistId = embedList;
+            }
+          }
+        } else if (path.indexOf('/live/') === 0) {
+          const liveId = path.split('/')[2] || '';
+          if (VIDEO_ID_RE.test(liveId)) {
+            out.videoId = liveId;
+          }
+        } else if (path.indexOf('/v/') === 0) {
+          const oldId = path.split('/')[2] || '';
+          if (VIDEO_ID_RE.test(oldId)) {
+            out.videoId = oldId;
+          }
+        } else if (path === '/playlist' || path === '/playlist/') {
+          const playlistId = params.get('list');
+          if (playlistId && PLAYLIST_ID_RE.test(playlistId)) {
+            out.playlistId = playlistId;
+          }
+        }
+
+        if (out.videoId) {
+          const start = extractStartFromUrl(url);
+          if (start) {
+            out.startSeconds = start;
+          }
+        }
+
+        return (out.videoId || out.playlistId) ? out : null;
+      }
+
+      /**
+       * Legacy Purify format:
+       * https://purify-video.github.io/?v=ENCODED_YOUTUBE_URL
+       *
+       * This is used for parsing only.
+       * It does NOT redirect on page load.
+       */
+      const vParam = params.get('v');
+
+      if (vParam) {
+        try {
+          const decoded = decodeURIComponent(vParam);
+          const rec = parseInput(decoded);
+
+          if (rec) {
+            if (!rec.playlistId) {
+              const outerList = params.get('list');
+              if (outerList && PLAYLIST_ID_RE.test(outerList)) {
+                rec.playlistId = outerList;
+              }
+            }
+
+            if (!rec.startSeconds && rec.videoId) {
+              const outerStart = extractStartFromUrl(url);
+              if (outerStart) {
+                rec.startSeconds = outerStart;
+              }
+            }
+
+            return rec;
+          }
+
+          if (VIDEO_ID_RE.test(decoded)) {
+            const out = { videoId: decoded };
+
+            const list = params.get('list');
+            if (list && PLAYLIST_ID_RE.test(list)) {
+              out.playlistId = list;
+            }
+
+            const start = extractStartFromUrl(url);
+            if (start) {
+              out.startSeconds = start;
+            }
+
+            return out;
+          }
+        } catch (_) {}
+      }
+
+      const listOnly = params.get('list');
+      if (listOnly && PLAYLIST_ID_RE.test(listOnly)) {
+        return { playlistId: listOnly };
+      }
+
+      return null;
+    }
+
+    /**
+     * Build official purify.video equivalent.
+     * Used only when the user manually submits the form.
+     */
+    function buildOfficialPurifyUrl(parsed) {
+      if (!parsed) return null;
+
+      const params = new URLSearchParams();
+
+      if (parsed.videoId) {
+        params.set('v', parsed.videoId);
+      }
+
+      if (parsed.playlistId) {
+        params.set('list', parsed.playlistId);
+      }
+
+      if (parsed.videoId && parsed.startSeconds && parsed.startSeconds > 0) {
+        params.set('t', String(parsed.startSeconds));
+      }
+
+      const query = params.toString();
+
+      return query ? PURIFY_OFFICIAL_DOMAIN.replace(/\/$/, '') + '/watch?' + query : null;
+    }
+
+    /**
+     * Build local YouTube embed URL.
+     * Used on page load so old GitHub links keep working without redirecting.
+     */
+    function buildEmbedUrl(parsed) {
+      if (!parsed) return null;
+
+      const params = new URLSearchParams();
+
+      if (parsed.videoId && parsed.startSeconds && parsed.startSeconds > 0) {
+        params.set('start', String(parsed.startSeconds));
+      }
+
+      if (parsed.videoId && parsed.playlistId) {
+        params.set('list', parsed.playlistId);
+        return 'https://www.youtube-nocookie.com/embed/' + encodeURIComponent(parsed.videoId) + '?' + params.toString();
+      }
+
+      if (parsed.videoId) {
+        return 'https://www.youtube-nocookie.com/embed/' + encodeURIComponent(parsed.videoId) + '?' + params.toString();
+      }
+
+      if (parsed.playlistId) {
+        params.set('listType', 'playlist');
+        params.set('list', parsed.playlistId);
+        return 'https://www.youtube-nocookie.com/embed/videoseries?' + params.toString();
+      }
+
+      return null;
+    }
+
+    /**
+     * Start local video player on purify-video.github.io.
+     */
+    function purifyLocal(parsed) {
+      const embedUrl = buildEmbedUrl(parsed);
+      if (!embedUrl) return;
+
+      const iframeWrapper = document.querySelector('.iframe');
+      const iframe = document.querySelector('iframe');
+
+      if (!iframeWrapper || !iframe) return;
+
+      iframeWrapper.style.display = 'block';
+      iframe.setAttribute('src', embedUrl);
+    }
+
+    /**
+     * Redirect to official purify.video only after manual form submit.
+     */
+    function setupFormRedirect() {
+      const form = document.getElementById('purify-form');
+      const input = document.getElementById('youtube-input');
+
+      if (!form || !input) return;
+
+      form.addEventListener('submit', function (event) {
+        event.preventDefault();
+
+        const parsed = parseInput(input.value);
+        const redirectUrl = buildOfficialPurifyUrl(parsed);
+
+        if (!redirectUrl) {
+          alert('Please enter a valid YouTube video or playlist URL.');
+          return;
+        }
+
+        window.location.href = redirectUrl;
+      });
+    }
+
+    /**
+     * Autostart on onload event.
+     *
+     * Important:
+     * This does NOT redirect to purify.video on load.
+     * Old GitHub links continue to work locally.
+     */
+    function init() {
+      setThemeFromPreference();
+      setupFormRedirect();
+
+      const input = document.getElementById('youtube-input');
+      const params = new URLSearchParams(window.location.search.substring(1));
+
+      if (params.has('v')) {
+        const originalValue = params.get('v');
+
+        if (input && originalValue) {
+          input.value = originalValue;
+        }
+
+        const parsed = parseInput(originalValue);
+
+        if (parsed) {
+          purifyLocal(parsed);
+        }
+      }
+    }
+
+    window.onload = init;
+  </script>
+</head>
+
+<body>
+  <!-- 🌗 Toggle Switch for Dark/Light mode with fallback icons. -->
+  <div class="theme-toggle">
+    <span class="icon-label">
+      <span class="material-symbols-outlined">light_mode</span>
+      <span class="fallback-icon">☀️</span>
+    </span>
+    <label class="switch">
+      <input type="checkbox" id="theme-checkbox" onchange="toggleTheme()" aria-label="Toggle dark mode" />
+      <span class="slider"></span>
+    </label>
+    <span class="icon-label">
+      <span class="material-symbols-outlined">dark_mode</span>
+      <span class="fallback-icon">🌙</span>
+    </span>
+  </div>
+
+  <header>
+   <h1 class="brand-heading">
+  <span class="brand-mark" aria-hidden="true">
+    <svg viewBox="0 0 24 24" width="22" height="22"><path d="M9 7l9 5-9 5z" fill="#fff"/></svg>
+  </span>
+  purify.<span class="brand-text-accent">video</span>
+</h1>
+    <h2>Watch purified YouTube videos with no ads. Just focus</h2>
+
+    <p class="official-domain-note">
+      Official domain: <a href="https://purify.video/" rel="noopener">purify.video</a>
+    </p>
+
+  <form id="purify-form">
+  <label for="youtube-input" class="visually-hidden">YouTube video or playlist URL</label>
+  <input id="youtube-input" type="url" name="v" placeholder="Paste a YouTube video or playlist URL" />
+  <button type="submit">Purify</button>
+</form>
+
+    <p class="form-note">
+    </p>
+  </header>
+
+  <section class="iframe">
+    <iframe
+      credentialless
+      frameborder="0"
+      allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; fullscreen *; web-share *"
+      sandbox="allow-scripts allow-same-origin allow-presentation"
+      src="">
+    </iframe>
+  </section>
+
+  <section>
+    <h2>Are you looking for a way to enhance your YouTube viewing experience?</h2>
+    <p>This app offers a clean and minimalistic interface for a distraction-free experience.</p>
+    <p>Teachers, students, parents, and organizers can use our app to remove ads, comments, and distracting sidebar videos.</p>
+    <p>Ensure your viewers see only the content you want them to see—nothing more, nothing less.</p>
+  </section>
+
+  <footer>
+    <p>YouTube is the source of all content</p>
+
+   <p>
+  Purify Video is maintained by
+  <a href="https://skipvids.com/" target="_blank" rel="noopener">SkipVids</a>.
+</p>
+
+    <p>This website <strong>does not store</strong> any data such as cookies to enable essential site functionality.</p>
+  </footer>
+
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebApplication",
+  "name": "Purify Video",
+  "url": "https://purify-video.github.io/",
+  "description": "Watch YouTube videos without ads, comments, or distractions. Free web tool for teachers, students, and presenters.",
+  "applicationCategory": "MultimediaApplication",
+  "operatingSystem": "Any",
+  "browserRequirements": "Requires a modern web browser",
+  "offers": {
+    "@type": "Offer",
+    "price": "0",
+    "priceCurrency": "USD"
+  }
+}
+</script>
+  <!-- Default Statcounter code for Purify Video
+  https://purify-video.github.io -->
+  <script type="text/javascript">
+  var sc_project=13237369;
+  var sc_invisible=1;
+  var sc_security="0465583a";
+  </script>
+  <script type="text/javascript"
+  src="https://www.statcounter.com/counter/counter.js"
+  async></script>
+  <noscript><div class="statcounter"><a title="Web Analytics"
+  href="https://statcounter.com/" target="_blank"><img
+  class="statcounter"
+  src="https://c.statcounter.com/13237369/0/0465583a/1/"
+  alt="Web Analytics"
+  referrerPolicy="no-referrer-when-downgrade"></a></div></noscript>
+  <!-- End of Statcounter Code -->
+</body>
+</html>

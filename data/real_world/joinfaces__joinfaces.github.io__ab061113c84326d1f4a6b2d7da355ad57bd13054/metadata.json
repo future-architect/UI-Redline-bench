@@ -1,0 +1,19 @@
+{
+  "repo_name": "joinfaces/joinfaces.github.io",
+  "license": "Apache-2.0",
+  "commit_id": "ab061113c84326d1f4a6b2d7da355ad57bd13054",
+  "parent_sha": "0bce5b7e09cd2c58af32aedb261942c25fe2ff6a",
+  "commit_message": "removing primefaces themes",
+  "commit_url": "https://github.com/joinfaces/joinfaces.github.io/commit/ab061113c84326d1f4a6b2d7da355ad57bd13054",
+  "commit_date": "2016-11-18T13:24:05Z",
+  "github_compare_url": "https://api.github.com/repos/joinfaces/joinfaces.github.io/compare/0bce5b7e09cd2c58af32aedb261942c25fe2ff6a...ab061113c84326d1f4a6b2d7da355ad57bd13054",
+  "changed_files": [
+    {
+      "filename": "index.html",
+      "status": "modified",
+      "additions": 0,
+      "deletions": 5,
+      "patch": "@@ -61,11 +61,6 @@ <h3>\n </thead>\n <tbody>\n <tr>\n-<td><a href=\"http://primefaces.org/\">primefaces-all-themes</a></td>\n-<td><a href=\"http://search.maven.org/#artifactdetails%7Corg.primefaces.extensions%7Call-themes%7C1.0.8%7Cjar\">1.0.8</a></td>\n-<td>Themes for primefaces</td>\n-</tr>\n-<tr>\n <td><a href=\"http://omnifaces.org/\">omnifaces</a></td>\n <td><a href=\"http://search.maven.org/#artifactdetails%7Corg.omnifaces%7Comnifaces%7C1.14%7Cjar\">1.14</a></td>\n <td>Utility library for JSF 2</td>"
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "repo_name": "numera-calculator/numera-calculator.github.io",
+  "license": "MIT",
+  "commit_id": "20559d82803e917b80034f6769cc761ab3174895",
+  "parent_sha": "ec452508c4ca3fa5b82ba0104380a875cdbd56d6",
+  "commit_message": "add additional animations and transitions",
+  "commit_url": "https://github.com/numera-calculator/numera-calculator.github.io/commit/20559d82803e917b80034f6769cc761ab3174895",
+  "commit_date": "2025-01-21T14:39:24Z",
+  "github_compare_url": "https://api.github.com/repos/numera-calculator/numera-calculator.github.io/compare/ec452508c4ca3fa5b82ba0104380a875cdbd56d6...20559d82803e917b80034f6769cc761ab3174895",
+  "changed_files": [
+    {
+      "filename": "styles.css",
+      "status": "modified",
+      "additions": 15,
+      "deletions": 10,
+      "patch": "@@ -61,6 +61,11 @@ aside ul li {\n     color: #b0c6de;\n }\n \n+aside ul li:hover {\n+    background-color:#405973;\n+    transition: all 0.3s ease;\n+}\n+\n aside ul li.active {\n     background-color: #1e88e5;\n     color: #ffffff;\n@@ -94,16 +99,16 @@ main {\n .calculator-grid button {\n     padding: 20px;\n     font-size: 1rem;\n-    border: none;\n-    border-radius: 50px;\n     cursor: pointer;\n-    transition: background-color 0.3s;\n-    background-color: #508bc5;\n-    color: #ffffff;\n+    transition: background-color 0.2s;\n+    background-color: #ffffff;\n+    color: #333333;\n+    border: 1px solid #ccc;\n+    border-radius: 20px;\n }\n \n .calculator-grid button:hover {\n-    background-color: #75a9d8;\n+    background-color: #b9dcfa;\n }\n \n .calculator-grid button:active {\n@@ -148,10 +153,10 @@ main {\n     margin: 10px 0;\n     padding: 10px;\n     width: 90%;\n-    background-color: #ffffff;\n-    color: #333333;\n-    border: 1px solid #ccc;\n-    border-radius: 5px;\n+}\n+\n+.bmi-about{\n+    margin-top: 50px;\n }\n \n #bmi-weight, #bmi-height, #mean-input, #age-dob, #age-date, #length-value, #weight-value, #area-value, #temperature-value{"
+    }
+  ]
+}

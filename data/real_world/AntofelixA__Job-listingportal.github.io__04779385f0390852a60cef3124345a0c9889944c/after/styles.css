@@ -1,0 +1,217 @@
+/* General Reset */
+* {
+    margin: 0;
+    border: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+/* Body Styling */
+body {
+    background-color: #f0f4f8; /* Light blue background */
+    color: #333; /* Dark text color */
+    line-height: 1.6;
+}
+
+/* Header Styling */
+header {
+    background-color: #1e90ff; /* Dodger blue */
+    color: white;
+    padding: 10px 20px; /* Reduced padding */
+    text-align: center;
+    position: fixed;
+    width: 100%;
+    top: 0;
+    left: 0;
+    z-index: 1000;
+    box-shadow: 0px 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+header h1 {
+    margin: 0;
+    font-size: 1.8em; /* Slightly reduced font size */
+}
+
+/* Style for the menu toggle button */
+.menu-toggle {
+    display: inline-block;
+    padding: 10px 20px;
+    font-size: 16px;
+    color: #fff;
+    background-color: #1e90ff;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    text-align: center;
+    transition: background-color 0.3s ease;
+}
+
+.menu-toggle:hover {
+    background-color: #fff;
+    color: #1e90ff;
+    cursor: pointer;
+    transition: background-color 0.3s ease-in;
+}
+
+/* Style for the navigation list */
+.nav-list {
+    display: none; /* Hide the navigation list by default */
+    background-color: #fff;
+    border-radius: 5px;
+    padding: 10px;
+}
+
+.nav-list ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.nav-list ul li {
+    margin: 10px 0; /* Spacing between items */
+}
+
+.nav-list ul li a {
+    color: #1e90ff;
+    text-decoration: none;
+    display: block; /* Makes the link occupy the full width */
+    padding: 10px; /* Add padding for better spacing */
+}
+
+.nav-list ul li a:hover {
+    text-decoration: none;
+}
+
+/* Navigation Styling */
+nav ul {
+    list-style: none;
+    display: flex;
+    justify-content: center;
+    margin-top: 5px; /* Reduced margin */
+}
+
+nav ul li {
+    margin: 0 10px; /* Space between items */
+}
+
+nav ul li a {
+    color: #ffffff00; /* Transparent color */
+    text-decoration: none;
+    font-size: 1em; /* Font size */
+    transition: color 0.3s ease-in-out;
+}
+
+nav ul li a:hover {
+    text-transform: uppercase;
+}
+
+/* Main Section Styling */
+main {
+    padding: 120px 20px 20px 20px; /* Adjusted padding for fixed header and navigation */
+    min-height: 100vh;
+}
+
+/* Job Listing Styling */
+#job-listing {
+    background-color: white;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0px 4px 8px rgba(0, 0, 0, 0.1);
+    transition: transform 0.3s ease-in-out;
+}
+
+#job-listing:hover {
+    transform: none; /* Removed scaling effect */
+}
+
+.job-listing {
+    margin-bottom: 20px;
+}
+
+.job-listing h3 {
+    color: #1e90ff; /* Title color */
+    font-size: 1.5em;
+    margin-bottom: 5px;
+}
+
+/* Footer Styling */
+footer {
+    background-color: #1e90ff;
+    color: white;
+    text-align: center;
+    padding: 15px 20px;
+    position: fixed;
+    width: 100%;
+    bottom: 0;
+    left: 0;
+    z-index: 1000;
+}
+
+/* Mobile Menu */
+@media (max-width: 768px) {
+    nav ul {
+        display: none;
+        flex-direction: column;
+        position: absolute;
+        top: 50px; /* Adjusted top position */
+        left: 0;
+        width: 100%;
+        background-color: #1e90ff;
+    }
+
+    nav ul.show {
+        display: flex;
+    }
+
+    nav ul li {
+        width: 100%;
+        text-align: center;
+        margin: 10px 0;
+    }
+
+    nav ul li a {
+        padding: 10px 0;
+        display: block;
+        color: white;
+    }
+
+    .menu-toggle {
+        display: block;
+        cursor: pointer;
+        background-color: #1e90ff;
+        color: white;
+        padding: 10px 20px;
+        text-align: center;
+    }
+}
+
+/* Form Styling */
+form {
+    max-width: 600px; /* Constrain form width for better layout */
+    margin: 0 auto; /* Center the form horizontally */
+    padding: 20px;
+    background-color: #fff; /* White background for the form */
+    border-radius: 5px; /* Rounded corners */
+    box-shadow: 0px 4px 8px rgba(0, 0, 0, 0.1); /* Subtle shadow */
+}
+
+form input, form button {
+    width: 100%; /* Full width input and button */
+    padding: 10px;
+    margin: 10px 0; /* Space between form elements */
+    border: 1px solid #ddd; /* Light border */
+    border-radius: 5px; /* Rounded corners */
+}
+
+form button {
+    background-color: #1e90ff; /* Button background color */
+    color: white;
+    border: none;
+    cursor: pointer;
+}
+
+form button:hover {
+    background-color: #ffffff; /* Darker background on hover */
+    color:#1e90ff;
+}

@@ -1,0 +1,187 @@
+{
+  "repo_name": "philipe-frazao/clone_spotify.github.io",
+  "license": "MIT",
+  "commit_id": "484a0690507d18ce346e96408b71e1ebb54c2fa5",
+  "parent_sha": "f1c82ff0734fc0e472ce713a1f3a9351a4097117",
+  "commit_message": "header nav\n\nfiz o cabeçalho da pagina, com a area de pesquisa,  navegação, inscrição e login",
+  "commit_url": "https://github.com/philipe-frazao/clone_spotify.github.io/commit/484a0690507d18ce346e96408b71e1ebb54c2fa5",
+  "commit_date": "2024-01-25T18:44:08Z",
+  "github_compare_url": "https://api.github.com/repos/philipe-frazao/clone_spotify.github.io/compare/f1c82ff0734fc0e472ce713a1f3a9351a4097117...484a0690507d18ce346e96408b71e1ebb54c2fa5",
+  "changed_files": [
+    {
+      "filename": "index.html",
+      "status": "modified",
+      "additions": 30,
+      "deletions": 4,
+      "patch": "@@ -6,9 +6,11 @@\n     <meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\">\n     <title>Spotify</title>\n \n-    <link rel=\"stylesheet\" href=\"reset.css\">\n-    <link rel=\"stylesheet\" href=\"styles.css\">\n-    <link rel=\"shortcut icon\" href=\"./assets/icons/favicon.png\" type=\"image/png\">\n+    <link rel=\"stylesheet\" href=\"./src/styles/reset.css\">\n+    <link rel=\"stylesheet\" href=\"./src/styles/vars.css\">\n+    <link rel=\"stylesheet\" href=\"./src/styles/sidebar-footer.css\">\n+    <link rel=\"stylesheet\" href=\"./src/styles/main-content.css\">\n+    <link rel=\"shortcut icon\" href=\"./src/assets/icons/favicon.png\" type=\"image/png\">\n \n     <link rel=\"stylesheet\" href=\"https://use.fontawesome.com/releases/v5.15.4/css/solid.css\">\n     <link rel=\"stylesheet\" href=\"https://use.fontawesome.com/releases/v5.15.4/css/fontawesome.css\" >\n@@ -20,7 +22,7 @@\n         <nav class=\"sidebar__navegation\">\n             <div class=\"logo\">\n                 <a href=\"@\">\n-                    <img src=\"./assets/icons/logo-spotify.png\" alt=\"logo do spotify\">\n+                    <img src=\"./src/assets/icons/logo-spotify.png\" alt=\"logo do spotify\">\n                 </a>\n             </div>\n                 <ul>\n@@ -69,6 +71,30 @@\n             </div>\n         </div>\n     </div>\n+\n+    <main>\n+        <div class=\"main-container\">\n+            <nav class=\"header__navegation\">\n+                <div class=\"navegation\">\n+                    <button class=\"arrow-left\">\n+                        <img src=\"./src/assets/icons/small-left.png\" alt=\"Seta esquerda\">\n+                        <img src=\"./src/assets/icons/small-right.png\" alt=\"Seta direita\">\n+                    </button>\n+                </div>\n+                    <div class=\"header__search\">\n+                        <img src=\"./src/assets/icons/search.png\" alt=\"\">\n+                        <input id=\"search-input\" type=\"text\" maxlength=\"800\" placeholder=\"O que você quer ouvir ?\"/>\n+                    </div>\n+\n+                <div class=\"header-login\">\n+                    <button class=\"subscribe\">Inscreva-se</button>\n+                    <button class=\"login\">Entrar</button>\n+                </div>\n+                \n+            </nav>\n+        </div>\n+    </main>\n+\n     <footer class=\"disclaimer-premium\">\n         <div class=\"text\">\n             <p class=\"disclaimer-premium__title\">Testar o premium de graça</p>"
+    },
+    {
+      "filename": "src/assets/icons/favicon.png",
+      "status": "renamed",
+      "additions": 0,
+      "deletions": 0,
+      "patch": ""
+    },
+    {
+      "filename": "src/assets/icons/logo-spotify.png",
+      "status": "renamed",
+      "additions": 0,
+      "deletions": 0,
+      "patch": ""
+    },
+    {
+      "filename": "src/assets/icons/search.png",
+      "status": "renamed",
+      "additions": 0,
+      "deletions": 0,
+      "patch": ""
+    },
+    {
+      "filename": "src/assets/icons/small-left.png",
+      "status": "renamed",
+      "additions": 0,
+      "deletions": 0,
+      "patch": ""
+    },
+    {
+      "filename": "src/assets/icons/small-right.png",
+      "status": "renamed",
+      "additions": 0,
+      "deletions": 0,
+      "patch": ""
+    },
+    {
+      "filename": "src/assets/playlist/1.jpeg",
+      "status": "renamed",
+      "additions": 0,
+      "deletions": 0,
+      "patch": ""
+    },
+    {
+      "filename": "src/assets/playlist/10.jpeg",
+      "status": "renamed",
+      "additions": 0,
+      "deletions": 0,
+      "patch": ""
+    },
+    {
+      "filename": "src/assets/playlist/11.jpeg",
+      "status": "renamed",
+      "additions": 0,
+      "deletions": 0,
+      "patch": ""
+    },
+    {
+      "filename": "src/assets/playlist/12.jpeg",
+      "status": "renamed",
+      "additions": 0,
+      "deletions": 0,
+      "patch": ""
+    },
+    {
+      "filename": "src/assets/playlist/13.jpeg",
+      "status": "renamed",
+      "additions": 0,
+      "deletions": 0,
+      "patch": ""
+    },
+    {
+      "filename": "src/assets/playlist/14.jpeg",
+      "status": "renamed",
+      "additions": 0,
+      "deletions": 0,
+      "patch": ""
+    },
+    {
+      "filename": "src/assets/playlist/15.jpeg",
+      "status": "renamed",
+      "additions": 0,
+      "deletions": 0,
+      "patch": ""
+    },
+    {
+      "filename": "src/assets/playlist/2.png",
+      "status": "renamed",
+      "additions": 0,
+      "deletions": 0,
+      "patch": ""
+    },
+    {
+      "filename": "src/assets/playlist/3.jpeg",
+      "status": "renamed",
+      "additions": 0,
+      "deletions": 0,
+      "patch": ""
+    },
+    {
+      "filename": "src/assets/playlist/4.jpeg",
+      "status": "renamed",
+      "additions": 0,
+      "deletions": 0,
+      "patch": ""
+    },
+    {
+      "filename": "src/assets/playlist/5.jpeg",
+      "status": "renamed",
+      "additions": 0,
+      "deletions": 0,
+      "patch": ""
+    },
+    {
+      "filename": "src/assets/playlist/6.jpeg",
+      "status": "renamed",
+      "additions": 0,
+      "deletions": 0,
+      "patch": ""
+    },
+    {
+      "filename": "src/assets/playlist/7.jpeg",
+      "status": "renamed",
+      "additions": 0,
+      "deletions": 0,
+      "patch": ""
+    },
+    {
+      "filename": "src/assets/playlist/8.jpeg",
+      "status": "renamed",
+      "additions": 0,
+      "deletions": 0,
+      "patch": ""
+    },
+    {
+      "filename": "src/assets/playlist/9.jpeg",
+      "status": "renamed",
+      "additions": 0,
+      "deletions": 0,
+      "patch": ""
+    },
+    {
+      "filename": "src/styles/main-content.css",
+      "status": "added",
+      "additions": 91,
+      "deletions": 0,
+      "patch": "@@ -0,0 +1,91 @@\n+/*Header*/\n+\n+.main-container{\n+    max-width: 80vw;\n+    height: 100vh;\n+    margin-left: 320px;\n+    margin-right: 56px;\n+}\n+\n+.header__navegation{\n+    display: flex;\n+    justify-content: space-between;\n+    align-items: center;\n+    padding: 16px;\n+    margin: 10px;\n+    border-radius: 8px;\n+    background-color: #121212;\n+}\n+\n+.header__navegation .navegation{\n+    display: flex;\n+    justify-content: space-around;\n+    align-items: center;\n+}\n+\n+.header__navegation .navegation.arrow-left{\n+    margin-right: 1.25rem;\n+}\n+\n+.arrow-left, arrow-right{\n+    display: flex;\n+    align-items: center;\n+    justify-content: center;\n+    width: 32px;\n+    height: 32px;\n+    background: var(--bg--icon);\n+    background-color: var(--bg-arrow-color);\n+    border-radius: 50%;\n+    border: none;\n+    cursor: pointer;\n+}\n+\n+.header__login{\n+    display: flex;\n+    align-items: center;\n+}\n+\n+.header__search{\n+    display: flex;\n+    align-items: center;\n+    width: 364px;\n+    height: 48px;\n+    margin-left: 8px;\n+    background-color: #242424;\n+    border-radius: 500px;\n+    border: 1px solid transparent;\n+}\n+\n+.header__search img{\n+    width: 16px;\n+    height: 16px;\n+    margin-left: 10px;\n+}\n+\n+.header__search input{\n+    background: transparent;\n+    border: none;\n+    padding: 0px 100px 0 12px;\n+    color: #fff;\n+    text-overflow: ellipsis;\n+    overflow: hidden;\n+    white-space: nowrap;\n+    outline: none;\n+}\n+\n+.header-login .subscribe{\n+    color: #a7a7a7;\n+    font-size: 16px;\n+    font-weight: 700;\n+    background-color: transparent;\n+    margin-right: 32px;\n+}\n+\n+.header-login .login{\n+    width: 100px;\n+    height: 48px;\n+    color: #000;\n+    font-size: 16px;\n+    font-weight: 700;\n+    border-radius: 40px;\n+}\n\\ No newline at end of file"
+    },
+    {
+      "filename": "src/styles/reset.css",
+      "status": "renamed",
+      "additions": 0,
+      "deletions": 0,
+      "patch": ""
+    },
+    {
+      "filename": "src/styles/sidebar-footer.css",
+      "status": "renamed",
+      "additions": 2,
+      "deletions": 5,
+      "patch": "@@ -1,5 +1,6 @@\n body{\n     background-color: #000;\n+    font-family: var(--font-dm-sans);\n }\n \n .sidebar{\n@@ -42,7 +43,7 @@ body{\n     text-decoration: none;\n     font-weight: 600;\n     font-size: 14px;\n-    font-family: \"DM Sans\", sans-serif;\n+    \n }\n \n .library{\n@@ -70,7 +71,6 @@ body{\n     border: 0px;\n     font-size: 14px;\n     font-weight: 700;\n-    font-family: \"DM Sans\", sans-serif;\n     text-align: center;\n     text-decoration: none;\n     text-transform: none;\n@@ -110,7 +110,6 @@ body{\n .section__playlist__content .text{\n     padding-bottom: 14px;\n     color: #fff;\n-    font-family: \"DM Sans\", sans-serif;\n }\n \n .section__playlist__content .title{\n@@ -130,7 +129,6 @@ body{\n     border-radius: 20px;\n     font-size: 12px;\n     font-weight: 700;\n-    font-family: \"DM Sans\", sans-serif;\n     text-decoration: none;\n     text-transform: none;\n     padding: 10px;\n@@ -180,7 +178,6 @@ body{\n \n .disclaimer-premium .text{\n     flex-shrink: 0;\n-    font-family: \"DM Sans\", sans-serif;\n }\n \n .disclaimer-premium .text .disclaimer-premium__title{"
+    },
+    {
+      "filename": "src/styles/vars.css",
+      "status": "added",
+      "additions": 9,
+      "deletions": 0,
+      "patch": "@@ -0,0 +1,9 @@\n+:root{\n+\n+    /* font */\n+    --font-dm-sans: \"DM Sans\", sans-serif\n+\n+   /* colors*/\n+   --br-icon: #131313\n+   --bg-arrow-color: rgba(0,0,0,07)\n+}\n\\ No newline at end of file"
+    }
+  ]
+}

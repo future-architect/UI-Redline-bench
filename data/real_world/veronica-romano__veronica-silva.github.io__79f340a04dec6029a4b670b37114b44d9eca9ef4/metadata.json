@@ -1,0 +1,26 @@
+{
+  "repo_name": "veronica-romano/veronica-silva.github.io",
+  "license": "MIT",
+  "commit_id": "79f340a04dec6029a4b670b37114b44d9eca9ef4",
+  "parent_sha": "9c0cbb4a27d24c161f371e4daa7afe9ccecd3edd",
+  "commit_message": "Merge pull request #23 from veronica-silva/header-feat\n\nRemoving css from header",
+  "commit_url": "https://github.com/veronica-romano/veronica-silva.github.io/commit/79f340a04dec6029a4b670b37114b44d9eca9ef4",
+  "commit_date": "2023-07-24T16:20:14Z",
+  "github_compare_url": "https://api.github.com/repos/veronica-romano/veronica-silva.github.io/compare/9c0cbb4a27d24c161f371e4daa7afe9ccecd3edd...79f340a04dec6029a4b670b37114b44d9eca9ef4",
+  "changed_files": [
+    {
+      "filename": "index.html",
+      "status": "modified",
+      "additions": 38,
+      "deletions": 10,
+      "patch": "@@ -35,29 +35,57 @@\n     <title>Veronica - Desenvolvedora FullStack</title>\n   </head>\n   <body class=\"bg-dark\">\n-    <header class=\"sticky-top w-100\">\n+    <a href=\"#\" class=\"d-flex justify-content-center p-2\">\n       <img\n         src=\"imagens/logo.png\"\n         alt=\"logo-veronica\"\n         title=\"my logo\"\n         href=\"#\"\n+        class=\"logo text-center\"\n       />\n-      <nav>\n-        <ul>\n-          <li><a href=\"#agora\" title=\"now\">Agora</a></li>\n-          <li><a href=\"#likes\" title=\"things i like\">Likes</a></li>\n-          <li><a href=\"#antes\" title=\"how i was before\">Antes</a></li>\n-          <li><a href=\"#depois\" title=\"how things changed\">Depois</a></li>\n+    </a>\n+    <header class=\"sticky-top bg-dark container-fluid navbar-dark navbar-expand-lg\">\n+      <button\n+        class=\"navbar-toggler\"\n+        type=\"button\"\n+        data-bs-toggle=\"collapse\"\n+        data-bs-target=\"#main_nav\"\n+        aria-controls=\"main_nav\"\n+        aria-expanded=\"false\"\n+        aria-label=\"Toggle navigation\"\n+      >\n+        <span class=\"navbar-toggler-icon\"></span>\n+      </button>\n+\n+      <nav class=\"collapse navbar-collapse\" id=\"main_nav\">\n+        <ul class=\"navbar-nav\">\n+          <li class=\"nav-item\"><a href=\"#agora\" title=\"now\">Agora</a></li>\n+          <li class=\"nav-item\">\n+            <a href=\"#likes\" title=\"things i like\">Likes</a>\n+          </li>\n+          <li class=\"nav-item\">\n+            <a href=\"#antes\" title=\"how i was before\">Antes</a>\n+          </li>\n+          <li class=\"nav-item\">\n+            <a href=\"#depois\" title=\"how things changed\">Depois</a>\n+          </li>\n         </ul>\n       </nav>\n     </header>\n-    <main id=\"agora\" >\n+    <main id=\"agora\">\n       <h1>Olá, eu sou a Veronica</h1>\n       <img src=\"imagens/prof-pic.png\" alt=\"minha foto\" title=\"this is me\" />\n       <p>Desenvolvedora de respeito.</p>\n     </main>\n-    <section id=\"likes\" class=\"d-flex justify-content-center align-items-center\">\n-      <h6 class=\" d-flex bg-dark justify-content-center align-items-center p-2 w-100\" >Não precisa explicar muito...</h6>\n+    <section\n+      id=\"likes\"\n+      class=\"d-flex justify-content-center align-items-center\"\n+    >\n+      <h6\n+        class=\"d-flex bg-dark justify-content-center align-items-center p-2 w-100\"\n+      >\n+        Não precisa explicar muito...\n+      </h6>\n     </section>\n     <section id=\"antes\">\n       <div>"
+    },
+    {
+      "filename": "style.css",
+      "status": "modified",
+      "additions": 13,
+      "deletions": 19,
+      "patch": "@@ -10,27 +10,21 @@ html{\n *, *::after, *::before{\n     box-sizing: border-box;\n }\n-body{\n-    background-color: rgb(20, 20, 20);\n-    font-family: 'Roboto', sans-serif;\n-    color: antiquewhite;\n-}\n-header{\n-    display: flex;\n-    flex-direction: column;\n-    justify-content: space-around;\n-    align-items: center;\n-    position: sticky;\n-    top:0;\n-    padding-top: 5px;\n-    background-color: rgb(20, 20, 20);\n-    border-bottom: 1px solid grey;\n+\n+.logo{\n+    width: 8em;\n }\n-header img{\n-    max-width: 30vw;\n-    max-height: 8vh;\n-    margin-left: 2em;\n+\n+.navbar-toggler,\n+.navbar-toggler-icon,\n+.navbar-toggler:focus,\n+.navbar-toggler:active,\n+.navbar-toggler-icon:focus {\n+  outline: none;\n+  box-shadow: none;\n+  border: none;\n }\n+\n nav ul{\n     display: flex;\n     flex-direction: row;"
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "repo_name": "SSaklecha/SSaklecha.github.io",
+  "license": "MIT",
+  "commit_id": "ad4d0c3ee2718d74589b75d8ea0dbec1cba16d01",
+  "parent_sha": "e88ebbfc3644533efda4bbc63f64e3ff63b939b3",
+  "commit_message": "Font Size Change",
+  "commit_url": "https://github.com/SSaklecha/SSaklecha.github.io/commit/ad4d0c3ee2718d74589b75d8ea0dbec1cba16d01",
+  "commit_date": "2025-04-27T20:13:39Z",
+  "github_compare_url": "https://api.github.com/repos/SSaklecha/SSaklecha.github.io/compare/e88ebbfc3644533efda4bbc63f64e3ff63b939b3...ad4d0c3ee2718d74589b75d8ea0dbec1cba16d01",
+  "changed_files": [
+    {
+      "filename": "assets/css/style.css",
+      "status": "modified",
+      "additions": 1,
+      "deletions": 1,
+      "patch": "@@ -441,7 +441,7 @@ main {\n \n .social-item .social-link {\n   color: var(--light-gray-70);\n-  font-size: 18px;\n+  font-size: 32px;\n }\n \n "
+    },
+    {
+      "filename": "assets/images/linkedin-plain-wordmark-icon-2048x520-dexoa71s.png",
+      "status": "added",
+      "additions": 0,
+      "deletions": 0,
+      "patch": ""
+    }
+  ]
+}

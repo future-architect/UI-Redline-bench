@@ -152,7 +152,8 @@ def run_inference(
     html_code: str, 
     css_code: str,
     image_path: str,
-    output_dir: str
+    output_dir: str,
+    model_name: str = DEFAULT_MODEL,
 ):
     # 1. Prepare Inputs
     image_part = load_image_part(image_path)
@@ -165,7 +166,7 @@ def run_inference(
     # 2. Execute Inference
     latency, raw_response = call_gemini_inference(
         client, 
-        DEFAULT_MODEL, 
+        model_name, 
         SYSTEM_PROMPT, 
         contents, 
         WEBSITE_CODE_SCHEMA
@@ -191,7 +192,8 @@ def run_inference(
             f.write(raw_response)
 
 
-def process_sample(html_path: str, css_path: str, image_path: str, output_dir: str) -> None:
+def process_sample(html_path: str, css_path: str, image_path: str, output_dir: str,
+                   model_name: str = DEFAULT_MODEL) -> None:
     client = get_gemini_client()
     try:
         with open(html_path, "r", encoding="utf-8") as f:
@@ -201,7 +203,7 @@ def process_sample(html_path: str, css_path: str, image_path: str, output_dir: s
     except FileNotFoundError as e:
         logger.error(f"Input file not found: {e}")
         sys.exit(1)
-    return run_inference(client, html_code, css_code, image_path, output_dir)
+    return run_inference(client, html_code, css_code, image_path, output_dir, model_name)
 
 
 def main():
@@ -210,10 +212,11 @@ def main():
     parser.add_argument("--css_path", required=True, help="Path to original CSS file")
     parser.add_argument("--image", required=True, help="Path to instruction image file")
     parser.add_argument("--output", required=True, help="Path to output directory")
-    parser.add_argument("--model", default=DEFAULT_MODEL, help="Gemini Model Name")
+    parser.add_argument("--model", default=DEFAULT_MODEL,
+                        help="Gemini model name (e.g., gemini-2.5-pro, gemini-3.1-pro-preview)")
     args = parser.parse_args()
 
-    process_sample(args.html_path, args.css_path, args.image, args.output)
+    process_sample(args.html_path, args.css_path, args.image, args.output, args.model)
     
 
 if __name__ == "__main__":

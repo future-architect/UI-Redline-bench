@@ -1,0 +1,295 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="hero.css">
+    <link rel="stylesheet" href="labnews.css">
+    <link rel="stylesheet" href="about.css">
+    <link rel="stylesheet" href="bios.css">
+    <link rel="stylesheet" href="contact.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+    <link rel="stylesheet" href="navbar.css">
+    <meta name="description"
+        content="Laboratory website for the Thiede Lab at Cornell University. We develop new algorithms that combine machine learning, molecular simulation, and chemical physics, to unpack fundamental protein biochemistry and help develop new therapeutics.">
+    <meta robots="index, follow">
+
+    <title>The Thiede Lab</title>
+</head>
+
+<body>
+    <!-- Navbar -->
+    <!-- <section id="nav-bar">
+        <div class="nav-bar container">
+        </div>
+    </section> -->
+
+
+    <!-- <ul class="topnav">
+        <li><a href="#hero" data-after="Home">Home</a></li>
+        <li><a href="#labnews" data-after="labnews">labnews</a></li>
+    </ul> -->
+
+
+    <!--
+    <ul class="topnav">
+        <li><a href="#hero">Home</a></li>
+        <li><a href="#aboutsection">About</a></li>
+        <li><a href="#labnews">News</a></li>
+        <li><a href="#biosection">People</a></li>
+	<li class="right"><a href="#contact">Contact</a></li> 
+	<a href="javascript:void(0);" class="icon" onclick="myFunction()">
+	    <i class="fa fa-bars"></i>
+	</a>
+
+    </ul>
+    -->
+
+    <div class="topnav" id="myTopnav">
+        <a href="#" class="active">Home</a>
+        <a href="#aboutsection">About</a>
+        <a href="#labnews">News</a>
+        <a href="#biosection">People</a>
+        <a href="#contact">Contact</a>
+        <a href="javascript:void(0);" class="icon" onclick="myFunction()">
+            <i class="fa fa-bars"></i>
+        </a>
+    </div>
+
+    <script>
+        function myFunction() {
+            var x = document.getElementById("myTopnav");
+            if (x.className === "topnav") {
+                x.className += " responsive";
+            } else {
+                x.className = "topnav";
+            }
+        }
+    </script>
+
+    <!-- Hero Section-->
+    <section id="hero">
+        <div class="hero container">
+            <!-- <div class="hero title"> -->
+            <div>
+                <!-- <h1 style="margin-top: 6rem;">The</h1> -->
+                <h1>The Thiede Lab</h1>
+                <h1><span>@</span> Cornell</h1>
+                <!-- <h1>The</h1>
+                <h1>Thiede</h1>
+                <h1>Lab</h1> -->
+                <!-- <h2> Coming soon..</h2>
+                <a href="https://ehthiede.github.io/" type="button" class="cta">
+                    Erik's Personal Webpage
+                </a> -->
+            </div>
+        </div>
+    </section>
+    <!-- End Hero Section -->
+
+    <!-- About Us Section -->
+    <section id="aboutsection">
+        <div class="aboutsection container">
+            <div class="aboutsection-main">
+                <div class="value-statement">
+                    <h1 class="section-title">
+                        <span>A</span>bout the <span>L</span>ab
+                    </h1>
+                    <p>
+                        Proteins are fundamental to the molecular machinery of life: they are nature's freight trains,
+                        construction cranes, and chemical factories.
+                        But the basic principles of this machinery are poorly understood.
+                        By developing new algorithms that combine
+                        machine learning, molecular simulation, and chemical physics,
+                        we seek to unpack fundamental protein biochemistry
+                        and help develop new therapeutics.
+                    </p>
+                </div>
+                <div class="value-statement">
+                    <h2 class="section-subtitle">
+                        <!-- <span>L</span>ab <span>V</span>alues -->
+                        Lab Values
+                    </h2>
+                    <ul>
+                        <!-- <li><a class="active" href="#hero">Home</a></li> -->
+                        <li class="value-list-item">
+                            <span class="value-highlight">We are curious.</span>
+                            Science is about learning, not knowing. We are always looking for new ways of thinking,
+                            and are comfortable showing that we don't understand everything.
+                        </li>
+                        <li class="value-list-item">
+                            <span class="value-highlight">We are open.</span>
+                            Science is a team sport. To help out
+                            teammates, we take pains to share
+                            our science freely amongst the scientific community and with the world.
+                        </li>
+                        <li>
+                            <span class="value-highlight">We are caring.</span> Doing good science requires delving deep
+                            into the unknown: an
+                            experience both exciting, and terrifying. On our journey, we celebrate each other's
+                            achievements and support each other through setbacks.
+                        </li>
+                        <li>
+                            <span class="value-highlight">We are inclusive.</span> We actively strive to make science a
+                            place where everyone
+                            thrives, no matter their background and identity. We resist oppression of any kind,
+                            including but not limited to sexism, classism, racism, homophobia, transphobia, ableism and
+                            xenophobia. Everyone is welcome and celebrated here.
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- End About Us Section -->
+
+
+
+    <!-- labnews Section -->
+    <section id="labnews">
+        <div class="labnews container">
+            <div class="labnews-main">
+                <h1 class="section-title">
+                    <span>L</span>ab <span>N</span>ews
+                </h1>
+                <div class="labnews-item">
+                    <!-- <div class="icon">
+                        <img src="https://img.icons8.com/ios-glyphs/60/null/protein.png" />
+                    </div> -->
+                    <h2 class="labnews-item-header">
+                        Feb 18, 2024
+                    </h2>
+                    <p>
+                        We have an job opportunity for a postdoctoral researcher.
+                        A detailed job description can be found <a href="docs/postdoctoral_job_posting.pdf">here.</a>
+                    </p>
+                </div>
+                <div class="labnews-item">
+                    <!-- <div class="icon">
+                        <img src="https://img.icons8.com/ios-glyphs/60/null/protein.png" />
+                    </div> -->
+                    <h2 class="labnews-item-header">
+                        Feb. 03, 2023
+                    </h2>
+                    <p>
+                        Joshua and Diego have joined the lab as our first graduate students!
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- End labnews Section -->
+
+
+    <!-- Bios Section -->
+
+    <section id="biosection">
+        <div class="biosection container">
+            <h1 class="section-title">
+                <span>P</span>eople
+            </h1>
+            <div class="bios">
+                <div class="singlebio">
+                    <div class="headshotdiv">
+                        <img src="img/erik_thiede.jpg" alt="Erik Thiede" class="headshots">
+                    </div>
+                    <h3>Erik Henning Thiede</h3>
+                    <!-- <h4>Principal Investigator</h4> -->
+                    <p> Erik received his PhD from the University of Chicago working with Profs. Aaron Dinner and
+                        Jonathan Weare. He then did a postdoc at the Flatiron Institute CCM,
+                        working with Prof. Risi Kondor, Dr. Pilar Cossio, and Dr. Sonya Hanson.
+                    </p>
+                    <p style="margin-top: 6px; text-align: center;">
+                        <a href="https://ehthiede.github.io">Personal Webpage</a>.
+                    </p>
+                </div>
+                <div class="singlebio">
+                    <div class="headshotdiv">
+                        <img src="img/ettore_lo_cascio.jpg" alt="Ettore lo Cascio" class="headshots">
+                    </div>
+                    <h3>Ettore lo Cascio</h3>
+                    <p>
+                        Ettore is a computational biochemist. He earned
+                        his M.S. in Chemistry
+                        and Pharmaceutical Technologies from the University of Ferrara and then pursued a Ph.D. in
+                        Experimental and Translational Medicine at the Catholic University of the Sacred Heart in Rome.
+                        His expertise lies in using molecular modeling techniques to investigate biomolecular dynamics
+                        and small molecule interactions.
+                        <!-- He will be joining the lab in November, 2023 as a postdoctoral researcher. -->
+                    </p>
+                </div>
+                <div class="singlebio">
+                    <div class="headshotdiv">
+                        <img src="img/jake_moomaw.jpg" alt="Jake Moomaw" class="headshots">
+                    </div>
+                    <h3>Jake Moomaw</h3>
+                    <p>
+                        Jake is a moonshot enthusiast who has worn many hats: algorithms researcher, amateur chemist,
+                        software engineer, roboticist, vulnerability researcher and electronics hobbyist.
+                        He is currently in the lab as a joint undergraduate researcher and part-time software developer.
+                    </p>
+                </div>
+                <div class="singlebio">
+                    <div class="headshotdiv">
+                        <img src="img/jeffrey_Xiang.jpeg" alt="Jeffrey Xiang" class="headshots">
+                    </div>
+                    <h3>Jeffrey Xiang</h3>
+                    <p>
+                        Jeffrey is a junior studying computer science with an external specialization in chemistry.
+                        He has previously worked in software engineering and is interested in solving computational and
+                        numerical problems in chemistry.
+                    </p>
+                    <p style="margin-top: 6px; text-align: center;">
+                        <a href="https://www.linkedin.com/in/jeffrey-xiang/">LinkedIn</a>.
+                    </p>
+                </div>
+                
+                <div class="singlebio">
+                    <div class="headshotdiv">
+                        <img src="img/josh_rhodes.jpeg" alt="Joshua Rhodes" class="headshots">
+                    </div>
+                    <h3>Joshua Rhodes</h3>
+                    <p>
+                        Joshua is a graduate student in the Cornell Chemistry Department.  His work focuses on developing new probabilistic machine learning algorithms for cryo-EM data.
+                    </p>
+                </div>
+                
+                <div class="singlebio">
+                    <div class="headshotdiv">
+                        <img src="img/diego_w_eagle.jpg" alt="Diego Sanchez Espinoza" class="headshots">
+                    </div>
+                    <h3>Diego Sanchez Espinoza</h3>
+                    <p>
+                        Diego is a graduate student in the Cornell Center for Applied Math.  His work focuses on developing new strategies for dealing with noise in Markov State Models.
+                    </p>
+                </div>
+
+            </div>
+        </div>
+
+    </section>
+    <!-- End Bios Section -->
+
+
+    <!-- Contact Section -->
+    <section id="contact">
+        <div class="contact container">
+            <div class="contact-main">
+                <h1 class="section-title">
+                    <span>C</span>ontact
+                </h1>
+                <div class="contact-info">
+                    <p>
+                        Correspondence can be addressed to
+                        <a href="mailto:eht45@cornell.edu">eht45[at]cornell.edu</a>.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- End Contact Section -->
+
+</body>

@@ -1,0 +1,19 @@
+{
+  "repo_name": "TBO22/AU_Merit_List_24.github.io",
+  "license": "Apache-2.0",
+  "commit_id": "16f73f443490bd286c265fb4c8ebe03101c81edc",
+  "parent_sha": "6a4657e60bd016c6ab4aa00aa2b64558edca28fd",
+  "commit_message": "Final Update To UI",
+  "commit_url": "https://github.com/TBO22/AU_Merit_List_24.github.io/commit/16f73f443490bd286c265fb4c8ebe03101c81edc",
+  "commit_date": "2024-08-03T19:23:14Z",
+  "github_compare_url": "https://api.github.com/repos/TBO22/AU_Merit_List_24.github.io/compare/6a4657e60bd016c6ab4aa00aa2b64558edca28fd...16f73f443490bd286c265fb4c8ebe03101c81edc",
+  "changed_files": [
+    {
+      "filename": "index.html",
+      "status": "modified",
+      "additions": 21,
+      "deletions": 13,
+      "patch": "@@ -67,19 +67,27 @@\n       margin-bottom: 10px; /* Add margin-bottom for spacing */\n     }\n \n-    .header button {\n-      padding: 10px 30px;\n-      font-size: 1em;\n-      color: #fff;\n-      background-color: red;\n-      border: 3px solid transparent;\n-      border-radius: 8px;\n-      cursor: pointer;\n-      position: relative;\n-      overflow: hidden;\n-      outline: none;\n-      animation: animate-border 2s linear infinite; /* Apply the border animation */\n-    }\n+   .header button {\n+  font-size: 1em;\n+  color: #fff;\n+  background-color: red;\n+  border: 3px solid transparent;\n+  border-radius: 8px;\n+  cursor: pointer;\n+  position: relative;\n+  overflow: hidden;\n+  outline: none;\n+  animation: animate-border 2s linear infinite; /* Apply the border animation */\n+  width: 130px; \n+  height: 40px;\n+  padding: 0; /* Remove default padding */\n+  box-sizing: border-box; /* Include border and padding in element's total width and height */\n+  display: flex; /* Use flexbox for centering */\n+  align-items: center; /* Center items vertically */\n+  justify-content: center; /* Center items horizontally */\n+  text-align: center; /* Center text */\n+}\n+\n \n     .header button:hover {\n       background-color: #0056b3;"
+    }
+  ]
+}

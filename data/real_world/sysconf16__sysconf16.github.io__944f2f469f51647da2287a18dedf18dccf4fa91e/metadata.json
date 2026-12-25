@@ -1,0 +1,26 @@
+{
+  "repo_name": "sysconf16/sysconf16.github.io",
+  "license": "MIT",
+  "commit_id": "944f2f469f51647da2287a18dedf18dccf4fa91e",
+  "parent_sha": "2e361c269b2929e303097b6526307a5b78c49eff",
+  "commit_message": "Updated background colour and link",
+  "commit_url": "https://github.com/sysconf16/sysconf16.github.io/commit/944f2f469f51647da2287a18dedf18dccf4fa91e",
+  "commit_date": "2023-05-21T00:57:51Z",
+  "github_compare_url": "https://api.github.com/repos/sysconf16/sysconf16.github.io/compare/2e361c269b2929e303097b6526307a5b78c49eff...944f2f469f51647da2287a18dedf18dccf4fa91e",
+  "changed_files": [
+    {
+      "filename": "assets/css/style.css",
+      "status": "modified",
+      "additions": 8,
+      "deletions": 8,
+      "patch": "@@ -8,7 +8,7 @@ body {\n \tmax-width: 38em;\r\n \tmargin: auto;\r\n \tcolor: #000000;\r\n-\tbackground-color: #fffaf5;\r\n+\tbackground-color: #FFFFFF;\r\n \tpadding: 13px;\r\n }\r\n @media (max-width: 684px) {\r\n@@ -110,7 +110,7 @@ blockquote {\n \tborder-left: 5px solid #DAA520;\r\n \tmargin-bottom: 2.5rem;\r\n \tborder-radius: 12px;\r\n-\tbackground-color: #fffaf5;\r\n+\tbackground-color: #FFFFFF;\r\n }\r\n blockquote p {\r\n \tmargin-bottom: 0;\r\n@@ -123,7 +123,7 @@ img, video {\n \tmargin-bottom: 0.5rem;\r\n }\r\n pre {\r\n-\tbackground-color: #fffaf5;\r\n+\tbackground-color: #FFFFFF;\r\n \tdisplay: block;\r\n \tpadding: 1em;\r\n \toverflow-x: auto;\r\n@@ -137,7 +137,7 @@ code {\n \tcolor: #006400;\r\n \tfont-weight: bold;\r\n \tborder-radius: 12px;\r\n-\tbackground-color: #fffaf5;\r\n+\tbackground-color: #FFFFFF;\r\n \twhite-space: pre-wrap;\r\n }\r\n pre>code {\r\n@@ -153,10 +153,10 @@ table {\n }\r\n td, th {\r\n \tpadding: 0.5em;\r\n-\tborder-bottom: 1px solid #fffaf5;\r\n+\tborder-bottom: 1px solid #FFFFFF;\r\n }\r\n input, textarea {\r\n-\tborder: 1px solid #fffaf5;\r\n+\tborder: 1px solid #FFFFFF;\r\n }\r\n input:focus, textarea:focus {\r\n \tborder: 0px solid;\r\n@@ -172,7 +172,7 @@ textarea {\n \tfont-weight: bold;\r\n \twhite-space: nowrap;\r\n \tbackground-color: #006400;\r\n-\tcolor: #fffaf5;\r\n+\tcolor: #FFFFFF;\r\n \tborder-radius: 12px;\r\n \tborder: 0px solid;\r\n \tcursor: pointer;\r\n@@ -185,7 +185,7 @@ textarea {\n .button:focus:enabled, .button:hover:enabled, button:focus:enabled, button:hover:enabled, input[type=\"submit\"]:focus:enabled, input[type=\"submit\"]:hover:enabled, input[type=\"reset\"]:focus:enabled, input[type=\"reset\"]:hover:enabled, input[type=\"button\"]:focus:enabled, input[type=\"button\"]:hover:enabled {\r\n \tbackground-color: #DAA520;\r\n \tborder-color: #DAA520;\r\n-\tcolor: #ffffff;\r\n+\tcolor: #FFFFFF;\r\n \toutline: 0;\r\n }\r\n textarea, select, input {\r"
+    },
+    {
+      "filename": "media-resources/gaming/retro.html",
+      "status": "modified",
+      "additions": 0,
+      "deletions": 6,
+      "patch": "@@ -36,12 +36,6 @@ <h5>Piracy</h5>\n          <li><a href=\"./lists/mario-kart-wii-no-thp.html\">Mario Kart Wii</a> | No THP</li>\n          <li><a href=\"./lists/super-smash-bros-brawl-no-thp-se.html\">Super Smash Bros. Brawl</a> | No THP & SE</li>\n       </ul>\n-      <h4>PC</h4>\n-      <h5>Piracy</h5>\n-      <ul>\n-         <li><a href=\"https://sm64pc.info/sm64pcbuilder2/\">sm64pcBuilder2</a> | SM64 PC Port Builder</li>\n-         <li><a href=\"https://github.com/blawar/ooot\">Open Ocarina of Time</a> | OOT PC Port Builder</li>\n-      </ul>\n       <h4>Online Front-Ends</h4>\n       <h5>FOSS</h5>\n       <ul>"
+    }
+  ]
+}

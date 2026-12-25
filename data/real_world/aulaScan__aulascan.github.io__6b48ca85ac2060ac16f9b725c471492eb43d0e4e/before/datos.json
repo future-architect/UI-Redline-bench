@@ -1,0 +1,118 @@
+{
+    "profesores": [
+        {
+            "value": "asuncion_orozco_colin",
+            "text": "Asunción Orozco Colin"
+        },
+        {
+            "value": "eduardo_nava_caballero",
+            "text": "Eduardo Nava Caballero"
+        },
+        {
+            "value": "elizabeth_castaneda_mendoza",
+            "text": "Elizabeth castañeda Mendoza"
+        },
+        {
+            "value": "felipe_donaldo_reyes_hernandez",
+            "text": "Felipe Donaldo Reyes Hernandez"
+        },
+        {
+            "value": "igor_fabian_beltran_espinosa",
+            "text": "Igor Fabián Beltran Espinosa"
+        },
+        {
+            "value": "israel_baruc_lopez_fernandez",
+            "text": "Israel Baruc Lopez Fernandez"
+        },
+        {
+            "value": "jose_salomon_vazquez_perez",
+            "text": "José salomon Vazquez Perez"
+        },
+        {
+            "value": "manuel_gonzalez_reyes",
+            "text": "Manuel Gonzalez Reyes"
+        },
+        {
+            "value": "marco_antonio_perez_fajardo",
+            "text": "Marco Antonio Perez Fajardo"
+        },
+        {
+            "value": "maria_lina_olvera_jimenez",
+            "text": "María Lina Olvera Jimenéz"
+        },
+        {
+            "value": "miguel_atl_silva_magana",
+            "text": "Miguel Atl Silva Magaña"
+        },
+        {
+            "value": "miguel_angel_flores_reyes",
+            "text": "Miguel Angel Flores Reyes"
+        },
+        {
+            "value": "pedro_ernesto_miron_valencia",
+            "text": "Pedro Ernesto Mirón Valencia"
+        },
+        {
+            "value": "sigfrido_zambrano_gonzalez",
+            "text": "Sigfrido Zambrano Gonzalez"
+        }
+    ],
+    "materias": [
+        {
+            "value": "biologia_contemporanea",
+            "text": "Biología Contemporánea"
+        },
+        {
+            "value": "biologia_ii",
+            "text": "Biología II (UAC)"
+        },
+        {
+            "value": "ciencias_sociales_ii",
+            "text": "Ciencias Sociales II (UAC)"
+        },
+        {
+            "value": "cuidados_adulto_mayor",
+            "text": "Cuidados Adulto Mayor"
+        },
+        {
+            "value": "cultura_digital_ii",
+            "text": "Cultura Digital II (UAC)"
+        },
+        {
+            "value": "ingles_ii_uac",
+            "text": "Inglés II (UAC)"
+        },
+        {
+            "value": "ingles_iv",
+            "text": "Inglés IV"
+        },
+        {
+            "value": "conservacion_energia",
+            "text": "La conservación de la energía y su (UAC)"
+        },
+        {
+            "value": "pensamiento_matematico_ii",
+            "text": "Pensamiento Matemático II (UAC)"
+        },
+        {
+            "value": "probabilidad_y_estadistica",
+            "text": "Probabilidad y Estadistica"
+        },
+        {
+            "value": "produce_imagenes_de_estudios_contrastados",
+            "text": "Produce imágenes de estudios contrastados"
+        },
+        {
+            "value": "reacciones_quimicas_conservacion_de_la_materia",
+            "text": "Reacciones químicas, conservación de la materia..."
+        },
+        {
+            "value": "temas_de_filosofia",
+            "text": "Temas de Filosofía"
+        },
+        {
+            "value": "temas_selectos_matematicas",
+            "text": "Temas Selectos de Matematicas"
+        }
+    ]
+}

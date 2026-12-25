@@ -1,0 +1,19 @@
+{
+  "repo_name": "YukiDeer/yukideer.github.io",
+  "license": "MIT",
+  "commit_id": "c6171e02b0039c0eab6a32bcc9c2b14613079b98",
+  "parent_sha": "f0d7f0219da389db5b7518de071fe28052e4f62e",
+  "commit_message": "Gotta remove that pentium banner\n\nI really need to search for something better to put there ngl",
+  "commit_url": "https://github.com/YukiDeer/yukideer.github.io/commit/c6171e02b0039c0eab6a32bcc9c2b14613079b98",
+  "commit_date": "2025-10-15T20:04:07Z",
+  "github_compare_url": "https://api.github.com/repos/YukiDeer/yukideer.github.io/compare/f0d7f0219da389db5b7518de071fe28052e4f62e...c6171e02b0039c0eab6a32bcc9c2b14613079b98",
+  "changed_files": [
+    {
+      "filename": "index.html",
+      "status": "modified",
+      "additions": 0,
+      "deletions": 1,
+      "patch": "@@ -35,7 +35,6 @@\n         <a class=\"status-bar-field\" rel=\"me\" href=\"https://furry.engineer/@YukiDeer\" target=\"_blank\">My Mastodon</a>\n       </div>\n     </div>\n-    <img src=\"bg/intel.gif\"; style=\"margin: 50px;\">\n     <img src=\"bg/e-mail.gif\"; style=\"align-self:center; margin-inline: 20px; margin-bottom: 50px;\">\n     <img src=\"bg/deerani.gif\"; style=\"align-self:center; margin-inline: 20px; margin-bottom: 50px;\">\n   </body>"
+    }
+  ]
+}

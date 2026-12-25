@@ -1,0 +1,19 @@
+{
+  "repo_name": "gdgvaledoparaiba/gdgvaledoparaiba.github.io",
+  "license": "MIT",
+  "commit_id": "15bae66256e82314a2031387bdfc4b859b3f88da",
+  "parent_sha": "91af2be6bec14325ff39fe7b4e45343c85460c6e",
+  "commit_message": "Alterado a cor da fonte da seção 'seja um host'",
+  "commit_url": "https://github.com/gdgvaledoparaiba/gdgvaledoparaiba.github.io/commit/15bae66256e82314a2031387bdfc4b859b3f88da",
+  "commit_date": "2014-07-21T02:43:06Z",
+  "github_compare_url": "https://api.github.com/repos/gdgvaledoparaiba/gdgvaledoparaiba.github.io/compare/91af2be6bec14325ff39fe7b4e45343c85460c6e...15bae66256e82314a2031387bdfc4b859b3f88da",
+  "changed_files": [
+    {
+      "filename": "css/be_a_host.css",
+      "status": "modified",
+      "additions": 1,
+      "deletions": 1,
+      "patch": "@@ -1,7 +1,7 @@\n .be-a-host {\n   padding: 5% 0;\n   background: #FFEB36;\n-  color: #aaa;\n+  color: #4c4c4c;\n   display: table;\n   width: 100%;\n }"
+    }
+  ]
+}

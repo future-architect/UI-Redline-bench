@@ -1,0 +1,19 @@
+{
+  "repo_name": "leonaiuv/limu.github.io",
+  "license": "MIT",
+  "commit_id": "1b80f4f5bc71483716f736c2c536db26b2161c0d",
+  "parent_sha": "b81c9542b47a7c2e8e0037e777ab9701b65a259c",
+  "commit_message": "\"style(theme): 将背景色从纯白调整为浅灰色(#f7f7f7)\"",
+  "commit_url": "https://github.com/leonaiuv/limu.github.io/commit/1b80f4f5bc71483716f736c2c536db26b2161c0d",
+  "commit_date": "2025-04-07T23:39:11Z",
+  "github_compare_url": "https://api.github.com/repos/leonaiuv/limu.github.io/compare/b81c9542b47a7c2e8e0037e777ab9701b65a259c...1b80f4f5bc71483716f736c2c536db26b2161c0d",
+  "changed_files": [
+    {
+      "filename": "css/style.css",
+      "status": "modified",
+      "additions": 1,
+      "deletions": 1,
+      "patch": "@@ -6,7 +6,7 @@\n }\n \n :root {\n-    --bg-color: #ffffff;\n+    --bg-color: #f7f7f7;\n     --text-color: #37352f;\n     --light-text: #6b6b6b;\n     --lightest-text: #a3a29e;"
+    }
+  ]
+}

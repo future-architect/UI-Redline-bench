@@ -1,0 +1,19 @@
+{
+  "repo_name": "paularml/paularml.github.io",
+  "license": "MIT",
+  "commit_id": "c6290b2a318a95be5bac495d92c501803ef23353",
+  "parent_sha": "06ca88afc81205457a546ffd3d250154c748d7f7",
+  "commit_message": "fix: homepage background size",
+  "commit_url": "https://github.com/paularml/paularml.github.io/commit/c6290b2a318a95be5bac495d92c501803ef23353",
+  "commit_date": "2023-12-16T18:53:26Z",
+  "github_compare_url": "https://api.github.com/repos/paularml/paularml.github.io/compare/06ca88afc81205457a546ffd3d250154c748d7f7...c6290b2a318a95be5bac495d92c501803ef23353",
+  "changed_files": [
+    {
+      "filename": "index.html",
+      "status": "modified",
+      "additions": 1,
+      "deletions": 1,
+      "patch": "@@ -12,7 +12,7 @@\n   <link rel=\"stylesheet\" href=\"./src/css/index.css\">\n </head>\n \n-<body class=\"d-flex flex-column h-100\">\n+<body>\n   <nav class=\"navbar navbar-expand-lg\" aria-label=\"Tenth navbar example\">\n     <div class=\"container-fluid\">\n       <button class=\"navbar-toggler\" type=\"button\" data-bs-toggle=\"collapse\" data-bs-target=\"#navbarsExample08\""
+    }
+  ]
+}

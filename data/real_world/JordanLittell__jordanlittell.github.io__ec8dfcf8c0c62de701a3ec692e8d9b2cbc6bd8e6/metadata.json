@@ -1,0 +1,19 @@
+{
+  "repo_name": "JordanLittell/jordanlittell.github.io",
+  "license": "MIT",
+  "commit_id": "ec8dfcf8c0c62de701a3ec692e8d9b2cbc6bd8e6",
+  "parent_sha": "800f95d836f869a17eefcb6b81c9f9bcad6050ef",
+  "commit_message": "changed layout and text",
+  "commit_url": "https://github.com/JordanLittell/jordanlittell.github.io/commit/ec8dfcf8c0c62de701a3ec692e8d9b2cbc6bd8e6",
+  "commit_date": "2014-10-09T22:04:20Z",
+  "github_compare_url": "https://api.github.com/repos/JordanLittell/jordanlittell.github.io/compare/800f95d836f869a17eefcb6b81c9f9bcad6050ef...ec8dfcf8c0c62de701a3ec692e8d9b2cbc6bd8e6",
+  "changed_files": [
+    {
+      "filename": "index.html",
+      "status": "modified",
+      "additions": 4,
+      "deletions": 4,
+      "patch": "@@ -87,11 +87,11 @@ <h3> Professional Web Developer with a background in Pure Mathematics </h3>\n     <div class=\"container\">\n         <div class='row'> \n \n-            <aside class=\"col-md-3 text-center\">\n+            <aside class=\"col-md-12 text-center\">\n                 <img src=\"css/picture.jpg\" class=\"profile\">\n                 \n             </aside>\n-            <section class=\"col-md-offset-1 col-md-8\" id=\"resume\">\n+            <section class=\"col-md-12 text-center\" id=\"resume\">\n                 <h1>Background Info</h1>\n                 <hr>\n \n@@ -131,7 +131,7 @@ <h3>Skills</h3>\n \n                 <section>\n                     <h3>Previous Occupation</h3>\n-                    <strong>Web Developer at Milestone Graphics:</strong> \n+                    <strong>Web Developer at Milestone Graphics:</strong> <br><br>\n                     <p>As a web developer at milestone graphics, I made websites for rental properties using PHP, MySQL, AJAX, jQuery, and CSS. I also analyzed the traffic using Google Analytics. By deploying websites for Milestone, I increased their revenue and improved their web presence.</p>\n                 </section>\n \n@@ -140,8 +140,8 @@ <h3>Projects</h3>\n                     <p>All of the projects I have been pursuing lately are written in Javascript and Ruby using Ruby On Rails and Backbone. I am growing increasingly familiar with Angular.js as I am building an application written purely in Angular.js and Ruby. See <a href=\"#portfolio\">my portfolio below</a> for more information</p>\n                 </section>\n             </section>\n+     \n         </div>\n-    \n         <section>    \n             <hr>\n             <div class=\"row text-center\" id=\"portfolio\">"
+    }
+  ]
+}

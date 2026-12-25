@@ -1,0 +1,19 @@
+{
+  "repo_name": "peytonks/peytonks.github.io",
+  "license": "Apache-2.0",
+  "commit_id": "463512369fac3aa1b09dc9d97fc1e1353a7d3c3b",
+  "parent_sha": "2d09f38ca773a92d7a5616ac08553862b3537433",
+  "commit_message": "Improve link appearance",
+  "commit_url": "https://github.com/peytonks/peytonks.github.io/commit/463512369fac3aa1b09dc9d97fc1e1353a7d3c3b",
+  "commit_date": "2019-08-09T18:35:18Z",
+  "github_compare_url": "https://api.github.com/repos/peytonks/peytonks.github.io/compare/2d09f38ca773a92d7a5616ac08553862b3537433...463512369fac3aa1b09dc9d97fc1e1353a7d3c3b",
+  "changed_files": [
+    {
+      "filename": "index.html",
+      "status": "modified",
+      "additions": 1,
+      "deletions": 1,
+      "patch": "@@ -47,7 +47,7 @@ <h1 class=\"brand-heading\">Katie &amp; Peter</h1>\n \t\t\t\t\t\t\t<p class=\"slide-text\">\n \t\t\t\t\t\t\t\tJune 8<sup>th</sup>, 2019<br>\n \t\t\t\t\t\t\t\tSunman, Indiana<br>\n-\t\t\t\t\t\t\t\t<a href=\"https://www.zola.com/registry/katieandpeterjune8/edit\" target=\"_blank\">Registry</a>\n+\t\t\t\t\t\t\t\t<a class=\"bg-info\" href=\"https://www.zola.com/registry/katieandpeterjune8/edit\" target=\"_blank\"><small>Registry</small></a>\n \t\t\t\t\t\t\t</p>\n \t\t\t\t\t\t</div>\n \t\t\t\t\t</div>"
+    }
+  ]
+}

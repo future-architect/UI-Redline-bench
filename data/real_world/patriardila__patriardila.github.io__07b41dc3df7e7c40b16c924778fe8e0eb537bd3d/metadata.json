@@ -1,0 +1,26 @@
+{
+  "repo_name": "patriardila/patriardila.github.io",
+  "license": "MIT",
+  "commit_id": "07b41dc3df7e7c40b16c924778fe8e0eb537bd3d",
+  "parent_sha": "159c3284c887f7bb1adab5ef09c968cf9d1e0e00",
+  "commit_message": "Arreglo del menu responsive",
+  "commit_url": "https://github.com/patriardila/patriardila.github.io/commit/07b41dc3df7e7c40b16c924778fe8e0eb537bd3d",
+  "commit_date": "2022-11-08T00:36:40Z",
+  "github_compare_url": "https://api.github.com/repos/patriardila/patriardila.github.io/compare/159c3284c887f7bb1adab5ef09c968cf9d1e0e00...07b41dc3df7e7c40b16c924778fe8e0eb537bd3d",
+  "changed_files": [
+    {
+      "filename": "mediaQueries.css",
+      "status": "modified",
+      "additions": 6,
+      "deletions": 4,
+      "patch": "@@ -26,17 +26,19 @@\n        \n        .main-links{\n         position: fixed;\n-        width: 100%;\n-        height: 100%;\n+        width: 100vw;\n+        height: 100vh;\n         height: calc(100%-65px);\n         background-color:#FFC86B; ;\n         top: -100%;\n         transition: all .4s;\n         display: flex;\n         align-items: center;\n-        justify-content: space-evenly;\n+        justify-content: center;\n         flex-direction: column;\n+       \n         z-index: 1;\n+        \n \n        }\n        .main-links a{\n@@ -51,7 +53,7 @@\n        .header{\n         display:flex;\n         width: 100%;\n-    \n+        height: auto;\n         flex-direction: column;\n         text-align: center;\n         justify-content: center;"
+    },
+    {
+      "filename": "styless.css",
+      "status": "modified",
+      "additions": 1,
+      "deletions": 1,
+      "patch": "@@ -76,7 +76,7 @@ input{\n \n }\n .header-btn{\n-    width: 25%;\n+    width: auto;\n     height: auto;\n     padding: 5px;\n     border-radius: 10px;"
+    }
+  ]
+}

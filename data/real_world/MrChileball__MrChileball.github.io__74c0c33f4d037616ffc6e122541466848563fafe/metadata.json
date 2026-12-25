@@ -1,0 +1,33 @@
+{
+  "repo_name": "MrChileball/MrChileball.github.io",
+  "license": "MIT",
+  "commit_id": "74c0c33f4d037616ffc6e122541466848563fafe",
+  "parent_sha": "4b1d2bee33224e0190001e0d282f63b6f818a3bd",
+  "commit_message": "finalizado el theme",
+  "commit_url": "https://github.com/MrChileball/MrChileball.github.io/commit/74c0c33f4d037616ffc6e122541466848563fafe",
+  "commit_date": "2022-11-28T23:05:11Z",
+  "github_compare_url": "https://api.github.com/repos/MrChileball/MrChileball.github.io/compare/4b1d2bee33224e0190001e0d282f63b6f818a3bd...74c0c33f4d037616ffc6e122541466848563fafe",
+  "changed_files": [
+    {
+      "filename": "about.html",
+      "status": "modified",
+      "additions": 0,
+      "deletions": 4,
+      "patch": "@@ -141,10 +141,6 @@ <h4>\n                 <img src=\"images/nav-bullet.png\" alt=\"\">\r\n                 Services\r\n               </a>\r\n-              <a class=\"\" href=\"contact.html\">\r\n-                <img src=\"images/nav-bullet.png\" alt=\"\">\r\n-                Contact Us\r\n-              </a>\r\n             </div>\r\n           </div>\r\n         </div>\r"
+    },
+    {
+      "filename": "index.html",
+      "status": "modified",
+      "additions": 0,
+      "deletions": 4,
+      "patch": "@@ -525,10 +525,6 @@ <h4>\n                 <img src=\"images/nav-bullet.png\" alt=\"\">\r\n                 Services\r\n               </a>\r\n-              <a class=\"\" href=\"contact.html\">\r\n-                <img src=\"images/nav-bullet.png\" alt=\"\">\r\n-                Contact Us\r\n-              </a>\r\n             </div>\r\n           </div>\r\n         </div>\r"
+    },
+    {
+      "filename": "service.html",
+      "status": "modified",
+      "additions": 0,
+      "deletions": 4,
+      "patch": "@@ -189,10 +189,6 @@ <h4>\n                 <img src=\"images/nav-bullet.png\" alt=\"\">\r\n                 Services\r\n               </a>\r\n-              <a class=\"\" href=\"contact.html\">\r\n-                <img src=\"images/nav-bullet.png\" alt=\"\">\r\n-                Contact Us\r\n-              </a>\r\n             </div>\r\n           </div>\r\n         </div>\r"
+    }
+  ]
+}

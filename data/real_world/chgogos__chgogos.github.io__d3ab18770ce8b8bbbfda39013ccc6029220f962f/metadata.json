@@ -1,0 +1,19 @@
+{
+  "repo_name": "chgogos/chgogos.github.io",
+  "license": "MIT",
+  "commit_id": "d3ab18770ce8b8bbbfda39013ccc6029220f962f",
+  "parent_sha": "8746c6a99bc959d4852402ace57bd901cb14da81",
+  "commit_message": "layout",
+  "commit_url": "https://github.com/chgogos/chgogos.github.io/commit/d3ab18770ce8b8bbbfda39013ccc6029220f962f",
+  "commit_date": "2020-05-12T08:26:32Z",
+  "github_compare_url": "https://api.github.com/repos/chgogos/chgogos.github.io/compare/8746c6a99bc959d4852402ace57bd901cb14da81...d3ab18770ce8b8bbbfda39013ccc6029220f962f",
+  "changed_files": [
+    {
+      "filename": "index.html",
+      "status": "modified",
+      "additions": 2,
+      "deletions": 0,
+      "patch": "@@ -44,6 +44,8 @@\n \t\t<div class=\"icons-social\">\n \t\t\t<a target=\"_blank\" href=\"https://chgogos.github.io/oop\"><i class=\"fas fa-chalkboard-teacher\">oop</i></a>\n \t\t\t<a target=\"_blank\" href=\"https://chgogos.github.io/ceteiep_pdc\"><i class=\"fas fa-chalkboard-teacher\">pdc</i></a>\n+\t\t</div>\n+\t\t<div class=\"icons-social\">\n \t\t\t<a target=\"_blank\" href=\"https://chgogos.github.io/big_data\"><i class=\"fas fa-chalkboard-teacher\">big data</i></a>\n \t\t</div>\n \t</main>"
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "repo_name": "SZENL/szenl.github.io",
+  "license": "Apache-2.0",
+  "commit_id": "132c3abcb73ca9ec8842c62326228851230aa8bb",
+  "parent_sha": "fe76cb5c33b26a8a4552f28d9f3ab8a7147c85c2",
+  "commit_message": "change 'szenl' color",
+  "commit_url": "https://github.com/SZENL/szenl.github.io/commit/132c3abcb73ca9ec8842c62326228851230aa8bb",
+  "commit_date": "2016-12-30T17:09:31Z",
+  "github_compare_url": "https://api.github.com/repos/SZENL/szenl.github.io/compare/fe76cb5c33b26a8a4552f28d9f3ab8a7147c85c2...132c3abcb73ca9ec8842c62326228851230aa8bb",
+  "changed_files": [
+    {
+      "filename": "css/grayscale.css",
+      "status": "modified",
+      "additions": 1,
+      "deletions": 0,
+      "patch": "@@ -161,6 +161,7 @@ a:focus {\n }\n \n .intro .intro-body .brand-heading {\n+    color:#1d9b6c;\n     font-size: 40px;\n }\n "
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "repo_name": "Sunshine-Client/sunshine-client.github.io",
+  "license": "MIT",
+  "commit_id": "0ce0389f051654edf9bf70e0799c931d69640e71",
+  "parent_sha": "3da1daa8d174f4ce98a12a006cf997a68abb6ef6",
+  "commit_message": "Add arrows to navigation links in index.html",
+  "commit_url": "https://github.com/Sunshine-Client/sunshine-client.github.io/commit/0ce0389f051654edf9bf70e0799c931d69640e71",
+  "commit_date": "2026-05-01T12:06:11Z",
+  "github_compare_url": "https://api.github.com/repos/Sunshine-Client/sunshine-client.github.io/compare/3da1daa8d174f4ce98a12a006cf997a68abb6ef6...0ce0389f051654edf9bf70e0799c931d69640e71",
+  "changed_files": [
+    {
+      "filename": "index.html",
+      "status": "modified",
+      "additions": 2,
+      "deletions": 2,
+      "patch": "@@ -252,8 +252,8 @@\n     </div>\n \n     <div class=\"nav-right\">\n-        <a href=\"Extension.html\">Extensions</a>\n-        <a href=\"download.html\">Download</a>\n+        <a href=\"Extension.html\">Extensions <span>›</span></a>\n+        <a href=\"download.html\">Download <span>›</span></a>\n         <a class=\"menu-item\" href=\"info.html\">Info <span>›</span></a>\n         <a class=\"menu-item\" href=\"https://discord.gg/ENwdAHjjtf\">Discord <span>›</span></a>\n     </div>"
+    }
+  ]
+}

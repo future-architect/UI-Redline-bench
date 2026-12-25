@@ -1,0 +1,350 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Air University Merit Tracker">
+  <meta name="author" content="Your Name">
+  <title>Air University Merit Tracker</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+  <style>
+    /* Resetting some basic styles */
+    html, body {
+      height: 100%;
+      margin: 0;
+    }
+    body {
+      display: flex;
+      flex-direction: column;
+      font-family: Arial, sans-serif;
+      background-color: black;
+      color: #333;
+      padding: 0 15px;
+      transition: opacity 0.3s ease; /* Shorter transition for smoother effect */
+    }
+
+    .header {
+      background-color: black;
+      color: #fff;
+      padding: 20px;
+      text-align: center;
+    }
+
+    .header h1 {
+      font-size: 2.5em;
+      margin-bottom: 10px;
+      color: cyan; /* Set color to cyan */
+      text-shadow: 
+        5px 3px 0 rgba(10, 10, 0, 0.7), /* Offset shadow for 3D effect */
+        6px 6px 0 rgba(10, 0, 0, 0.6), 
+        9px 9px 0 rgba(0, 0, 20, 0.5); 
+    }
+
+    .header .disclaimer {
+      font-size: 1em;
+      margin-bottom: 20px;
+    }
+
+    .header .disclaimer a {
+      color: #ffcc00;
+      text-decoration: none;
+    }
+
+    .header form {
+      margin-bottom: 20px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+    }
+
+    .header input[type="text"] {
+      padding: 10px;
+      font-size: 1em;
+      width: 100%;
+      max-width: 500px;
+      border: 2px solid #ccc;
+      border-radius: 17px;
+      margin-bottom: 10px; /* Add margin-bottom for spacing */
+    }
+
+   .header button {
+  font-size: 1em;
+  color: #fff;
+  background-color: red;
+  border: 3px solid transparent;
+  border-radius: 8px;
+  cursor: pointer;
+  position: relative;
+  overflow: hidden;
+  outline: none;
+  animation: animate-border 2s linear infinite; /* Apply the border animation */
+  width: 130px; 
+  height: 40px;
+  padding: 0; /* Remove default padding */
+  box-sizing: border-box; /* Include border and padding in element's total width and height */
+  display: flex; /* Use flexbox for centering */
+  align-items: center; /* Center items vertically */
+  justify-content: center; /* Center items horizontally */
+  text-align: center; /* Center text */
+}
+
+
+    .header button:hover {
+      background-color: #0056b3;
+    }
+
+    @keyframes animate-border {
+      0% {
+        border-color: rgb(255, 0, 0); /* Red */
+      }
+      14.28% {
+        border-color: rgb(255, 127, 0); /* Orange */
+      }
+      28.56% {
+        border-color: rgb(255, 255, 0); /* Yellow */
+      }
+      42.84% {
+        border-color: rgb(0, 255, 0); /* Green */
+      }
+      57.12% {
+        border-color: rgb(0, 0, 255); /* Blue */
+      }
+      71.4% {
+        border-color: rgb(155, 64, 220); /* Indigo */
+      }
+      85.68% {
+        border-color: rgb(148, 0, 211); /* Violet */
+      }
+      100% {
+        border-color: rgb(255, 0, 0); /* Red */
+      }
+    }
+
+    .header .info {
+      font-size: 0.9em;
+      margin-top: 10px;
+    }
+
+    .results-table {
+      width: 100%;
+      border-collapse: collapse;
+      margin-top: 30px;
+      margin-bottom: 100px;
+    }
+
+    .results-table thead {
+      background: linear-gradient(45deg, #007bff, #00c6ff); /* Linear gradient background */
+      color: #fff;
+    }
+
+    .results-table th, .results-table td {
+      padding: 12px;
+      text-align: left;
+    }
+
+    .results-table tr:nth-child(even) {
+      background-color: #f2f2f2;
+    }
+
+    .results-table tr:hover {
+      background-color: #ddd;
+    }
+
+    /* Loader styles */
+    .loading-container {
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 100vw;
+      height: 100vh;
+      background: rgba(0, 0, 0, 0.8);
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      z-index: 9999;
+      display: none; /* Initially hidden */
+    }
+
+    .loader-spinner {
+      width: 80px;
+      height: 80px;
+      border: 8px solid rgba(255, 255, 255, 0.3);
+      border-top: 8px solid #00ff00;
+      border-radius: 50%;
+      animation: spin 0.6s linear infinite; /* Faster spin for better performance */
+    }
+
+    /* Fade out transition */
+    .fade-out {
+      opacity: 0;
+      pointer-events: none; /* Prevent interaction with hidden elements */
+    }
+
+    @keyframes spin {
+      0% {
+        transform: rotate(0deg);
+      }
+      100% {
+        transform: rotate(360deg);
+      }
+    }
+
+    /* Media Queries for Responsive Design */
+    @media (max-width: 600px) {
+      .header h1 {
+        font-size: 1.5em;
+      }
+      .header input[type="text"] {
+        width: calc(100% - 30px); /* Adjust width for padding and margins */
+      }
+      .header button {
+        font-size: 0.9em;
+        padding: 20px 16px;
+      }
+      .results-table th, .results-table td {
+        font-size: 0.8em;
+        padding: 8px;
+        margin-bottom: 100px;
+      }
+    }
+
+    .spacer {
+      height: 30px; /* Adjust this value as needed */
+    }
+
+    /* Footer styles */
+    footer {
+      background-color: #111;
+      color: #fff;
+      text-align: center;
+      padding: 15px 0;
+      position: relative;
+      width: 100%;
+      margin-top: auto; /* Pushes footer to the bottom */
+    }
+
+    footer p {
+      margin: 0;
+      font-size: 0.8em;
+    }
+
+    .footer-icons {
+  position: absolute;
+  right: 15px;
+  top: 15px;
+}
+
+.footer-icons a {
+  color: #fff;
+  font-size: 1.5em;
+  margin: 0 10px;
+  text-decoration: none;
+}
+
+.footer-icons a:hover {
+  color: #00c6ff;
+}
+  </style>
+</head>
+<body>
+  <header class="header">
+    <div class="container">
+      <h1>Air University Merit Overview</h1>
+      <p class="disclaimer">Disclaimer: This merit list is created by TBO BSDS Batch 23 as a Web Scraping Project and is not an official merit list of <a href="https://au.edu.pk">AU Pakistan</a>.</p>
+      <div class="spacer"></div>
+      <form id="search-form">
+        <input type="text" id="search-input" placeholder="Enter your admit card number or full name...">
+        <button type="submit">Search</button>
+      </form>
+      <p class="info">It might take a few seconds to load the database for your first search (depending on your internet connection).</p>
+      <table class="results-table" id="results-table">
+        <thead>
+          <tr>
+            <th>#</th>
+            <th>Admit Card Number</th>
+            <th>Merit Position</th>
+            <th>Aggregate Merit Score</th>
+            <th>Full Name</th>
+            <th>1st Preference</th>
+          </tr>
+        </thead>
+        <tbody>
+          <!-- Data rows will be inserted here -->
+        </tbody>
+      </table>
+    </div>
+  </header>
+  <!-- Loader -->
+  <div class="loading-container" id="loading-container">
+    <div class="loader-spinner"></div>
+  </div>
+  <!-- Footer -->
+  <footer>
+    <p>&copy; 2024 TBO BSDS 23 🎓. All rights reserved.</p>
+    <div class="footer-icons">
+      <a href="https://github.com/TBO22" target="_blank" title="GitHub Profile"><i class="fab fa-github"></i></a>
+      <a href="https://www.linkedin.com/in/talha-bin-omar-864940246/" target="_blank" title="LinkedIn Profile"><i class="fab fa-linkedin"></i></a>
+    </div>
+  </footer>
+  <!-- Scripts -->
+  <script src="https://cdn.jsdelivr.net/npm/papaparse@5.3.0/papaparse.min.js"></script>
+  <script>
+    document.getElementById('search-form').addEventListener('submit', function(event) {
+      event.preventDefault();
+      const loadingContainer = document.getElementById('loading-container');
+      const searchInput = document.getElementById('search-input').value.trim().toLowerCase();
+      console.log('Search input:', searchInput);
+      // Show loader and hide background
+      loadingContainer.style.display = 'flex';
+      document.body.classList.add('fade-out');
+      
+      // Load and parse CSV file
+      Papa.parse('data/meritlist.csv', {
+        download: true,
+        header: true,
+        complete: function(results) {
+          console.log('CSV parsed results:', results.data);
+          const data = results.data;
+          const filteredData = data.filter(row => 
+            (row['Admit Card Number'] && row['Admit Card Number'].toLowerCase() === searchInput) || 
+            (row['Full Name'] && row['Full Name'].toLowerCase() === searchInput)
+          );
+          
+          // Hide loader and show background immediately
+          loadingContainer.style.display = 'none';
+          document.body.classList.remove('fade-out');
+
+          // Update the results table
+          const tableBody = document.querySelector('#results-table tbody');
+          tableBody.innerHTML = ''; // Clear existing rows
+          
+          if (filteredData.length > 0) {
+            filteredData.forEach((row, index) => {
+              const rowElement = document.createElement('tr');
+              rowElement.innerHTML = `
+                <td>${index + 1}</td>
+                <td>${row['Admit Card Number'] || 'N/A'}</td>
+                <td>${row['Merit Position'] || 'N/A'}</td>
+                <td>${row['Aggregate Merit Score'] || 'N/A'}</td>
+                <td>${row['Full Name'] || 'N/A'}</td>
+                <td>${row['1st Preference'] || 'N/A'}</td>
+              `;
+              tableBody.appendChild(rowElement);
+            });
+          } else {
+            const rowElement = document.createElement('tr');
+            rowElement.innerHTML = '<td colspan="6">No results found</td>';
+            tableBody.appendChild(rowElement);
+          }
+        },
+        error: function(error) {
+          console.error('Error loading CSV file:', error);
+          // Hide loader and show background if there's an error
+          loadingContainer.style.display = 'none';
+          document.body.classList.remove('fade-out');
+        }
+      });
+    });
+  </script>
+</body>
+</html>

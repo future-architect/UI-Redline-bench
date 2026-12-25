@@ -1,0 +1,19 @@
+{
+  "repo_name": "PineappleFund/pineapplefund.github.io",
+  "license": "MIT",
+  "commit_id": "4fccfea2babfac0ec4fdbaa869471e892cab4331",
+  "parent_sha": "9cbd542149d242a9d14ab8f79e26a6cf40601122",
+  "commit_message": "remove banner",
+  "commit_url": "https://github.com/PineappleFund/pineapplefund.github.io/commit/4fccfea2babfac0ec4fdbaa869471e892cab4331",
+  "commit_date": "2018-02-09T14:23:40Z",
+  "github_compare_url": "https://api.github.com/repos/PineappleFund/pineapplefund.github.io/compare/9cbd542149d242a9d14ab8f79e26a6cf40601122...4fccfea2babfac0ec4fdbaa869471e892cab4331",
+  "changed_files": [
+    {
+      "filename": "index.html",
+      "status": "modified",
+      "additions": 0,
+      "deletions": 6,
+      "patch": "@@ -174,12 +174,6 @@ <h1>Donating $86 million of bitcoins to charity</h1>\n       </div>\n     </header>\n \n-    <section id=\"banner\">\n-      <div class=\"col-lg-8 mx-auto\">\n-        <a href=\"https://www.reddit.com/r/Bitcoin/comments/7pg1rh/4mil_will_fund_mdma_trials_for_ptsd_marked/\">We're matching every donation to MAPS</a> and <a href=\"https://erowid.org/donations/\">Erowid Center!</a>\n-      </div>\n-    </section>\n-\n     <section id=\"about\">\n       <div class=\"container\">\n         <div class=\"row\">"
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "repo_name": "embark-theme/embark-theme.github.io",
+  "license": "MIT",
+  "commit_id": "7b811cb1246c60d7503273279c3e6e4fa924fc1b",
+  "parent_sha": "df117453e066293969e07b1761eba1a84782853e",
+  "commit_message": "Reorganize ports for better color balance of icons",
+  "commit_url": "https://github.com/embark-theme/embark-theme.github.io/commit/7b811cb1246c60d7503273279c3e6e4fa924fc1b",
+  "commit_date": "2026-02-08T07:43:32Z",
+  "github_compare_url": "https://api.github.com/repos/embark-theme/embark-theme.github.io/compare/df117453e066293969e07b1761eba1a84782853e...7b811cb1246c60d7503273279c3e6e4fa924fc1b",
+  "changed_files": [
+    {
+      "filename": "index.html",
+      "status": "modified",
+      "additions": 6,
+      "deletions": 6,
+      "patch": "@@ -138,6 +138,12 @@ <h3>Ports</h3>\n           </span>\n           <a href=\"https://github.com/embark-theme/firefox\" class=\"has-text-white\">Firefox</a>\n         </div>\n+        <div class=\"col-3 port\">\n+          <span class=\"icon\">\n+            <i class=\"ri-dashboard-fill has-text-white\"></i>\n+          </span>\n+          <a class=\"has-text-white\" href=\"https://github.com/embark-theme/gh-dash\">gh dash</a>\n+        </div>\n         <div class=\"col-3 port\">\n           <span class=\"icon\">\n             <i class=\"ri-bar-chart-fill has-text-purple\"></i>\n@@ -192,12 +198,6 @@ <h3>Ports</h3>\n           </span>\n           <a class=\"has-text-white\" href=\"https://github.com/embark-theme/micro\">Micro</a>\n         </div>\n-        <div class=\"col-3 port\">\n-          <span class=\"icon\">\n-            <i class=\"ri-dashboard-fill has-text-white\"></i>\n-          </span>\n-          <a class=\"has-text-white\" href=\"https://github.com/embark-theme/gh-dash\">gh dash</a>\n-        </div>\n       </div>\n     </div>\n   </div>"
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "repo_name": "SatsBridge/satsbridge.github.io",
+  "license": "MIT",
+  "commit_id": "f77093c187519d819ffaef4be9c45322cabcaa50",
+  "parent_sha": "5892b66f13f3d1e737e8ea95342ea3da2a32c9c4",
+  "commit_message": "header type",
+  "commit_url": "https://github.com/SatsBridge/satsbridge.github.io/commit/f77093c187519d819ffaef4be9c45322cabcaa50",
+  "commit_date": "2023-06-28T09:32:49Z",
+  "github_compare_url": "https://api.github.com/repos/SatsBridge/satsbridge.github.io/compare/5892b66f13f3d1e737e8ea95342ea3da2a32c9c4...f77093c187519d819ffaef4be9c45322cabcaa50",
+  "changed_files": [
+    {
+      "filename": "index.html",
+      "status": "modified",
+      "additions": 2,
+      "deletions": 2,
+      "patch": "@@ -17,9 +17,9 @@\n        <h1>Satoshis For Smart-Contract Platforms and Layer 2 Protocols</h1>\n        <h2>TOKEN PROXY</h2>\n        <p>Solution for swapping tokenized bitcoins & Lightning Tokens on other chains</p>\n-       <h1>WRAPPED SATOSHIS</h1>\n+       <h2>WRAPPED SATOSHIS</h2>\n        <p>New protocol for tokenizing satoshis on other chains managed by federation of dedicated relay node</p>\n-       <h1>LN COMPUTATION LAYER</h1>\n+       <h2>LN COMPUTATION LAYER</h2>\n        <p>Third layer solution for distributed computations directly monetized by Lightning Network microtransactions</p>\n      </div>\n    </div>"
+    }
+  ]
+}

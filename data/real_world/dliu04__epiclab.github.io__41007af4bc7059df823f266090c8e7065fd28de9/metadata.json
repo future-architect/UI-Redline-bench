@@ -1,0 +1,19 @@
+{
+  "repo_name": "dliu04/epiclab.github.io",
+  "license": "MIT",
+  "commit_id": "41007af4bc7059df823f266090c8e7065fd28de9",
+  "parent_sha": "0d06c025c08fba6f4fb20444d0f27c23e75c2175",
+  "commit_message": "Section Color:",
+  "commit_url": "https://github.com/dliu04/epiclab.github.io/commit/41007af4bc7059df823f266090c8e7065fd28de9",
+  "commit_date": "2024-02-22T04:24:58Z",
+  "github_compare_url": "https://api.github.com/repos/dliu04/epiclab.github.io/compare/0d06c025c08fba6f4fb20444d0f27c23e75c2175...41007af4bc7059df823f266090c8e7065fd28de9",
+  "changed_files": [
+    {
+      "filename": "css/index.css",
+      "status": "modified",
+      "additions": 1,
+      "deletions": 1,
+      "patch": "@@ -115,7 +115,7 @@ h2 {\n /* Photo Carousel Styles */\n \n .featured-papers{\n-    background-color: #ffcfaf; \n+    background-color: var(--BabyBeige); \n }\n \n .photo-carousel {"
+    }
+  ]
+}

@@ -1,0 +1,7 @@
+# Copies of the image assets created by script/setup_images.py
+data/*/*/ref_*/images/
+
+__pycache__/
+
+# Instruction images exported from Hugging Face (see README)
+instruction_images/

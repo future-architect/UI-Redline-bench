@@ -1,0 +1,26 @@
+{
+  "repo_name": "Jacksadventure/Jacksadventure.github.io",
+  "license": "MIT",
+  "commit_id": "e7cdbaf66d3a1bc63c30cbe1d0a18d3eb3f289ca",
+  "parent_sha": "91290e245b4e46da953fa13fa514d65857a80137",
+  "commit_message": "Add email link to hero",
+  "commit_url": "https://github.com/Jacksadventure/Jacksadventure.github.io/commit/e7cdbaf66d3a1bc63c30cbe1d0a18d3eb3f289ca",
+  "commit_date": "2026-06-10T09:00:57Z",
+  "github_compare_url": "https://api.github.com/repos/Jacksadventure/Jacksadventure.github.io/compare/91290e245b4e46da953fa13fa514d65857a80137...e7cdbaf66d3a1bc63c30cbe1d0a18d3eb3f289ca",
+  "changed_files": [
+    {
+      "filename": "index.html",
+      "status": "modified",
+      "additions": 7,
+      "deletions": 1,
+      "patch": "@@ -45,7 +45,13 @@ <h1 class=\"name\">Zijian (Jack) Luo</h1>\n                     specifications.\n                 </p>\n                 <div class=\"hero-actions\">\n-                    <a href=\"mailto:zijianluo2000@gmail.com\" class=\"primary-link\">Contact</a>\n+                    <a href=\"mailto:zijianluo2000@gmail.com\" class=\"primary-link email-link\">\n+                        <svg class=\"email-icon\" viewBox=\"0 0 24 24\" aria-hidden=\"true\" focusable=\"false\">\n+                            <path d=\"M4 6.5h16v11H4z\"></path>\n+                            <path d=\"m5 7.5 7 5 7-5\"></path>\n+                        </svg>\n+                        <span>zijianluo2000@gmail.com</span>\n+                    </a>\n                     <a href=\"assets/pdf/cv.pdf\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"secondary-link\">Resume</a>\n                 </div>\n                 <div class=\"social-links\">"
+    },
+    {
+      "filename": "style.css",
+      "status": "modified",
+      "additions": 19,
+      "deletions": 0,
+      "patch": "@@ -189,6 +189,25 @@ a:hover {\n     font-weight: 700;\n }\n \n+.email-link {\n+    gap: 0.45rem;\n+}\n+\n+.email-link span {\n+    overflow-wrap: anywhere;\n+}\n+\n+.email-icon {\n+    width: 1rem;\n+    height: 1rem;\n+    flex: 0 0 auto;\n+    fill: none;\n+    stroke: currentColor;\n+    stroke-linecap: round;\n+    stroke-linejoin: round;\n+    stroke-width: 1.8;\n+}\n+\n .primary-link {\n     border: 1px solid var(--text-accent);\n     background: var(--text-accent);"
+    }
+  ]
+}

@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Matthew Emerson | Home</title>
+
+        <!-- Bootstrap CSS -->
+        <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/bootstrap/4.1.3/css/bootstrap.min.css" integrity="sha384-MCw98/SFnGE8fJT3GXwEOngsV7Zt27NXFoaoApmYm81iuXoPkFOJwJ8ERdknLPMO" crossorigin="anonymous">
+   
+        <link id="colour-scheme" rel="stylesheet" href="./CSS/colour-scheme-dark.css">
+        <link rel="stylesheet" href="./CSS/style.css">
+
+    </head>
+    <body>
+        <div class="container-fluid header block">
+            <div class="d-flex flex-column align-items-center py-3">
+                <div class="row">
+                    <h1 class="primary-text mb-0">Matthew Emerson</h1>    
+                </div>
+                <div class="row">
+                    <p class="secondary-text mb-2 fill">First Year BSc (Hons) Computer Scientist at Durham University.</p>
+                </div>
+
+                <div class="row w-100">
+                    <div class="col-2 desktop-navigation"></div>
+                    <div class="col">
+                        <div class="row fill h-100">
+                            <div class="col fill h-100">
+                                <a class="header-link" href="./index.html" target="_self">
+                                    <img id="home-button" class="clickable desktop-navigation header-image" src="./Assets/home-dark.png" alt="A graphic of a house with the text 'Home Page'." onmouseover="GetHighlight(2)" onmouseout="RemoveHighlight(2)">
+                                    <img id="home-button-mobile" class="clickable mobile-navigation header-image" src="./Assets/short-home-dark.png" alt="A graphic of a house." onmouseover="GetHighlight(8)" onmouseout="RemoveHighlight(8)">
+                                </a>
+                            </div>
+                            <div class="col fill h-100">
+                                <a class="header-link" href="./summary.html" target="_self">
+                                    <img id="summary-button" class="clickable desktop-navigation header-image" src="./Assets/personal-summary-dark.png" alt="A graphic of a person with the text 'Personal Summary'." onmouseover="GetHighlight(4)" onmouseout="RemoveHighlight(4)">
+                                    <img id="summary-button-mobile" class="clickable mobile-navigation header-image" src="./Assets/short-summary-dark.png" alt="A graphic of a person." onmouseover="GetHighlight(10)" onmouseout="RemoveHighlight(10)">
+                                </a>
+                            </div>
+                            <div class="col fill h-100">
+                                <a class="header-link" href="https://www.linkedin.com/in/matthewemer11/" target="_blank">
+                                    <img id="linkedin-button" class="clickable desktop-navigation header-image" src="./Assets/linkedin-dark.png" alt="The LinkedIn logo with the text 'LinkedIn Profile'." onmouseover="GetHighlight(5)" onmouseout="RemoveHighlight(5)">
+                                    <img id="linkedin-button-mobile" class="clickable mobile-navigation header-image" src="./Assets/short-linkedin-dark.png" alt="The LinkedIn logo." onmouseover="GetHighlight(11)" onmouseout="RemoveHighlight(11)">
+                                </a>
+                            </div>
+                            <div class="col fill h-100">
+                                <a class="header-link" href="https://github.com/MatthewEmer" target="_blank">
+                                    <img id="github-button" class="clickable desktop-navigation header-image" src="./Assets/github-dark.png" alt="The GitHub logo with the text 'GitHub Profile'." onmouseover="GetHighlight(6)" onmouseout="RemoveHighlight(6)">
+                                    <img id="github-button-mobile" class="clickable mobile-navigation header-image" src="./Assets/short-github-dark.png" alt="The GitHub logo." onmouseover="GetHighlight(12)" onmouseout="RemoveHighlight(12)">
+                                </a>
+                            </div>
+                            <div class="col fill h-100">
+                                <a class="header-link" href="./groundhopping.html" target="_self">
+                                    <img id="groundhopping-button" class="clickable desktop-navigation header-image" src="./Assets/groundhopping-dark.png" alt="A graphic of a football stadium with the text 'Groundhopping'." onmouseover="GetHighlight(3)" onmouseout="RemoveHighlight(3)">
+                                    <img id="groundhopping-button-mobile" class="clickable mobile-navigation header-image" src="./Assets/short-groundhopping-dark.png" alt="A graphic of a football stadium." onmouseover="GetHighlight(9)" onmouseout="RemoveHighlight(9)">
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-1 desktop-navigation"></div>
+                    <div class="col-1 fill" onclick="ToggleColourMode()" >
+                        <img id="colour-switch" class="clickable desktop-navigation header-image" src="./Assets/colour-switch-dark.png" alt="A lightbulb alongside the text 'Light/Dark Mode'." onmouseover="GetHighlight(1)" onmouseout="RemoveHighlight(1)">
+                        <img id="colour-switch-mobile" class="clickable mobile-navigation header-image" src="./Assets/short-switch-dark.png" alt="A lightbulb." onmouseover="GetHighlight(7)" onmouseout="RemoveHighlight(7)">
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <a class="no-formatting" href="./summary.html">
+            <div class="container-fluid panel clickable block">
+                <h3>Personal Summary</h3>
+                <div class="row centered-box">
+                    <div class="mobile-fill-width">
+                        <div class="row"> 
+                            <div class="col">
+                                <img class="home-page-images" src="./Assets/plume-logo.png" alt="The Plume Academy logo.">
+                            </div>
+                            <div class="col">
+                                <img class="home-page-images" src="./Assets/crgs-logo.png" alt="The CRGS logo.">
+                            </div>
+                            <div class="col">
+                                <img class="home-page-images" src="./Assets/durham-logo.png" alt="The Durham University logo.">
+                            </div>
+                        </div>
+                        <div class="row centered-box secondary-text">
+                            Education
+                        </div>
+                    </div>
+                    <div class="mobile-fill-width">
+                        <div class="row"> 
+                            <div class="col">
+                                <img class="home-page-images" src="./Assets/placeholder.png" alt="A placeholder image.">
+                            </div>
+                            <div class="col">
+                                <img class="home-page-images" src="./Assets/placeholder.png" alt="A placeholder image.">
+                            </div>
+                            <div class="col">
+                                <img class="home-page-images" src="./Assets/placeholder.png" alt="A placeholder image.">
+                            </div>
+                        </div>
+                        <div class="row centered-box secondary-text">
+                            Relevant Experience
+                        </div>
+                    </div>
+                    <div class="mobile-fill-width">
+                        <div class="row"> 
+                            <div class="col">
+                                <img class="home-page-images" src="./Assets/ecfa-logo.png" alt="The Essex County FA logo.">
+                            </div>
+                            <div class="col">
+                                <img class="home-page-images" src="./Assets/mtfc-logo.png" alt="The Maldon & Tiptree F.C. logo.">
+                            </div>
+                            <div class="col">
+                                <img class="home-page-images" src="./Assets/food-firm-logo.png" alt="The Food Firm logo.">
+                            </div>
+                        </div>
+                        <div class="row centered-box secondary-text">
+                            Other Experience
+                        </div>
+                    </div>
+                    <div class="mobile-fill-width mt-3">
+                        <div class="row"> 
+                            <div class="col">
+                                <img class="home-page-images" src="./Assets/placeholder.png" alt="A placeholder image.">
+                            </div>
+                            <div class="col">
+                                <img class="home-page-images" src="./Assets/placeholder.png" alt="A placeholder image.">
+                            </div>
+                            <div class="col">
+                                <img class="home-page-images" src="./Assets/placeholder.png" alt="A placeholder image.">
+                            </div>
+                        </div>
+                        <div class="row centered-box secondary-text">
+                            Projects
+                        </div>
+                    </div>
+                    <div class="mobile-fill-width mt-3">
+                        <div class="row"> 
+                            <div class="col">
+                                <img class="home-page-images" src="./Assets/placeholder.png" alt="A placeholder image.">
+                            </div>
+                            <div class="col">
+                                <img class="home-page-images" src="./Assets/placeholder.png" alt="A placeholder image.">
+                            </div>
+                            <div class="col">
+                                <img class="home-page-images" src="./Assets/placeholder.png" alt="A placeholder image.">
+                            </div>
+                        </div>
+                        <div class="row centered-box secondary-text">
+                            Licences, Certifications, and Courses
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </a>
+
+        
+        <a class="no-formatting" href="./groundhopping.html">
+            <div class="container-fluid panel clickable block">
+                <h3>Groundhopping</h3>
+            </div>
+        </a>
+
+        <div class="container-fluid footer block mb-0 align-content-center" style="margin-top: 5%;">
+            © Matthew Emerson 2026, Content available under an <a href="https://github.com/MatthewEmer/Personal-Website/blob/main/LICENSE" target="_blank">Apache License</a>.
+        </div>
+
+        <script src="./JavaScript/home.js">
+        </script>
+    </body>
+</html>
